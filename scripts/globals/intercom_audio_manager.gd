@@ -11,10 +11,13 @@ var temporary_ost_active := false
 var main_muzak_fade: Tween
 var local_speaker_fade: Tween
 
+const main_muzak_vol_level = -20.0
+
 func _ready() -> void:
 	global_stream_player.stream = global_stream_source
 	global_stream_player.play()
 	game_stream_player.finished.connect(stop_game_ost)
+	global_stream_player.volume_db = main_muzak_vol_level
 
 func start_playing_song(source):
 	if not global_stream_player.stream_paused:
@@ -68,7 +71,7 @@ func restore_previous_ost():
 	global_stream_player.play(global_stream_position)
 
 	main_muzak_fade = create_tween()
-	main_muzak_fade.tween_property(global_stream_player, "volume_db", 0.0, 1.0).set_ease(Tween.EASE_OUT)
+	main_muzak_fade.tween_property(global_stream_player, "volume_db", main_muzak_vol_level, 1.0).set_ease(Tween.EASE_OUT)
 	main_muzak_fade.finished.connect(no_longer_playing_ost)
 
 func no_longer_playing_ost():
