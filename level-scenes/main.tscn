@@ -589,7 +589,7 @@ platform_floor_layers = 4294967291
 
 [node name="Sun" type="DirectionalLight3D" parent="Sun and Sky" unique_id=1462107]
 transform = Transform3D(-0.13398623, -0.340561, 0.93062663, 0, 0.9390943, 0.3436597, -0.9909832, 0.04604567, -0.1258257, 2.505684, 2.197227, 0)
-light_energy = 0.4
+light_energy = 0.6
 light_angular_distance = 0.5
 light_specular = 0.0
 light_bake_mode = 1
