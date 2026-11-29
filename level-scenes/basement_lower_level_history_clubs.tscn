@@ -250,6 +250,7 @@ material = ExtResource("10_3s1ot")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, -22, -4.5)
 
 [node name="College Clubs Exhibit" type="Node3D" parent="." unique_id=1784501219]
+transform = Transform3D(0.87562895, 0, 0.48298442, 0, 1, 0, -0.48298442, 0, 0.87562895, 4.778526, 0, 11.363067)
 
 [node name="Frame, Button, Credits" type="StaticBody3D" parent="College Clubs Exhibit" unique_id=799548543]
 transform = Transform3D(-0.87836736, 0, 0.47798613, 0, 1, 0, -0.47798613, 0, -0.87836736, 29.452688, -20.33706, 1.2645011)
@@ -266,7 +267,7 @@ Building textures and the skybox were made from photos taken that week. The tall
 Mister Rogers once lived a 15-minute walk from the tall brown tower on the right. He filmed 900+ episodes of Misters Rogers Neighborhood at WQED near the other side of campus. He passed away a few years prior, but people still shared stories of him walking across campus being kind, such as checking to ensure a student resting in the grass felt ok."
 
 [node name="Foam Card" parent="College Clubs Exhibit/Frame, Button, Credits" unique_id=390590116 instance=ExtResource("13_x36ia")]
-transform = Transform3D(0, 0, 1.0000001, 0, 1, 0, -1.0000001, 0, 0, 1.6941547, 0, 0.64038754)
+transform = Transform3D(0.35020065, 0, 0.93667483, 0, 1, 0, -0.93667483, 0, 0.35020065, 1.7474977, 0, 0.4905427)
 page_text = "Buggy Game
 Models and skybox by Chris DeLeon
 
@@ -440,7 +441,7 @@ shape = SubResource("ConcavePolygonShape3D_jaagg")
 [node name="VGDev and GCS placeholders" type="Node3D" parent="College Clubs Exhibit" unique_id=348922311]
 
 [node name="GCS Exhibit Placeholder" type="MeshInstance3D" parent="College Clubs Exhibit/VGDev and GCS placeholders" unique_id=1648458977]
-transform = Transform3D(0.9999997, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999997, 42.94723, -19.965656, 2.3478615)
+transform = Transform3D(0.8738899, 0, -0.48612332, 0, 0.9999999, 0, 0.48612332, 0, 0.8738899, 37.480934, -19.965656, 9.765077)
 mesh = SubResource("BoxMesh_7tbbo")
 
 [node name="Mellings" type="MeshInstance3D" parent="College Clubs Exhibit/VGDev and GCS placeholders/GCS Exhibit Placeholder" unique_id=1185311281]
@@ -489,7 +490,7 @@ mesh = SubResource("QuadMesh_7tbbo")
 surface_material_override/0 = SubResource("StandardMaterial3D_shjb5")
 
 [node name="VGDev Exhibit Wall" type="MeshInstance3D" parent="College Clubs Exhibit/VGDev and GCS placeholders" unique_id=1155530917]
-transform = Transform3D(-0.7810347, 0, -0.6244863, 0, 0.9999998, 0, 0.6244863, 0, -0.7810347, 34.650772, -20.126831, 7.625925)
+transform = Transform3D(-0.8717303, 0, 0.4899841, 0, 0.9999998, 0, -0.4899841, 0, -0.8717303, 10.345031, -20.126831, -5.8341765)
 mesh = SubResource("BoxMesh_y5qfa")
 
 [node name="PipeMan" type="MeshInstance3D" parent="College Clubs Exhibit/VGDev and GCS placeholders/VGDev Exhibit Wall" unique_id=1973326797]
