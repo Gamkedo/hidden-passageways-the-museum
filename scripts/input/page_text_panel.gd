@@ -6,6 +6,7 @@ var displaying_now: bool = false
 
 func show_text(text: String):
 	text_on_panel.text = text
+	text_on_panel.get_v_scroll_bar().value = 0 # reset to top
 	show()
 	displaying_now = true
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE

@@ -187,7 +187,6 @@ offset_left = 22.0
 offset_top = 19.0
 offset_right = 1160.0
 offset_bottom = 526.0
-mouse_filter = 2
 theme_override_colors/default_color = Color(0.103743516, 0.10374353, 0.103743516, 1)
 bbcode_enabled = true
 text = "placeholder text, shouldn't see this"
