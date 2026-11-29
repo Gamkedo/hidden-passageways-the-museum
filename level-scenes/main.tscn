@@ -156,20 +156,10 @@
 [ext_resource type="PackedScene" uid="uid://06oqdlx84nge" path="res://museum/classical_musem_(home_team_era_games).tscn" id="129_m4x27"]
 [ext_resource type="Material" uid="uid://05mwkoucxt2x" path="res://materials/walls_museum/crown-molding.tres" id="132_ae2tv"]
 [ext_resource type="PackedScene" uid="uid://dnet2j3i5v35v" path="res://environment-csg/zero_gravity_elevator.tscn" id="132_hac3w"]
-[ext_resource type="Texture2D" uid="uid://cl0thrcbsb4kr" path="res://game wall pictures/ready-to-use/hometeam nov 2019-april 2025/hometeam-all.png" id="137_21smi"]
 [ext_resource type="Texture2D" uid="uid://b4yw2ckajtta7" path="res://game wall pictures/preview-temp/lagamedevs-all.png" id="138_h3gjr"]
 [ext_resource type="Texture2D" uid="uid://cufedju6hy1kf" path="res://game wall pictures/preview-temp/lagamedevs-button-logo.png" id="139_iiiry"]
 [ext_resource type="Texture2D" uid="uid://cx7xhsih20tpl" path="res://game wall pictures/preview-temp/gamkedo-club-all.png" id="140_kpfdj"]
 [ext_resource type="Texture2D" uid="uid://7c6h2mdxx2tf" path="res://game wall pictures/preview-temp/gamkedo-club-button-logo.png" id="141_0k2yn"]
-[ext_resource type="PackedScene" uid="uid://j2gv3tbsutek" path="res://models/tyler_funks_triune_legacy_hippo_warrior_web_optimized.tscn" id="143_hy4di"]
-[ext_resource type="PackedScene" uid="uid://c8tqx7x66ewpd" path="res://entities-scene_prefabs/credits_foam_card_viewable.tscn" id="144_5gp3a"]
-[ext_resource type="PackedScene" uid="uid://bi1vjubwagq28" path="res://models/elizabeth_mcmahill_operation_sheepherder_cat.tscn" id="145_a5p35"]
-[ext_resource type="PackedScene" uid="uid://cjkag3xy0cbys" path="res://entities-scene_prefabs/interaction/play_game_simplebutton.tscn" id="152_0dqa5"]
-[ext_resource type="Texture2D" uid="uid://crkn47wclfut7" path="res://textures/signage/kung-twu.jpg" id="153_gbv3t"]
-[ext_resource type="Texture2D" uid="uid://bgy6qcncki2pl" path="res://textures/signage/chagamon.jpg" id="154_sqt7j"]
-[ext_resource type="Texture2D" uid="uid://cgswk0n85vh3g" path="res://textures/signage/hometeam-flipside.jpg" id="162_477gl"]
-[ext_resource type="Texture2D" uid="uid://drtlx5evjndsg" path="res://textures/signage/hometeam-spark.jpg" id="165_kdtnm"]
-[ext_resource type="PackedScene" uid="uid://cbkiyqxl4ekkp" path="res://models/rovey_web_pose.tscn" id="168_8ctpi"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_xteo1"]
 
@@ -481,36 +471,36 @@ material = ExtResource("7_3lbo0")
 size = Vector2(10.380006, 10.380006)
 orientation = 1
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_3dy5e"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_pl7fw"]
 viewport_path = NodePath("../SubViewport")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kvabm"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pcqrn"]
 resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
-albedo_texture = SubResource("ViewportTexture_3dy5e")
+albedo_texture = SubResource("ViewportTexture_pl7fw")
 roughness = 0.8
 texture_filter = 5
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_hv2j4"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_k7ixa"]
 viewport_path = NodePath("../../Guidebook3d/SubViewport")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gfe1u"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xmbax"]
 resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
-albedo_texture = SubResource("ViewportTexture_hv2j4")
+albedo_texture = SubResource("ViewportTexture_k7ixa")
 roughness = 0.8
 texture_filter = 5
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_6eq4l"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_yc8gk"]
 viewport_path = NodePath("../../Guidebook3d/SubViewport")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpulh"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ttukw"]
 resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
-albedo_texture = SubResource("ViewportTexture_6eq4l")
+albedo_texture = SubResource("ViewportTexture_yc8gk")
 roughness = 0.8
 texture_filter = 5
 
@@ -542,43 +532,19 @@ albedo_texture = ExtResource("19_tdylj")
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_kdu0b"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhygl"]
-shading_mode = 0
-albedo_texture = ExtResource("137_21smi")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdrlo"]
-shading_mode = 0
-albedo_texture = ExtResource("137_21smi")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pcqrn"]
-shading_mode = 0
-albedo_texture = ExtResource("154_sqt7j")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ctpi"]
-shading_mode = 0
-albedo_texture = ExtResource("162_477gl")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0dqa5"]
-shading_mode = 0
-albedo_texture = ExtResource("153_gbv3t")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_peegb"]
-shading_mode = 0
-albedo_texture = ExtResource("165_kdtnm")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1h8n"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ylv57"]
 shading_mode = 0
 albedo_texture = ExtResource("139_iiiry")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1uyd"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_477gl"]
 shading_mode = 0
 albedo_texture = ExtResource("138_h3gjr")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dyd5"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ctpi"]
 shading_mode = 0
 albedo_texture = ExtResource("141_0k2yn")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6uaky"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kdtnm"]
 shading_mode = 0
 albedo_texture = ExtResource("140_kpfdj")
 
@@ -3089,7 +3055,7 @@ cast_shadow = 0
 [node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="1" unique_id=691886567]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_kvabm")
+surface_material_override/0 = SubResource("StandardMaterial3D_pcqrn")
 
 [node name="Guidebook3d2" type="Node3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1034692829]
 transform = Transform3D(0.99572617, -6.976736e-08, 0.092355326, 0.07370379, 0.60259724, -0.79463464, -0.05565301, 0.7980456, 0.60002184, 0.33789635, 0.5955966, 0.11873436)
@@ -3103,7 +3069,7 @@ cast_shadow = 0
 [node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="1" unique_id=691886567]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_gfe1u")
+surface_material_override/0 = SubResource("StandardMaterial3D_xmbax")
 
 [node name="Guidebook3d3" type="Node3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1679212863]
 transform = Transform3D(-0.9742656, -0.12668496, -0.18643428, 0.14209789, -0.98725104, -0.07172081, -0.1749714, -0.0963671, 0.979846, -0.58836937, 0.5955966, 0.11873436)
@@ -3117,7 +3083,7 @@ cast_shadow = 0
 [node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="1" unique_id=691886567]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_cpulh")
+surface_material_override/0 = SubResource("StandardMaterial3D_ttukw")
 
 [node name="Label3D" type="Label3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1183973093]
 transform = Transform3D(0.24000001, 0, 0, 0, 0.24000001, 0, 0, 0, 0.24000001, -0.07500076, 0.61191887, -0.31499863)
@@ -4088,379 +4054,6 @@ transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, -12.
 [node name="Classical Musem (HomeTeam era Games)" parent="." unique_id=1964976488 instance=ExtResource("129_m4x27")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, -27)
 
-[node name="HomeTeam All" parent="Classical Musem (HomeTeam era Games)" unique_id=943563676 instance=ExtResource("44_1tes7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 6.7647943, -41.843094)
-game_label = "HomeTeam GameDev
-(Sep 2019-May 2025) "
-button_link = "https://itch.io/c/8560000/hometeam-sep-2019-may-2025-era-of-devpodsgg-games"
-button_interact_text = "139 games, HomeTeam (2019-2025) collection"
-credits = "Information here about HomeTeam years"
-painting_texture = ExtResource("137_21smi")
-button_texture = ExtResource("137_21smi")
-
-[node name="Foam Card" parent="Classical Musem (HomeTeam era Games)/HomeTeam All" index="0" unique_id=390590116]
-page_text = "Information here about HomeTeam years"
-
-[node name="ButtonClickLink" parent="Classical Musem (HomeTeam era Games)/HomeTeam All/Button Game" parent_id_path=PackedInt32Array(943563676, 1440399840) index="0" unique_id=1955919968]
-url = "https://itch.io/c/8560000/hometeam-sep-2019-may-2025-era-of-devpodsgg-games"
-
-[node name="Button image" parent="Classical Musem (HomeTeam era Games)/HomeTeam All/Button Game" parent_id_path=PackedInt32Array(943563676, 1440399840) index="1" unique_id=1896630648]
-transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 5.6853065, 0.46112013, 0.7685318)
-material_override = SubResource("StandardMaterial3D_hhygl")
-
-[node name="GameLabel" parent="Classical Musem (HomeTeam era Games)/HomeTeam All/Button Game" parent_id_path=PackedInt32Array(943563676, 1440399840) index="2" unique_id=1183973093]
-transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 5.6782417, 0.66499996, 0.7606964)
-text = "HomeTeam GameDev
-(Sep 2019-May 2025) "
-
-[node name="PlayButtonStand" parent="Classical Musem (HomeTeam era Games)/HomeTeam All/Button Game" parent_id_path=PackedInt32Array(943563676, 1440399840) index="3" unique_id=432524272]
-transform = Transform3D(0.12470767, 0, 0.072000004, 0, 0.14400001, 0, -0.072000004, 0, 0.12470767, 5.4375877, -1, 0.8938675)
-
-[node name="CollisionShapeStand" parent="Classical Musem (HomeTeam era Games)/HomeTeam All/Button Game" parent_id_path=PackedInt32Array(943563676, 1440399840) index="4" unique_id=1668333291]
-transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.09999998, 0, -0.17320508, 5.436249, 0.4499998, 0.8715515)
-
-[node name="PlayStandInteractable" parent="Classical Musem (HomeTeam era Games)/HomeTeam All/Button Game" parent_id_path=PackedInt32Array(943563676, 1440399840) index="5" unique_id=1297663138]
-transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, 5.3429413, 0.3000002, 0.9831543)
-
-[node name="BasicCurvyFrame Test" parent="Classical Musem (HomeTeam era Games)/HomeTeam All" index="2" unique_id=1119403653]
-transform = Transform3D(-4.152582e-08, 0, -0.95, 0, 0.95, 0, 0.95, 0, -4.152582e-08, 0, 4.55, 0.20000458)
-
-[node name="Painting Image" parent="Classical Musem (HomeTeam era Games)/HomeTeam All/BasicCurvyFrame Test" index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_tdrlo")
-
-[node name="Speaker" parent="Classical Musem (HomeTeam era Games)/HomeTeam All" index="4" unique_id=1668457512]
-visible = false
-
-[node name="OSH" type="Node3D" parent="Classical Musem (HomeTeam era Games)" unique_id=1851980817]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.75, 5.3856635, -27.943092)
-
-[node name="Play OSH" parent="Classical Musem (HomeTeam era Games)/OSH" unique_id=1798148693 instance=ExtResource("152_0dqa5")]
-unique_name_in_owner = true
-game_label = ""
-button_link = "https://tinyzigzag.itch.io/operation-sheep-herder"
-
-[node name="Foam Card-elizabeth-osh" parent="Classical Musem (HomeTeam era Games)/OSH" unique_id=1810288096 instance=ExtResource("144_5gp3a")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.25, 0.16433668, -0.056907654)
-page_text = "[b]Operation Sheep Herder[/b] Player Cat
-
-Model, materials, and (removed for exhibit) animation by Elizabeth McMahill
-
-Operation Sheep Herder was led by Kelly Mark, and released Apr 21, 2024. It's built in Unity.
-
-Project lead, core gameplay, character models (sheep, wolf) with related animations, character AI (pathing, idle, chase, flee, pack fixes, attack, dog protective behavior), main level design and environment decoration (including trees, grass, terrain), player rock throw aimer, controls, blocked camera dithering effect, game over screen, ghost (prototype only): Kelly Mark
-
-Dog model with animations, health UI, models/textures (barn, sword, lantern, volcano, crater), armageddon effects: Dani (Cassidy) Noble
-
-Dog state changes, cat movement fixes, scene transition fade, AI error logging: Fernanda Robles
-
-Gameplay music: Michael Fewkes
-
-Level design improvements, sheep collision fix, loading manager, pause method: Stebs
-
-Player cat model and related animations: Elizabeth McMahill
-
-Dragon model/texture/animations: Tyler Funk
-
-Dragon flamethrower (texture, material, particle system): Andy Sen
-
-Dragon fire sound, fire effect hookup: Dannyellis Meléndez
-
-Mountain and rock model/texture, butterflies, skyboxes, sheep sounds: Christer \"McFunkypants\" Kaitila
-
-Rock lock-on, wolf star particles hit effect, rock throw fix: Neil Urwin
-
-Settings panel, null crash fix: Alex Joiner
-
-Wolf pack behavior (basic), outside sound recording, camera position fix, debugging visualization improvements (internal use): Chris DeLeon"
-
-[node name="elizabeth_mcmahill_operation_sheepherder_cat2" parent="Classical Musem (HomeTeam era Games)/OSH" unique_id=45495045 instance=ExtResource("145_a5p35")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.75, 0.6143365, -1.0569077)
-
-[node name="Triune Legacy" type="Node3D" parent="Classical Musem (HomeTeam era Games)" unique_id=1274256634]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.75, 5.3856635, -27.943092)
-
-[node name="FoamCard-tyler-funks-triune_legacy" parent="Classical Musem (HomeTeam era Games)/Triune Legacy" unique_id=1722904169 instance=ExtResource("144_5gp3a")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.25, 0.16433668, -0.056907654)
-page_text = "[b]Triune Legacy[/b] Hippo Warrior
-
-Model, materials, and (removed for exhibit) animation by Tyler Funk
-
-Triune Legacy released Apr 24, 2022. Tyler also led this project. It's a networked multiplayer PvE game built in Unity.
-
-Project lead, core gameplay, network code, player models (including materials and animations for both turtle and hippo), spider enemy, follow AI, stone and brick wall materials, level layouts, torch model, pickup orbs, lighting (baking and volumetric), health/mana functionality, trees, avatar switching, animation blending, water shader, UI, spellcasting, sword, rocks, grass, assorted bug fixing: Tyler Funk
-
-Crate with texture, player control fix, goblin enemy, in-game menus, options menu, menu color adjustments, pause menu: Patrick J Thompson
-
-Portal jet effects (with variations), torch flames, shockwave effect with distortion: Andy King
-
-Dungeon pillars and stone walls, spiderwebs, menu and logo improvements, chains, stair fix, crystals, candles with related flame effects, footstep integration: Christer \"McFunkypants\" Kaitila
-
-Barrel (model, materials, and two broken variations): Luis Montaña
-
-Heal sound, magic attack sound, melee attack sound: Rob Tunstall
-
-Dungeon music: Michael Fewkes
-
-Mute toggle, stone step sound: Stebs"
-
-[node name="Play Triune Legacy" parent="Classical Musem (HomeTeam era Games)/Triune Legacy" unique_id=2050546016 instance=ExtResource("152_0dqa5")]
-unique_name_in_owner = true
-game_label = ""
-
-[node name="tyler-funks-triune_legacy-hippo_warrior-web_optimized" parent="Classical Musem (HomeTeam era Games)/Triune Legacy" unique_id=686728872 instance=ExtResource("143_hy4di")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.7643361, -1.1069107)
-
-[node name="Rovey" type="Node3D" parent="Classical Musem (HomeTeam era Games)" unique_id=362976186]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.15, 5.3856635, -33.943092)
-
-[node name="FoamCard-Rovey" parent="Classical Musem (HomeTeam era Games)/Rovey" unique_id=931483544 instance=ExtResource("144_5gp3a")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.25, 1.2643366, -0.056907654)
-page_text = "[b]Rovey[/b] Player Hero Robot
-
-Model, materials, and (removed for exhibit) animation by Tyler Funk
-
-Developed Aug 30 - Nov 29, 2020
-
-Project lead, core gameplay, main Rovey animations (idle, walk, jump, fall), camera control, conveyor belt, lava launcher, waypoint system, moving platform support, spring pad, bounds detection, player health UI, alien egg, caledera scene and related model, title to options transitions, persistent menu options, jetpack bar, ship animation scene, story skip, checkpoint placement, pause screen: Tyler Funk
-
-Models (rock, volcanos, dead tree, dead grass variations, reeds, lollypop plant, trees, tentacle enemy, spiked vine, big leaf), initial jungle environment, tutorial scene, skybox, wind effect (tree, grass), jungle lighting: Marcel van Dijk
-
-Jungle/swamp level design, jetpack particles, story screen, space background, flip platform feature: Jeremiah Franczyk
-
-Additional player animations and related integration (landing, knockback stagger), jetpack control improvements for series of jumps:  Bjorn The Fire
-
-Bouncy castle (level, related models and materials, rainbow, pickups placement), bubble blower, beacon beam, additional conveyor work, navigation arrows, lava (texture, splash particles, lavafalls), projected platforming shadow, initial player particle systems, typewriter script: Christer \"McFunkypants\" Kaitila
-
-Music (lava, swamp/jungle, forest): Simon J Hoffiz
-
-Spaceship textures, swamp stump, lava platform, poison flower pod, bouncy castle lighting: Ulises Zamora Montes
-
-Player sound design, lava monster, advanced music system, sound integration: Michael Fewkes
-
-Metal platforms, grass and dirt platforms, temple model, collectible model: I-wei Chen
-
-Collectibles, pickups in tutorial, collectible counter: Carson Sanders
-
-Mine (model and implementation), roller enemy patrol bot: Trenton Pegeas
-
-Title screen layout, menu mouse control, opening menu sequence: Brian Nielsen
-
-Additional jungle stage decoration: Dani (Cassidy) Noble
-
-Jet pack tutorial area: Lexi \"LexiGameDev\" Kunkel
-
-Bounciness system: Kornel"
-
-[node name="Play Rovey" parent="Classical Musem (HomeTeam era Games)/Rovey" unique_id=743494008 instance=ExtResource("152_0dqa5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0999999, 0)
-game_label = ""
-button_link = "https://tfunk.itch.io/rovey"
-
-[node name="rovey-web-pose2" parent="Classical Musem (HomeTeam era Games)/Rovey" unique_id=2142145679 instance=ExtResource("168_8ctpi")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.8499985, 1.8643365, -2.5069084)
-
-[node name="SpotLight3D" type="SpotLight3D" parent="Classical Musem (HomeTeam era Games)/Rovey/rovey-web-pose2" unique_id=1194363563]
-transform = Transform3D(0.6666667, 0, 0, 0, 0.3823843, -0.54610145, 0, 0.54610145, 0.3823843, -0.33333588, 0.0666666, 1.3666763)
-light_energy = 1.572
-light_size = 0.721
-light_specular = 10.671
-spot_range = 7.5
-spot_angle = 45.783707
-
-[node name="Chagamon" type="Node3D" parent="Classical Musem (HomeTeam era Games)" unique_id=1023071183]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -40.5)
-
-[node name="WallDisplay" type="MeshInstance3D" parent="Classical Musem (HomeTeam era Games)/Chagamon" unique_id=1336021164]
-transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
-mesh = SubResource("QuadMesh_y5qfa")
-surface_material_override/0 = SubResource("StandardMaterial3D_pcqrn")
-
-[node name="FoamCard" parent="Classical Musem (HomeTeam era Games)/Chagamon" unique_id=1444844968 instance=ExtResource("144_5gp3a")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999954)
-page_text = "[b]Chagamon[/b] led by Vaan Hope Khani
-
-It's very rare for a board turn-based digital game to be developed in our community, but Chagamon is an original variation chess which mixes a few weakened well-known pieces (rooks and bishops can only move 5 spaces, knights move fully), no pawns, and a new objective: to get the key (king-like) piece to the opposite corner. Players each start with pieces in each corner, one for escort and one for defendint their keyhold. Due to how classic chess AI is programmed, similar alpha-beta pruning optimizations on predictions were equally useful to get the computer able to play well enough to at least avoid obvious oversights or blunders.
-
-JavaScript for HTML5 canvas, released July 2021.
-
-Project lead, original board game design, core gameplay, computer player AI and related optimizations, piece art, table art, win and lose conditions, sounds: Vaan Hope Khani
-
-Tutorial integration, menu toggle, instruction improvements, tooltip correction: Farah R
-
-Input refactor, UI fixes, reset button, button graphic, turn change: Vince McKeown
-
-Debug display, goal tile contrast change, AI help, turn menu options: Chris DeLeon
-
-Dashboard layout update: Patrick McKeown
-
-Team letter indicator: Filipe Dottori"
-
-[node name="Play Button" parent="Classical Musem (HomeTeam era Games)/Chagamon" unique_id=107055385 instance=ExtResource("152_0dqa5")]
-unique_name_in_owner = true
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.7069092)
-game_label = ""
-button_link = "https://devpods.itch.io/chagamon"
-
-[node name="Flipside" type="Node3D" parent="Classical Musem (HomeTeam era Games)" unique_id=2025394]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -37.6)
-
-[node name="WallDisplay" type="MeshInstance3D" parent="Classical Musem (HomeTeam era Games)/Flipside" unique_id=856763692]
-transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
-mesh = SubResource("QuadMesh_y5qfa")
-surface_material_override/0 = SubResource("StandardMaterial3D_8ctpi")
-
-[node name="FoamCard" parent="Classical Musem (HomeTeam era Games)/Flipside" unique_id=1424523690 instance=ExtResource("144_5gp3a")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999992)
-page_text = "[b]Flipside[/b] led by Ryan Malm
-
-Metroidvanias are a notoriously challenging genre. They need expansive environments, a variety of items and abilities that affect where the player can reach, variety in the tilesets, coherent world building, and come with an extremely high bar for the expected quality of game feel and animation. Flipside really shines in how well it got across the moment to moment feel of combat for the genre, with brilliant animations, tight controls and retro effects.
-
-JavaScript for HTML5 canvas, released Apr 2020.
-
-Project lead, main concept, core gameplay, flipspace growth, main level design (incl. hub), minimap, title screen, pixel fonts, additional player animations (EV suit, death, no gun crouch/idle), powerup effects, tiles (dirt), many player sounds, hover tooltips, portrait work, assorted bug fixes, map editor integration, UI design, bullet motion/collision, pooling, achievements, doors, boss concept, flying enemies, flipspace jetpack, parallax, environmental hazards, camera tracking: Ryan Malm
-
-GL renderer and all related fixes/optimizations, level design (Room04, Room06, Room13), flipspace distortion effect, hitbox fixes, health pickups visual, particle system improvements, flip slime, inverted plant tiles, hit flash, flip bird collisions, flip pig integration, flip crawler sprite, game save, level load/unload improvements: H Trayford
-
-Level design (final battle room, mountain bunker, Room10, Room07), robo tank (animation, AI, attack), switch puzzle triggers, tiles (greebles, panels, bolts, lights, tech) text wave effect, audio browser compatibility improvements, warp pads, gamepad support, ladders, glyph tiles, hub signs, additional sound integration, loading progress bar, flip spider, various effects (bolt thrower, landing, muzzle flash, sparks, flamethrower), additional error checking, assorted generated sounds: Christer \"McFunkypants\" Kaitila
-
-Player design improvements, jump/fall animations, air control fix, crouch, additional pause screen details, art and code for aiming up: Marc Silva
-
-Player top collision, gravity fix, rate of fire control, shot reallocation on death: Andrew Mushel
-
-5+ tilesets, song (\"Vanishing\"), enemy Slime animations, portraits art: Jeff \"Axphin\" Hanlon
-
-Music in 4 variations (\"Layers of Cool Lasers\"): Klaim (A. Joël Lamotte)
-
-Audio implementation (advanced; spatialization, ducking, track swapping, and more), volume controls: Michael Fewkes
-
-Creepy synthwave track: Stebs
-
-Assorted sound effects (environment, enemy, attacks, interface, pickups, and more), main dialog box functionality: Vaan Hope Khani
-
-RoboDrone logic: Michelly Oliveira
-
-Blue pipes tiles, OS compatibility fix: Gonzalo Delgado
-
-Animations (walk, idle, with and without gun), initial EV suit: Jeremiah Franczyk
-
-Pause menu, blocked movement while crouching: Matthew \"McCordinator\" McCord
-
-Practice commits: Ian Cherabier, Simon J Hoffiz"
-
-[node name="Play Button" parent="Classical Musem (HomeTeam era Games)/Flipside" unique_id=1937118279 instance=ExtResource("152_0dqa5")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
-game_label = ""
-button_link = "https://devpods.itch.io/flipside"
-
-[node name="Kung Twu" type="Node3D" parent="Classical Musem (HomeTeam era Games)" unique_id=1663013442]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -41.093094)
-
-[node name="WallDisplay KungTwu" type="MeshInstance3D" parent="Classical Musem (HomeTeam era Games)/Kung Twu" unique_id=83114412]
-transform = Transform3D(-8.742278e-08, 0, -0.5, 0, 4, 0, 2, 0, -2.1855694e-08, 0.07262421, 1.6599998, 1.9151688)
-mesh = SubResource("QuadMesh_y5qfa")
-surface_material_override/0 = SubResource("StandardMaterial3D_0dqa5")
-
-[node name="FoamCard-kung twu" parent="Classical Musem (HomeTeam era Games)/Kung Twu" unique_id=818884996 instance=ExtResource("144_5gp3a")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049999237, -0.28566313, 0.4930954)
-page_text = "[b]Kung Twu[/b] led by H Trayford
-
-This game, based on the lead's favorite classic fighting games, was also the only game created in our community over the years where the lead also created custom merch designs which were available to members.
-
-JavaScript for HTML5 canvas, released December 2019.
-
-Project lead, core gameplay (main movement, attacking, collision hitboxes, enemies, level structure), enemy AI, localization support, floor/roof parallax effect, foreground fade, assorted integration, game over and belt award screens, menu key support, gamepad support, assist mode options, prop collision, sprite atlas creation, tuning and bug fixes: H Trayford
-
-Main player animations (idle, punch, kick, falling, walk, blocking, crouch, crouch block, sweep kick), gameplay feedback: Marc Silva
-
-Title screen background art, boss sprites (most - adapted from player sprites), menu yin yang cursor, roof tiles, combat sound effects, title bird art, columns, floor boards effect, wall shadow effect, plain wall, zen ink logo rasterization, image loading improvement, level wall scrolls (x5), UI section border, boss animation timing tweaks, knockback sprites, atlas boss states, gameplay feedback: Jeff \"Axphin\" Hanlon
-
-Japanese letter support, controls remapping functionality, initial menu support, healthbar, sound effects (bone, low pain, steps, menu navigation, low health, 1up, swish), UI background, font system, art (lamp, table, statue, tapestry, carpet, tree, rock, bamboo, background spears, building, painting, broken vase), addl. Japanese localization, gameplay feedback: Vaan Hope Khani
-
-Whoosh air particles and related visual effects, decoration prop art system, keyboard control improvements, help screen, initial French localization, text drop shadow, sound debug toggle, knockouted out body collision and fade, dash blur, dust and smoke particles, knockout stars, hourglass for GUI, zen ink logo, performance optimizations, foosteps visuals, flash from damage, delay after player death, timing experimentation, gameplay feedback: Christer \"McFunkypants\" Kaitila
-
-Event-based input handler and related UI scripting, music fade transition support, advanced timers implementation, improved debug output, addl. extensive sound engine code: Aaron Ishibashi
-
-Composed boss music: Jaime Rivas
-
-Composed main gameplay music: Alan Zaring
-
-Spritesheets by belt color for player knockback, jump, and helicopter kick: Jeremiah Franczyk
-
-Mute toggle, all health meters, score reset bug fixes: Michelly Oliveira
-
-Boss spin kick implementation, enemy woosh dashes, localization tweaks: Stebs
-
-Camera movement, gamepad movement, gitignore addition: Evan Lindsay
-
-Idle animation hookup, addl. Japanese localization: Tyler Funk
-
-Spanish localization, slide during crouch, credits scroll and related browser interactions: Simon J Hoffiz
-
-Polish localization, extensive gameplay feedback: Kornel
-
-French localization: Klaim (A. Joël Lamotte)
-
-Additional French localization: Valentin Lemière
-
-Waterfall painting (based on in-game animation), player sweep attack bug fix: Brian J. Boucher
-
-Vase image, waterfall animation: Andy King
-
-Russian localization (initial), canvas CSS fixes: Oleksandr Dubrovskyi
-
-Player kick sound effects integration: Stephanie Patterson
-
-Background music integration: Eugene Meidinger
-
-Gameplay feedback: Bilal A. Cheema
-
-Linux case sensitivity fix: Randy Tan Shaoxian"
-
-[node name="Play Kung Twu" parent="Classical Musem (HomeTeam era Games)/Kung Twu" unique_id=1277110821 instance=ExtResource("152_0dqa5")]
-unique_name_in_owner = true
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
-game_label = ""
-button_link = "https://devpods.itch.io/kung-twu"
-
-[node name="Spark" type="Node3D" parent="Classical Musem (HomeTeam era Games)" unique_id=1093363143]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -38.1931)
-
-[node name="WallDisplay Spark" type="MeshInstance3D" parent="Classical Musem (HomeTeam era Games)/Spark" unique_id=1404885825]
-transform = Transform3D(-8.742278e-08, 0, -0.5, 0, 4, 0, 2, 0, -2.1855694e-08, 0.07262421, 1.6599998, 1.9151688)
-mesh = SubResource("QuadMesh_y5qfa")
-surface_material_override/0 = SubResource("StandardMaterial3D_peegb")
-
-[node name="FoamCard-Spark" parent="Classical Musem (HomeTeam era Games)/Spark" unique_id=1421974756 instance=ExtResource("144_5gp3a")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049999237, -0.28566313, 0.49310303)
-page_text = "[b]Spark[/b] led by Tylor Allison
-
-Developed July 4 - Nov 21, 2021
-
-Core gameplay, project lead, NPC behaviors, main artist, primary writer, tutorial, UI framework and primitives, performance optimizations, environment design, building/furniture art, NPC and object interactions, pathfinding, fairy/gnome sprites, custom editor, particles, input handling, asset management, hints system: Tylor Allison
-
-Bar assets (including game cards), floor rune relay, rock relay integration, runes, vendor house flower pot update, spark flower animations, mute refactor, stairs, assorted beach shells, electric zap sound, plants (fern, wild flowers, large leaf plant, shrubs), door open/close sounds, rocks: Vince McKeown
-
-Tree, flower pot (including animation), sounds (fairy wings, wind chimes, silver and gold bells, gnome grumbling variations, cheers, sparks), additional sprite integration, gnome chatter, gloom and enlightened walk states, various scenery decoration improvements (vendor, plant variations, seashells, palm tree): Patrick McKeown
-
-Music: Alan Zaring
-
-Initial main menu functionality, options state, button sounds, music and sound volume sliders, door opening sound, additional level editing: Vaan Hope Khani
-
-Pillar activation sound, vendor sounds, gnome sweeping animation, action UI icons: Chris DeLeon
-
-Title screen decoration, minor tutorial editing, lamp post sound hookup: Christer \"McFunkypants\" Kaitila
-
-Story and dialog work (incl. Ciara, the barkeeper), updates to map areas for vendor and tower: Abhishek @akhmin_ak
-
-NPC morale and like/dislike indicators, indicators sprite sheet: Philip Greene
-
-Tinkerer shop sprites: Gonzalo Delgado"
-
-[node name="Play Spark" parent="Classical Musem (HomeTeam era Games)/Spark" unique_id=1140366954 instance=ExtResource("152_0dqa5")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.1000061)
-game_label = ""
-button_link = "https://tylorallison.itch.io/spark"
-
 [node name="LAGameDevs" parent="." unique_id=444055794 instance=ExtResource("44_1tes7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, -0.23520589, -18.893093)
 game_label = "Los Angeles
@@ -4484,7 +4077,7 @@ url = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-
 
 [node name="Button image" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
-material_override = SubResource("StandardMaterial3D_v1h8n")
+material_override = SubResource("StandardMaterial3D_ylv57")
 
 [node name="GameLabel" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
@@ -4501,7 +4094,7 @@ transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.0999999
 transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705729, 0.70000005, -0.01684761)
 
 [node name="Painting Image" parent="LAGameDevs/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(444055794, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_c1uyd")
+material_override = SubResource("StandardMaterial3D_477gl")
 
 [node name="Speaker" parent="LAGameDevs" index="4" unique_id=1668457512]
 visible = false
@@ -4529,7 +4122,7 @@ url = "https://itch.io/c/8564198/gamkedo-club-era-jun-2016-oct-2029-era-of-devpo
 
 [node name="Button image" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.16112, -0.23147011)
-material_override = SubResource("StandardMaterial3D_7dyd5")
+material_override = SubResource("StandardMaterial3D_8ctpi")
 
 [node name="GameLabel" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.3650001, -0.23929977)
@@ -4546,7 +4139,7 @@ transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.0999999
 transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705681, 0.70000005, -0.01684761)
 
 [node name="Painting Image" parent="Gamkedo Club/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(1810017256, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_6uaky")
+material_override = SubResource("StandardMaterial3D_kdtnm")
 
 [node name="Speaker" parent="Gamkedo Club" index="4" unique_id=1668457512]
 visible = false
@@ -4560,6 +4153,5 @@ size = Vector3(1.85, 3.7, 2.55)
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Cyndrive Ships/CyndriveShipsProps/cyndrive_ships_carrier"]
-[editable path="Classical Musem (HomeTeam era Games)/HomeTeam All"]
 [editable path="LAGameDevs"]
 [editable path="Gamkedo Club"]

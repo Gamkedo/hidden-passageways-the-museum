@@ -9,6 +9,43 @@
 [ext_resource type="PackedScene" uid="uid://dy4418qx7kelu" path="res://environment-csg/wall_trimwork.tscn" id="5_aqxev"]
 [ext_resource type="PackedScene" uid="uid://bplmg13i3qwjm" path="res://environment-csg/quoin_corner.tscn" id="6_gdldj"]
 [ext_resource type="PackedScene" uid="uid://i3mlcpam4twa" path="res://entities-scene_prefabs/bird_particles.tscn" id="9_gyy4n"]
+[ext_resource type="PackedScene" uid="uid://cjkag3xy0cbys" path="res://entities-scene_prefabs/interaction/play_game_simplebutton.tscn" id="10_uhw7a"]
+[ext_resource type="PackedScene" uid="uid://c8tqx7x66ewpd" path="res://entities-scene_prefabs/credits_foam_card_viewable.tscn" id="11_qjn50"]
+[ext_resource type="PackedScene" uid="uid://bi1vjubwagq28" path="res://models/elizabeth_mcmahill_operation_sheepherder_cat.tscn" id="12_pmofl"]
+[ext_resource type="PackedScene" uid="uid://j2gv3tbsutek" path="res://models/tyler_funks_triune_legacy_hippo_warrior_web_optimized.tscn" id="13_6wb70"]
+[ext_resource type="PackedScene" uid="uid://cbkiyqxl4ekkp" path="res://models/rovey_web_pose.tscn" id="14_0v2dv"]
+[ext_resource type="Texture2D" uid="uid://bgy6qcncki2pl" path="res://textures/signage/chagamon.jpg" id="15_3uwje"]
+[ext_resource type="Texture2D" uid="uid://cgswk0n85vh3g" path="res://textures/signage/hometeam-flipside.jpg" id="16_il71g"]
+[ext_resource type="Texture2D" uid="uid://crkn47wclfut7" path="res://textures/signage/kung-twu.jpg" id="17_mkb2s"]
+[ext_resource type="Texture2D" uid="uid://drtlx5evjndsg" path="res://textures/signage/hometeam-spark.jpg" id="18_4remi"]
+[ext_resource type="PackedScene" uid="uid://coqvyei5w8brk" path="res://game wall pictures/frame_button_credits.tscn" id="19_pmofl"]
+[ext_resource type="Texture2D" uid="uid://cl0thrcbsb4kr" path="res://game wall pictures/ready-to-use/hometeam nov 2019-april 2025/hometeam-all.png" id="20_6wb70"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_gg7dw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ud7m8"]
+shading_mode = 0
+albedo_texture = ExtResource("15_3uwje")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ny4i"]
+shading_mode = 0
+albedo_texture = ExtResource("16_il71g")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dbce3"]
+shading_mode = 0
+albedo_texture = ExtResource("17_mkb2s")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g3ma1"]
+shading_mode = 0
+albedo_texture = ExtResource("18_4remi")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0v2dv"]
+shading_mode = 0
+albedo_texture = ExtResource("20_6wb70")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3uwje"]
+shading_mode = 0
+albedo_texture = ExtResource("20_6wb70")
 
 [node name="Classical Musem (HomeTeam era Games)" type="Node3D" unique_id=1964976488]
 
@@ -775,3 +812,378 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29, -6.4, 6)
 
 [node name="bird-particles" parent="Museum Classical (Oct 2019-mid 2025)" unique_id=1877548775 instance=ExtResource("9_gyy4n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -64, 16, 32)
+
+[node name="OSH" type="Node3D" parent="." unique_id=1358794361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.75, 5.3856635, -27.943092)
+
+[node name="Play OSH" parent="OSH" unique_id=2050546016 instance=ExtResource("10_uhw7a")]
+unique_name_in_owner = true
+game_label = ""
+button_link = "https://tinyzigzag.itch.io/operation-sheep-herder"
+
+[node name="Foam Card-elizabeth-osh" parent="OSH" unique_id=390590116 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.25, 0.16433668, -0.056907654)
+page_text = "[b]Operation Sheep Herder[/b] Player Cat
+
+Model, materials, and (removed for exhibit) animation by Elizabeth McMahill
+
+Operation Sheep Herder was led by Kelly Mark, and released Apr 21, 2024. It's built in Unity.
+
+Project lead, core gameplay, character models (sheep, wolf) with related animations, character AI (pathing, idle, chase, flee, pack fixes, attack, dog protective behavior), main level design and environment decoration (including trees, grass, terrain), player rock throw aimer, controls, blocked camera dithering effect, game over screen, ghost (prototype only): Kelly Mark
+
+Dog model with animations, health UI, models/textures (barn, sword, lantern, volcano, crater), armageddon effects: Dani (Cassidy) Noble
+
+Dog state changes, cat movement fixes, scene transition fade, AI error logging: Fernanda Robles
+
+Gameplay music: Michael Fewkes
+
+Level design improvements, sheep collision fix, loading manager, pause method: Stebs
+
+Player cat model and related animations: Elizabeth McMahill
+
+Dragon model/texture/animations: Tyler Funk
+
+Dragon flamethrower (texture, material, particle system): Andy Sen
+
+Dragon fire sound, fire effect hookup: Dannyellis Meléndez
+
+Mountain and rock model/texture, butterflies, skyboxes, sheep sounds: Christer \"McFunkypants\" Kaitila
+
+Rock lock-on, wolf star particles hit effect, rock throw fix: Neil Urwin
+
+Settings panel, null crash fix: Alex Joiner
+
+Wolf pack behavior (basic), outside sound recording, camera position fix, debugging visualization improvements (internal use): Chris DeLeon"
+
+[node name="elizabeth_mcmahill_operation_sheepherder_cat2" parent="OSH" unique_id=45495045 instance=ExtResource("12_pmofl")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.75, 0.6143365, -1.0569077)
+
+[node name="Triune Legacy" type="Node3D" parent="." unique_id=1188426745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.75, 5.3856635, -27.943092)
+
+[node name="FoamCard-tyler-funks-triune_legacy" parent="Triune Legacy" unique_id=1578970834 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.25, 0.16433668, -0.056907654)
+page_text = "[b]Triune Legacy[/b] Hippo Warrior
+
+Model, materials, and (removed for exhibit) animation by Tyler Funk
+
+Triune Legacy released Apr 24, 2022. Tyler also led this project. It's a networked multiplayer PvE game built in Unity.
+
+Project lead, core gameplay, network code, player models (including materials and animations for both turtle and hippo), spider enemy, follow AI, stone and brick wall materials, level layouts, torch model, pickup orbs, lighting (baking and volumetric), health/mana functionality, trees, avatar switching, animation blending, water shader, UI, spellcasting, sword, rocks, grass, assorted bug fixing: Tyler Funk
+
+Crate with texture, player control fix, goblin enemy, in-game menus, options menu, menu color adjustments, pause menu: Patrick J Thompson
+
+Portal jet effects (with variations), torch flames, shockwave effect with distortion: Andy King
+
+Dungeon pillars and stone walls, spiderwebs, menu and logo improvements, chains, stair fix, crystals, candles with related flame effects, footstep integration: Christer \"McFunkypants\" Kaitila
+
+Barrel (model, materials, and two broken variations): Luis Montaña
+
+Heal sound, magic attack sound, melee attack sound: Rob Tunstall
+
+Dungeon music: Michael Fewkes
+
+Mute toggle, stone step sound: Stebs"
+
+[node name="Play Triune Legacy" parent="Triune Legacy" unique_id=336528026 instance=ExtResource("10_uhw7a")]
+unique_name_in_owner = true
+game_label = ""
+
+[node name="tyler-funks-triune_legacy-hippo_warrior-web_optimized" parent="Triune Legacy" unique_id=686728872 instance=ExtResource("13_6wb70")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.7643361, -1.1069107)
+
+[node name="Rovey" type="Node3D" parent="." unique_id=1259617772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.15, 5.3856635, -33.943092)
+
+[node name="FoamCard-Rovey" parent="Rovey" unique_id=1879965959 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.25, 1.2643366, -0.056907654)
+page_text = "[b]Rovey[/b] Player Hero Robot
+
+Model, materials, and (removed for exhibit) animation by Tyler Funk
+
+Developed Aug 30 - Nov 29, 2020
+
+Project lead, core gameplay, main Rovey animations (idle, walk, jump, fall), camera control, conveyor belt, lava launcher, waypoint system, moving platform support, spring pad, bounds detection, player health UI, alien egg, caledera scene and related model, title to options transitions, persistent menu options, jetpack bar, ship animation scene, story skip, checkpoint placement, pause screen: Tyler Funk
+
+Models (rock, volcanos, dead tree, dead grass variations, reeds, lollypop plant, trees, tentacle enemy, spiked vine, big leaf), initial jungle environment, tutorial scene, skybox, wind effect (tree, grass), jungle lighting: Marcel van Dijk
+
+Jungle/swamp level design, jetpack particles, story screen, space background, flip platform feature: Jeremiah Franczyk
+
+Additional player animations and related integration (landing, knockback stagger), jetpack control improvements for series of jumps:  Bjorn The Fire
+
+Bouncy castle (level, related models and materials, rainbow, pickups placement), bubble blower, beacon beam, additional conveyor work, navigation arrows, lava (texture, splash particles, lavafalls), projected platforming shadow, initial player particle systems, typewriter script: Christer \"McFunkypants\" Kaitila
+
+Music (lava, swamp/jungle, forest): Simon J Hoffiz
+
+Spaceship textures, swamp stump, lava platform, poison flower pod, bouncy castle lighting: Ulises Zamora Montes
+
+Player sound design, lava monster, advanced music system, sound integration: Michael Fewkes
+
+Metal platforms, grass and dirt platforms, temple model, collectible model: I-wei Chen
+
+Collectibles, pickups in tutorial, collectible counter: Carson Sanders
+
+Mine (model and implementation), roller enemy patrol bot: Trenton Pegeas
+
+Title screen layout, menu mouse control, opening menu sequence: Brian Nielsen
+
+Additional jungle stage decoration: Dani (Cassidy) Noble
+
+Jet pack tutorial area: Lexi \"LexiGameDev\" Kunkel
+
+Bounciness system: Kornel"
+
+[node name="Play Rovey" parent="Rovey" unique_id=1540370209 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0999999, 0)
+game_label = ""
+button_link = "https://tfunk.itch.io/rovey"
+
+[node name="rovey-web-pose2" parent="Rovey" unique_id=2142145679 instance=ExtResource("14_0v2dv")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.8499985, 1.8643365, -2.5069084)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Rovey/rovey-web-pose2" unique_id=1621770087]
+transform = Transform3D(1, 0, 0, 0, 0.57357645, -0.81915206, 0, 0.81915206, 0.57357645, -0.33333588, 0.0666666, 1.3666763)
+light_energy = 1.572
+light_size = 0.721
+light_specular = 10.671
+spot_range = 7.5
+spot_angle = 45.783707
+
+[node name="Chagamon" type="Node3D" parent="." unique_id=440883469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -40.5)
+
+[node name="WallDisplay" type="MeshInstance3D" parent="Chagamon" unique_id=829223025]
+transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_ud7m8")
+
+[node name="FoamCard" parent="Chagamon" unique_id=1181722741 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999954)
+page_text = "[b]Chagamon[/b] led by Vaan Hope Khani
+
+It's very rare for a board turn-based digital game to be developed in our community, but Chagamon is an original variation chess which mixes a few weakened well-known pieces (rooks and bishops can only move 5 spaces, knights move fully), no pawns, and a new objective: to get the key (king-like) piece to the opposite corner. Players each start with pieces in each corner, one for escort and one for defendint their keyhold. Due to how classic chess AI is programmed, similar alpha-beta pruning optimizations on predictions were equally useful to get the computer able to play well enough to at least avoid obvious oversights or blunders.
+
+JavaScript for HTML5 canvas, released July 2021.
+
+Project lead, original board game design, core gameplay, computer player AI and related optimizations, piece art, table art, win and lose conditions, sounds: Vaan Hope Khani
+
+Tutorial integration, menu toggle, instruction improvements, tooltip correction: Farah R
+
+Input refactor, UI fixes, reset button, button graphic, turn change: Vince McKeown
+
+Debug display, goal tile contrast change, AI help, turn menu options: Chris DeLeon
+
+Dashboard layout update: Patrick McKeown
+
+Team letter indicator: Filipe Dottori"
+
+[node name="Play Button" parent="Chagamon" unique_id=1650492858 instance=ExtResource("10_uhw7a")]
+unique_name_in_owner = true
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.7069092)
+game_label = ""
+button_link = "https://devpods.itch.io/chagamon"
+
+[node name="Flipside" type="Node3D" parent="." unique_id=1563114678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -37.6)
+
+[node name="WallDisplay" type="MeshInstance3D" parent="Flipside" unique_id=482301525]
+transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_1ny4i")
+
+[node name="FoamCard" parent="Flipside" unique_id=483271144 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999992)
+page_text = "[b]Flipside[/b] led by Ryan Malm
+
+Metroidvanias are a notoriously challenging genre. They need expansive environments, a variety of items and abilities that affect where the player can reach, variety in the tilesets, coherent world building, and come with an extremely high bar for the expected quality of game feel and animation. Flipside really shines in how well it got across the moment to moment feel of combat for the genre, with brilliant animations, tight controls and retro effects.
+
+JavaScript for HTML5 canvas, released Apr 2020.
+
+Project lead, main concept, core gameplay, flipspace growth, main level design (incl. hub), minimap, title screen, pixel fonts, additional player animations (EV suit, death, no gun crouch/idle), powerup effects, tiles (dirt), many player sounds, hover tooltips, portrait work, assorted bug fixes, map editor integration, UI design, bullet motion/collision, pooling, achievements, doors, boss concept, flying enemies, flipspace jetpack, parallax, environmental hazards, camera tracking: Ryan Malm
+
+GL renderer and all related fixes/optimizations, level design (Room04, Room06, Room13), flipspace distortion effect, hitbox fixes, health pickups visual, particle system improvements, flip slime, inverted plant tiles, hit flash, flip bird collisions, flip pig integration, flip crawler sprite, game save, level load/unload improvements: H Trayford
+
+Level design (final battle room, mountain bunker, Room10, Room07), robo tank (animation, AI, attack), switch puzzle triggers, tiles (greebles, panels, bolts, lights, tech) text wave effect, audio browser compatibility improvements, warp pads, gamepad support, ladders, glyph tiles, hub signs, additional sound integration, loading progress bar, flip spider, various effects (bolt thrower, landing, muzzle flash, sparks, flamethrower), additional error checking, assorted generated sounds: Christer \"McFunkypants\" Kaitila
+
+Player design improvements, jump/fall animations, air control fix, crouch, additional pause screen details, art and code for aiming up: Marc Silva
+
+Player top collision, gravity fix, rate of fire control, shot reallocation on death: Andrew Mushel
+
+5+ tilesets, song (\"Vanishing\"), enemy Slime animations, portraits art: Jeff \"Axphin\" Hanlon
+
+Music in 4 variations (\"Layers of Cool Lasers\"): Klaim (A. Joël Lamotte)
+
+Audio implementation (advanced; spatialization, ducking, track swapping, and more), volume controls: Michael Fewkes
+
+Creepy synthwave track: Stebs
+
+Assorted sound effects (environment, enemy, attacks, interface, pickups, and more), main dialog box functionality: Vaan Hope Khani
+
+RoboDrone logic: Michelly Oliveira
+
+Blue pipes tiles, OS compatibility fix: Gonzalo Delgado
+
+Animations (walk, idle, with and without gun), initial EV suit: Jeremiah Franczyk
+
+Pause menu, blocked movement while crouching: Matthew \"McCordinator\" McCord
+
+Practice commits: Ian Cherabier, Simon J Hoffiz"
+
+[node name="Play Button" parent="Flipside" unique_id=1887232626 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
+game_label = ""
+button_link = "https://devpods.itch.io/flipside"
+
+[node name="Kung Twu" type="Node3D" parent="." unique_id=772329911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -41.093094)
+
+[node name="WallDisplay KungTwu" type="MeshInstance3D" parent="Kung Twu" unique_id=1544124908]
+transform = Transform3D(-8.742278e-08, 0, -0.5, 0, 4, 0, 2, 0, -2.1855694e-08, 0.07262421, 1.6599998, 1.9151688)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_dbce3")
+
+[node name="FoamCard-kung twu" parent="Kung Twu" unique_id=1509171522 instance=ExtResource("11_qjn50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049999237, -0.28566313, 0.4930954)
+page_text = "[b]Kung Twu[/b] led by H Trayford
+
+This game, based on the lead's favorite classic fighting games, was also the only game created in our community over the years where the lead also created custom merch designs which were available to members.
+
+JavaScript for HTML5 canvas, released December 2019.
+
+Project lead, core gameplay (main movement, attacking, collision hitboxes, enemies, level structure), enemy AI, localization support, floor/roof parallax effect, foreground fade, assorted integration, game over and belt award screens, menu key support, gamepad support, assist mode options, prop collision, sprite atlas creation, tuning and bug fixes: H Trayford
+
+Main player animations (idle, punch, kick, falling, walk, blocking, crouch, crouch block, sweep kick), gameplay feedback: Marc Silva
+
+Title screen background art, boss sprites (most - adapted from player sprites), menu yin yang cursor, roof tiles, combat sound effects, title bird art, columns, floor boards effect, wall shadow effect, plain wall, zen ink logo rasterization, image loading improvement, level wall scrolls (x5), UI section border, boss animation timing tweaks, knockback sprites, atlas boss states, gameplay feedback: Jeff \"Axphin\" Hanlon
+
+Japanese letter support, controls remapping functionality, initial menu support, healthbar, sound effects (bone, low pain, steps, menu navigation, low health, 1up, swish), UI background, font system, art (lamp, table, statue, tapestry, carpet, tree, rock, bamboo, background spears, building, painting, broken vase), addl. Japanese localization, gameplay feedback: Vaan Hope Khani
+
+Whoosh air particles and related visual effects, decoration prop art system, keyboard control improvements, help screen, initial French localization, text drop shadow, sound debug toggle, knockouted out body collision and fade, dash blur, dust and smoke particles, knockout stars, hourglass for GUI, zen ink logo, performance optimizations, foosteps visuals, flash from damage, delay after player death, timing experimentation, gameplay feedback: Christer \"McFunkypants\" Kaitila
+
+Event-based input handler and related UI scripting, music fade transition support, advanced timers implementation, improved debug output, addl. extensive sound engine code: Aaron Ishibashi
+
+Composed boss music: Jaime Rivas
+
+Composed main gameplay music: Alan Zaring
+
+Spritesheets by belt color for player knockback, jump, and helicopter kick: Jeremiah Franczyk
+
+Mute toggle, all health meters, score reset bug fixes: Michelly Oliveira
+
+Boss spin kick implementation, enemy woosh dashes, localization tweaks: Stebs
+
+Camera movement, gamepad movement, gitignore addition: Evan Lindsay
+
+Idle animation hookup, addl. Japanese localization: Tyler Funk
+
+Spanish localization, slide during crouch, credits scroll and related browser interactions: Simon J Hoffiz
+
+Polish localization, extensive gameplay feedback: Kornel
+
+French localization: Klaim (A. Joël Lamotte)
+
+Additional French localization: Valentin Lemière
+
+Waterfall painting (based on in-game animation), player sweep attack bug fix: Brian J. Boucher
+
+Vase image, waterfall animation: Andy King
+
+Russian localization (initial), canvas CSS fixes: Oleksandr Dubrovskyi
+
+Player kick sound effects integration: Stephanie Patterson
+
+Background music integration: Eugene Meidinger
+
+Gameplay feedback: Bilal A. Cheema
+
+Linux case sensitivity fix: Randy Tan Shaoxian"
+
+[node name="Play Kung Twu" parent="Kung Twu" unique_id=1142013374 instance=ExtResource("10_uhw7a")]
+unique_name_in_owner = true
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
+game_label = ""
+button_link = "https://devpods.itch.io/kung-twu"
+
+[node name="Spark" type="Node3D" parent="." unique_id=201148637]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -38.1931)
+
+[node name="WallDisplay Spark" type="MeshInstance3D" parent="Spark" unique_id=107382453]
+transform = Transform3D(-8.742278e-08, 0, -0.5, 0, 4, 0, 2, 0, -2.1855694e-08, 0.07262421, 1.6599998, 1.9151688)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_g3ma1")
+
+[node name="FoamCard-Spark" parent="Spark" unique_id=285880758 instance=ExtResource("11_qjn50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049999237, -0.28566313, 0.49310303)
+page_text = "[b]Spark[/b] led by Tylor Allison
+
+Developed July 4 - Nov 21, 2021
+
+Core gameplay, project lead, NPC behaviors, main artist, primary writer, tutorial, UI framework and primitives, performance optimizations, environment design, building/furniture art, NPC and object interactions, pathfinding, fairy/gnome sprites, custom editor, particles, input handling, asset management, hints system: Tylor Allison
+
+Bar assets (including game cards), floor rune relay, rock relay integration, runes, vendor house flower pot update, spark flower animations, mute refactor, stairs, assorted beach shells, electric zap sound, plants (fern, wild flowers, large leaf plant, shrubs), door open/close sounds, rocks: Vince McKeown
+
+Tree, flower pot (including animation), sounds (fairy wings, wind chimes, silver and gold bells, gnome grumbling variations, cheers, sparks), additional sprite integration, gnome chatter, gloom and enlightened walk states, various scenery decoration improvements (vendor, plant variations, seashells, palm tree): Patrick McKeown
+
+Music: Alan Zaring
+
+Initial main menu functionality, options state, button sounds, music and sound volume sliders, door opening sound, additional level editing: Vaan Hope Khani
+
+Pillar activation sound, vendor sounds, gnome sweeping animation, action UI icons: Chris DeLeon
+
+Title screen decoration, minor tutorial editing, lamp post sound hookup: Christer \"McFunkypants\" Kaitila
+
+Story and dialog work (incl. Ciara, the barkeeper), updates to map areas for vendor and tower: Abhishek @akhmin_ak
+
+NPC morale and like/dislike indicators, indicators sprite sheet: Philip Greene
+
+Tinkerer shop sprites: Gonzalo Delgado"
+
+[node name="Play Spark" parent="Spark" unique_id=77382126 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.1000061)
+game_label = ""
+button_link = "https://tylorallison.itch.io/spark"
+
+[node name="HomeTeam All" parent="." unique_id=799548543 instance=ExtResource("19_pmofl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 6.7647943, -41.843094)
+game_label = "HomeTeam GameDev
+(Sep 2019-May 2025) "
+button_link = "https://itch.io/c/8560000/hometeam-sep-2019-may-2025-era-of-devpodsgg-games"
+button_interact_text = "139 games, HomeTeam (2019-2025) collection"
+credits = "Information here about HomeTeam years"
+painting_texture = ExtResource("20_6wb70")
+button_texture = ExtResource("20_6wb70")
+
+[node name="Foam Card" parent="HomeTeam All" index="0" unique_id=390590116]
+page_text = "Information here about HomeTeam years"
+
+[node name="ButtonClickLink" parent="HomeTeam All/Button Game" parent_id_path=PackedInt32Array(799548543, 1440399840) index="0" unique_id=1955919968]
+url = "https://itch.io/c/8560000/hometeam-sep-2019-may-2025-era-of-devpodsgg-games"
+
+[node name="Button image" parent="HomeTeam All/Button Game" parent_id_path=PackedInt32Array(799548543, 1440399840) index="1" unique_id=1896630648]
+transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 5.6853065, 0.46112013, 0.7685318)
+material_override = SubResource("StandardMaterial3D_0v2dv")
+
+[node name="GameLabel" parent="HomeTeam All/Button Game" parent_id_path=PackedInt32Array(799548543, 1440399840) index="2" unique_id=1183973093]
+transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 5.6782417, 0.66499996, 0.7606964)
+text = "HomeTeam GameDev
+(Sep 2019-May 2025) "
+
+[node name="PlayButtonStand" parent="HomeTeam All/Button Game" parent_id_path=PackedInt32Array(799548543, 1440399840) index="3" unique_id=432524272]
+transform = Transform3D(0.12470767, 0, 0.072000004, 0, 0.14400001, 0, -0.072000004, 0, 0.12470767, 5.4375877, -1, 0.8938675)
+
+[node name="CollisionShapeStand" parent="HomeTeam All/Button Game" parent_id_path=PackedInt32Array(799548543, 1440399840) index="4" unique_id=1668333291]
+transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.09999998, 0, -0.17320508, 5.436249, 0.4499998, 0.8715515)
+
+[node name="PlayStandInteractable" parent="HomeTeam All/Button Game" parent_id_path=PackedInt32Array(799548543, 1440399840) index="5" unique_id=1297663138]
+transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, 5.3429413, 0.3000002, 0.9831543)
+
+[node name="BasicCurvyFrame Test" parent="HomeTeam All" index="2" unique_id=1119403653]
+transform = Transform3D(-4.152582e-08, 0, -0.95, 0, 0.95, 0, 0.95, 0, -4.152582e-08, 0, 4.55, 0.20000458)
+
+[node name="Painting Image" parent="HomeTeam All/BasicCurvyFrame Test" index="2" unique_id=784914795]
+material_override = SubResource("StandardMaterial3D_3uwje")
+
+[node name="Speaker" parent="HomeTeam All" index="4" unique_id=1668457512]
+visible = false
+
+[editable path="HomeTeam All"]
