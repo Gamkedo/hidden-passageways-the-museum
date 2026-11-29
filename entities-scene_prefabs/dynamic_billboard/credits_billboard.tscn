@@ -189,7 +189,7 @@ theme_override_constants/v_separation = 12
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Credits are so far:"
+text = "Credits so far:"
 label_settings = SubResource("LabelSettings_x78ms")
 
 [node name="Label2" type="Label" parent="SubViewportContainer/SubViewport/BillboardDisplay/MarginContainer/ScrollContainer/ScrollContents/GridContainer" unique_id=1126279996]
@@ -251,7 +251,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Christer Kaitila: Reflecive windows, textures (concrete, ceiling, bark, grass), classical museum building & textures, outdoor hills model, exterior lights, tree models, museum rope barrier, stair railing, ticket logo, ionic column, skybox, gamepad UI, voxel models, assorted fixes, road and sidewalk, quoins, texture/lighting optimizations, baseboards, (Unity-side, coming soon) castle area"
+text = "Christer Kaitila: Reflecive windows, textures (concrete, ceiling, bark, grass), classical museum building & textures, outdoor hills model, exterior lights, tree models, museum rope barrier, stair railing, ticket logo, ionic column, ducts, display cases, birds, skybox, gamepad UI, voxel models, assorted fixes, road and sidewalk, quoins, texture/lighting optimizations, baseboards, (Unity-side, coming soon) castle area"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -341,7 +341,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "YOUR NAME HERE? Join us! DevPods.gg"
+text = "Playtesting (not Dev Pods members): Lauren Hinkle, David J. Smith, Colin Schulte"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -350,6 +350,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
+text = "YOUR NAME HERE? Join us! DevPods.gg"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -358,7 +359,6 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "The list will now repeat"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -367,6 +367,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
+text = "The list will now repeat"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
