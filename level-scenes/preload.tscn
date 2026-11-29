@@ -122,7 +122,9 @@ grow_horizontal = 2
 grow_vertical = 0
 scale = Vector2(0.46044305, 0.46901536)
 theme_override_font_sizes/font_size = 15
-text = "May take a minute or two, especially in Firefox. Starts faster in Chrome."
+text = "May take a minute or two, especially in Firefox. Starts faster in Chrome.
+(On some computers it seems to get stuck, we're looking into a fix!)"
 label_settings = SubResource("LabelSettings_xteo1")
+horizontal_alignment = 1
 
 [connection signal="finished" from="PrecompilationMain" to="." method="_on_precompilation_main_finished"]

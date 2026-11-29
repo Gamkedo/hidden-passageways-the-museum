@@ -189,7 +189,7 @@ theme_override_constants/v_separation = 12
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Credits so far:"
+text = "Credits so far (last updated Nov 29, 2026):"
 label_settings = SubResource("LabelSettings_x78ms")
 
 [node name="Label2" type="Label" parent="SubViewportContainer/SubViewport/BillboardDisplay/MarginContainer/ScrollContainer/ScrollContents/GridContainer" unique_id=1126279996]
