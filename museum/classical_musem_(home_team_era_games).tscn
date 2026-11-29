@@ -16,10 +16,17 @@
 [ext_resource type="PackedScene" uid="uid://cbkiyqxl4ekkp" path="res://models/rovey_web_pose.tscn" id="14_0v2dv"]
 [ext_resource type="Texture2D" uid="uid://bgy6qcncki2pl" path="res://textures/signage/chagamon.jpg" id="15_3uwje"]
 [ext_resource type="Texture2D" uid="uid://cgswk0n85vh3g" path="res://textures/signage/hometeam-flipside.jpg" id="16_il71g"]
+[ext_resource type="Texture2D" uid="uid://b8any8vtdm4qq" path="res://textures/signage/hometeam-warped-radar.jpg" id="17_4remi"]
+[ext_resource type="Texture2D" uid="uid://dec8pw30738x4" path="res://textures/signage/hometeam-hard-glitch.jpg" id="17_gg7dw"]
 [ext_resource type="Texture2D" uid="uid://crkn47wclfut7" path="res://textures/signage/kung-twu.jpg" id="17_mkb2s"]
 [ext_resource type="Texture2D" uid="uid://drtlx5evjndsg" path="res://textures/signage/hometeam-spark.jpg" id="18_4remi"]
+[ext_resource type="Texture2D" uid="uid://bygtfol8sf174" path="res://textures/signage/hometeam-daggers-gate.jpg" id="18_6wb70"]
+[ext_resource type="Texture2D" uid="uid://b16rhad5c4k21" path="res://textures/signage/hometeam-nethercard-kingdom.jpg" id="18_gg7dw"]
+[ext_resource type="Texture2D" uid="uid://uyci0yomt4ca" path="res://textures/signage/hometeam-strike-out.jpg" id="19_0v2dv"]
 [ext_resource type="PackedScene" uid="uid://coqvyei5w8brk" path="res://game wall pictures/frame_button_credits.tscn" id="19_pmofl"]
 [ext_resource type="Texture2D" uid="uid://cl0thrcbsb4kr" path="res://game wall pictures/ready-to-use/hometeam nov 2019-april 2025/hometeam-all.png" id="20_6wb70"]
+[ext_resource type="Texture2D" uid="uid://blbvb3u3e8jc0" path="res://textures/signage/hometeam-in-a-far-ship-darkly.jpg" id="20_il71g"]
+[ext_resource type="Texture2D" uid="uid://wy06v6b06011" path="res://textures/signage/hometeam-towers-of-space.jpg" id="21_mkb2s"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_gg7dw"]
 
@@ -31,9 +38,37 @@ albedo_texture = ExtResource("15_3uwje")
 shading_mode = 0
 albedo_texture = ExtResource("16_il71g")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fk7tk"]
+shading_mode = 0
+albedo_texture = ExtResource("17_gg7dw")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nwlf2"]
+shading_mode = 0
+albedo_texture = ExtResource("17_4remi")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g6y80"]
+shading_mode = 0
+albedo_texture = ExtResource("18_gg7dw")
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dbce3"]
 shading_mode = 0
 albedo_texture = ExtResource("17_mkb2s")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_il71g"]
+shading_mode = 0
+albedo_texture = ExtResource("18_6wb70")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mkb2s"]
+shading_mode = 0
+albedo_texture = ExtResource("19_0v2dv")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4remi"]
+shading_mode = 0
+albedo_texture = ExtResource("20_il71g")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gg7dw"]
+shading_mode = 0
+albedo_texture = ExtResource("21_mkb2s")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g3ma1"]
 shading_mode = 0
@@ -359,7 +394,7 @@ size = Vector3(1.2, 4.2, 2.2)
 material = ExtResource("4_gdldj")
 
 [node name="hole-cut9" type="CSGBox3D" parent="Museum Classical (Oct 2019-mid 2025)" unique_id=1221300334]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.333328, -3.25, 4.9214306)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.333328, -3.25, 4.97143)
 operation = 2
 size = Vector3(1, 4, 2)
 material = ExtResource("4_gdldj")
@@ -403,7 +438,7 @@ size = Vector3(1.2, 4.2, 2.2)
 material = ExtResource("4_gdldj")
 
 [node name="hole-cut13" type="CSGBox3D" parent="Museum Classical (Oct 2019-mid 2025)" unique_id=1356164701]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.43333, -3.25, 4.9214306)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.43333, -3.25, 4.97143)
 operation = 2
 size = Vector3(1, 4, 2)
 material = ExtResource("4_gdldj")
@@ -1034,6 +1069,168 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.05
 game_label = ""
 button_link = "https://devpods.itch.io/flipside"
 
+[node name="Hard Glitch" type="Node3D" parent="." unique_id=279985525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 6.5, -37.649998)
+
+[node name="WallDisplay" type="MeshInstance3D" parent="Hard Glitch" unique_id=1426484107]
+transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_fk7tk")
+
+[node name="FoamCard" parent="Hard Glitch" unique_id=1164020877 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999992)
+page_text = "[b]Hard Glitch[/b]
+
+Developed May 17 - Oct 11, 2020
+
+(Updated Dec 2021!)
+
+Project lead, core gameplay functionality, level generation, turn system, animation code, agents/actors system, FSM v2, actions framework, in-game editor, input handling, UI, optimizations, asset integration, menus, original placeholder art, event debug display, NPCs behavior (LifeForms, Virus, Anti-Virus, Programs, etc.), game end, spawn code, actions (jump, pull, swap, void, take item, repair, copy, others), fog of war, field of view, shadows, camera logic, main palette, many crash fixes and tuning tweaks, inventory, crypto key authoring, loading screen, help text: Klaim (A. Joël Lamotte)
+
+Particle systems (glitch, trace, scan, portal, spawn, missile, color, spark, repair, wait, hex spin, lightning jump, fade, explosion swirl, blip edge pathing), procedural tile selection and wall generation, FX randomization, wall tiles art, decrypt/triangle animations, mock ups (tile bg, walls, void, experimentation with negative space/holes, perspective, color tests), color adjustments, moving wall v2, level design concepts art, floor art, NPC wait animation, warm and cool level themes, lots of asset and code cleanup, additional tile type rules, seam fix, take/drop animations, move animations, highlights art v2, laser walls, tile overlay, title screen background: Tylor Allison
+
+Soundtrack (in-game, levels, victory, game over, transitions), all sound effects (jump, gameplay, UI, movement, explosions, decrypt, editor), audio normalization, assorted sound integration: Roc Lee
+
+Description animation and related background, level transitions, character art mock ups and final (virus sprite, slime, life-forms, glitches, program, microcode, anti-virus, virus, additional animations), detailed playtesting, palette tweaks, font selection, texts: Ashleigh M.
+
+Crypto key and crypto file art, items art, Assorted docs images, action and item icons, additional UI and menu art, color corrections, highlight art v1, moving wall art v1: Dani (Cassidy) Noble
+
+Vector/math code improvements, audio system, one shot audio integration, music stream support, poositional audio, volume controls, mute toggle: Andrew Mushel
+
+Cursor art, including variants and hand icons: Andy King
+
+State machine v1: Allan Regush
+
+Pause menu options: Jonathan Peterson
+
+Item sprites (Memory Trasher, Zip, Thread-Pool, Computer Cluster, Cloner), tool to check items sprites against levels contrasts: Patrick McKeown
+
+Special thanks (practice commit - welcome!), playtesting: Antonio Malafronte"
+
+[node name="Play Button" parent="Hard Glitch" unique_id=738681937 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
+game_label = ""
+button_link = "https://klaim.itch.io/hardglitch"
+
+[node name="Warped Radar" type="Node3D" parent="." unique_id=1868151749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -25.9307)
+
+[node name="WallDisplay" type="MeshInstance3D" parent="Warped Radar" unique_id=1457649119]
+transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_nwlf2")
+
+[node name="FoamCard" parent="Warped Radar" unique_id=377780166 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999954)
+page_text = "[b]Warped Radar[/b]
+
+Developed Nov 18, 2018 to Feb 17, 2019
+
+Main concept and project co-lead, base functionality for prototype, John character, dialog system code and original format, inventory code, pixel doubling, panning camera, room loading, dialog mouth animations, animation code, level editor, store front art, multiple choice dialog feature, cutscene code, John and Rose dialog portraits, fade effect, Julie's store song: Kise
+
+Project co-lead, city tile and building art, decorative detail tiles art, overworld and interiors level design, depth layer layout, doorway arch effect, story revision, bloom implementation, Tiled integration, drawing optimization code, assorted bugfixes, integrated end game art: Ryan Malm
+
+Dialog editor (development authoring tool), tile and object culling render optimizations, character-to-character collisions, depth sorting implementation, enter/exit room functionality, Tiled integration, character integration (Rose, Julie, Uncle Dave, Agent Jen, Fusion, Cat Man, Cop, Detective Dan), event manager, bug fixes, conversation tweaks, obtainable and interactive item implementation, character motion fixes, NPC movement implementation, obtainable items improvements, accusation code, integration of Fusion alley dealer and Jen story gameplay events, additional NPC placement, dialog bug fix, Alex integration, mouth setup for Fusion/Alex/Jen, game end text: H Trayford
+
+City background song, inventory items including motherboard and memory chip (early design), web audio implementation, code reorganization, car horns and other ambient city noise, volume mixing, song integration, additional bug fixes, inventory sounds, item pickup sound: Stebs
+
+Character designer template, John directional animations, Rose directional animations, speed tuning, welcome sign, Dave sprite, cat portrait sprite, fusion character portrait, opening story, Alex portrait and sprite animations, cop portrait badge, touch ups to match sprites and portraits of Dan and Cop: Jeff \"Axphin\" Hanlon
+
+Debug mode, pause, vehicle art, menu code, custom font selection, furniture art, mute functionality: Vaan Hope Khani
+
+WASD and gamepad input, weather effects, agent portrait, animation bugfix, dust particles, diagonal wall sliding, collision optimizations, car movement, intro and endgame text scroller, talking text fade, tile gap fix: Christer \"McFunkypants\" Kaitila
+
+Responsive CSS, level editor improvements, input code improvements, additional refactoring and cutscene code organization, cutscene timing tuning: Randy Tan Shaoxian
+
+Wall collision code, cat character sprite, additional voxel drafts: Jaime Rivas
+
+Agent sprite animations, Cop sprite animations, Cop portrait: Marc Silva
+
+Dialog starts when near character, pause when clicked away, in-game labels implementation, help screen, debug text: Michelly Oliveira
+
+End Scene/Credits roll song, Main Menu song, song played on winning the game, mechanical grinding sounds: Chris Markle
+
+Julie portrait with emotion frames, Julie sprite animations: Charlene A.
+
+Screen transition effects, main menu and game start music integration, cursor fixes: Trolzie
+
+Inventory text wrap, inventory audio fix, browser sound compatibility improvements: Praneil Kamat
+
+John's room/intro song, and Dave's House song: Klaim (A. Joël Lamotte)
+
+City song played after the crime scene is visited: Cecilia Borges
+
+Synthwave song, busy street sounds: Shaun Lindsley
+
+Walking speed adjustments, text editing, help with internal QA testing: Kirvee
+
+Collision debugging visualization, police portrait import: Terrence McDonnell
+
+Item pickup notification: Jeremy Jackson
+
+Street lamp, fixed dialog/collision related bug: Brian J. Boucher
+
+Additional word wrap fixes: Rémy Lapointe
+
+Title and ending voxel renders: Chris DeLeon
+
+"
+
+[node name="Play Button" parent="Warped Radar" unique_id=996490545 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.7069092)
+game_label = ""
+button_link = "https://devpods.itch.io/warped-radar"
+
+[node name="Nethercard Kingdom" type="Node3D" parent="." unique_id=1310980801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -23.030699)
+
+[node name="WallDisplay" type="MeshInstance3D" parent="Nethercard Kingdom" unique_id=1549154037]
+transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_g6y80")
+
+[node name="FoamCard" parent="Nethercard Kingdom" unique_id=1760494416 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999992)
+page_text = "[b]Nethercard Kingdom[/b]
+
+Developed Oct 13, 2019 - Jan 12, 2020
+
+Project lead, original prototype, core gameplay programming (battles, units, AI, deck builder, card upgrading, saving/loading game state, fire spreading mechanic), UI and cards layouts, UI animations, card shuffle and reveal animations, level design, game progression and game balancing, spell functionality, mana logic, visual style direction, damage value pop outs, debug functionality, related interaction feedback (juice), assorted integration and bug fixing, character movement animations and effects (death, hit, healing, shock), sound effects (lightning, healing): Kornel
+
+Deck builder UI interaction improvements (including drag and drop), in-game card polish, assorted bug fixes, automatic card draw movements, grass animation, ocean of strength music, melee animation code, base destruction effect, card upgrade animation, world map, world map zoom transition, game transition effects, map scrolling: Bilal A. Cheema
+
+Design and creation of custom unit card editor (internal/dev-only use), battlefield projectile functionality, projectile arrow art: Brian Nielsen
+
+Battle music and world map music: Alan Zaring
+
+Volume slider improvements, deck building music, pause screen interaction fix: Michael Fewkes
+
+Pause menu functionality, assorted sounds (cards, hand, win and loss, UI buttons, weapons, castle damage, fireball): Vaan Hope Khani
+
+Background environment art and related weather/water effects, scene decoration sprites, boot prints, leader titan castle art, hidden \"retro effect,\" castle arrow defense volleys, castle damage states: Christer \"McFunkypants\" Kaitila
+
+Game speed slider, catapult unit mechanics and art: Barış Köklü
+
+Custom mouse cursors: Klaim (A. Joël Lamotte)
+
+Main menu music: Jaime Rivas
+
+Unit HP bars: Randy Tan Shaoxian
+
+Mana debug cheat: Cole Andress
+
+Credits text: Chris DeLeon
+
+
+Special thanks to HomeTeam GameDev trainers who helped with this project: Kyle Anderson (art), Kartik Kini (UI and effects) and Chris DeLeon for continuous support and guidance
+
+"
+
+[node name="Play Button" parent="Nethercard Kingdom" unique_id=1727490418 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
+game_label = ""
+button_link = "https://kornel.itch.io/nethercard-kingdom"
+
 [node name="Kung Twu" type="Node3D" parent="." unique_id=772329911]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -41.093094)
 
@@ -1103,6 +1300,164 @@ unique_name_in_owner = true
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
 game_label = ""
 button_link = "https://devpods.itch.io/kung-twu"
+
+[node name="DaggersGate" type="Node3D" parent="." unique_id=1115547230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -26.443094)
+
+[node name="WallDisplay DaggersGate" type="MeshInstance3D" parent="DaggersGate" unique_id=1418128288]
+transform = Transform3D(-8.742278e-08, 0, -0.5, 0, 4, 0, 2, 0, -2.1855694e-08, 0.07262421, 1.6599998, 1.9151688)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_il71g")
+
+[node name="FoamCard-DaggersGate" parent="DaggersGate" unique_id=828004015 instance=ExtResource("11_qjn50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049999237, -0.28566313, 0.4930954)
+page_text = "[b]Dagger's Gate[/b]
+
+Developed Jan 31 - May 23, 2021
+
+Project lead, initial gameplay, quest authoring, collisions, unvisited areas hidden, door puzzle functionality, instructions, main character code, reference gathering, object interaction, sounds (mana, health, doors, pot breaking, coin pickup, arrow collection), potions (mana, healing), art (ax dwarf with animations, coins, pot), pathfinding, drops (health, arrows, coins), slime enemy, debug cheats, audio code, trap damage, pickups (heart, bow), player health display, object runes, object carrying, Godwin, level design (water rooms, wind rooms, town interior connections), tiles (wooden floors, benches, altar, church parts, dresser, cabinet, bed, painting, money box, bridge), store NPC art (alchemist, fletcher), music integration: Vince McKeown
+
+Asset system, enemy AI, expanded custom level editor functionality, sprite sheet loader, art (player sprite), grid system double door, tall sprite support, animation features, camera code, display optimizations, chest opening, collision improvements, entity definition tables, UI code, equipment menu, mouse control, melee animation, goblin loot drops, loot table, breakability, arrow attack, 9-slice support, dialog box system, button art integration, button frame colors, quest screen, text wrap, npc interaction, magic attacks, pit variants, particle systems, shops (alchemist, fletcher), healer interface, assorted bug fixes, wall traps, poison, reset button, chasm, elder NPCs, storyline setup, loading fade, additional level design and related art (incl. church, cellar, caves), gem respawn: Tylor Allison
+
+Sprites (sword, fire wand, tunics, chest, heart pieces, goblins, windows, mana drop, button frame improvements, stairs, buildings, spear gate animation, burning village, majority of tiles), color palette, text draw code, basic map editor (core functionality, layers, painting), initial title screen, CSS style, font selection, level design (goblin cave, temple, entryway, dungeon design, fire puzzles), teleport, additional music (shop): Kyle Knutson
+
+Dungeon music: Alan Zaring
+
+New puzzle level, final dungeon, sounds (slime movement, player hurt, all goblin noise): Vaan Hope Khani
+
+Sound integration, alternative floor tile asset: Grygoriy Kulesko
+
+Breakable vase (sprite, destruction behavior, animation): Cam Newton
+
+Dark wall tile and green growth variant: MrPhil (Philip Ludington)
+
+Mana regeneration: Filipe Dottori
+
+Compile credits, minor git state assist: Chris DeLeon
+
+Practice commit: Robin Scott"
+
+[node name="Play DaggersGate" parent="DaggersGate" unique_id=1093014767 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
+game_label = ""
+button_link = "https://devpods.itch.io/daggers-gate"
+
+[node name="Strike Out" type="Node3D" parent="." unique_id=1221158744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -23.593094)
+
+[node name="WallDisplay Strike Out" type="MeshInstance3D" parent="Strike Out" unique_id=1343988933]
+transform = Transform3D(-8.742278e-08, 0, -0.5, 0, 4, 0, 2, 0, -2.1855694e-08, 0.07262421, 1.6599998, 1.9151688)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_mkb2s")
+
+[node name="FoamCard-Strike Out" parent="Strike Out" unique_id=967647289 instance=ExtResource("11_qjn50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049999237, -0.28566313, 0.4930954)
+page_text = "[b]Strike Out[/b]
+
+Developed Jul 26 - Nov 1, 2020
+
+Project Lead, core gameplay systems, characters and environment art, animations, most UI functionality, story: Dani (Cassidy) Noble
+
+Music (battle, menu, main, and elsewhere), sounds, audio code integration: Roc Lee
+
+Skyboxes (cloudy blue and red sunset), UI visuals, font selection, additional UI hookups and tweaks, QA testing: Andy King
+
+Additional art concept sketches: Ashleigh M.
+
+Announcer 1 (energetic) Voice Over: Justin Chin
+
+Announcer 2 (serious) Voice Over: H Trayford
+
+Special Thanks for code review and structure: Jonas Bötel"
+
+[node name="Play Strike Out" parent="Strike Out" unique_id=1710288018 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
+game_label = ""
+button_link = "https://chaoticplay.itch.io/strike-out"
+
+[node name="In a Far Ship Darkly" type="Node3D" parent="." unique_id=405228273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 61.100002, 7.0856633, -26.443094)
+
+[node name="WallDisplay In a Far Ship Darkly" type="MeshInstance3D" parent="In a Far Ship Darkly" unique_id=751175700]
+transform = Transform3D(-8.742278e-08, 0, -0.5, 0, 4, 0, 2, 0, -2.1855694e-08, 0.07262421, 1.6599998, 1.9151688)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_4remi")
+
+[node name="FoamCard-In a Far Ship Darkly" parent="In a Far Ship Darkly" unique_id=1808021216 instance=ExtResource("11_qjn50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049999237, -0.28566313, 0.4930954)
+page_text = "[b]In a Far Ship Darkly[/b]
+
+Developed Jan 24 - Apr 25, 2021
+
+Project lead, core gameplay, player movement, camera code, player model, lighting, main environment design, original controls, inverse kinematics setup and tuning, animations, reactor, post processing, greebling, tunnel obstacles, cables, softshape workflow, shaders (vertex color/alpha, crepuscular beams, hologram, pulsing), additional integration: Andy King
+
+Power room setup, door model and related integration, quality settings, interactive menu, input device detection, additional input experiments/tuning, assorted bug fixing, pause menu polish: Zac Bogner
+
+Mute feature, thrust particle systems, powerup implementation, sequence puzzle script, improved animation support, initial options menu including sound mixer, pause key: Antti Lipsanen
+
+Ambient music, sounds (drone hum, collision, menu button, door opening, cable drop): Andrew Hind
+
+Music manager with example layers, music integration: Mark McCorkle
+
+All dialogue scripts: Himar Gil Hernandez
+
+Control panel model/materials, bulbous plant (concepts, model, UV): Tyler Pelaez
+
+Door script: Sergio Ferrer
+
+Test shelf: Ryan Lewis
+
+Demo test scene: Ben Stone"
+
+[node name="Play In a Far Ship Darkly" parent="In a Far Ship Darkly" unique_id=1911039177 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
+game_label = ""
+button_link = "https://devpods.itch.io/in-a-far-ship-darkly"
+
+[node name="Towers of Space" type="Node3D" parent="." unique_id=2068820582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 61.100002, 7.0856633, -23.593094)
+
+[node name="WallDisplay Towers of Space" type="MeshInstance3D" parent="Towers of Space" unique_id=1723999519]
+transform = Transform3D(-8.742278e-08, 0, -0.5, 0, 4, 0, 2, 0, -2.1855694e-08, 0.07262421, 1.6599998, 1.9151688)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_gg7dw")
+
+[node name="FoamCard-Towers of Space" parent="Towers of Space" unique_id=1140750330 instance=ExtResource("11_qjn50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049999237, -0.28566313, 0.4930954)
+page_text = "[b]Towers of Space[/b]
+
+Developed Mar 7 - Jul 9, 2017
+
+Team lead, programming, AP Tower model, Simple/Faster enemy models, Cube model: Caspar Dunant
+
+Double barrel tower, programming: Rémy Lapointe
+
+Projectiles, explosion effects, music: Christer \"McFunkypants\" Kaitila
+
+Tower selection, UI setup: Renaud Marshall
+
+UI art, story: Kirvee
+
+Tower build effect: Nicholas Polchies
+
+Tower build drone model: Andy King
+
+Shooting enemy models, cube models: Cameron Button
+
+Waves timer, UI: Marcus Silva
+
+Level design, programming, gameplay programming: Kornel
+
+Sounds, music: Michael Fewkes
+
+Sounds: Dedrick Sarzaba
+
+Black hole: Sergio Solorzano"
+
+[node name="Play Towers of Space" parent="Towers of Space" unique_id=1214536306 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
+game_label = ""
+button_link = "https://spadxiii.itch.io/towers-of-space"
 
 [node name="Spark" type="Node3D" parent="." unique_id=201148637]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -38.1931)
