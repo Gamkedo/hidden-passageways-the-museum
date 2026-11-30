@@ -30,6 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://d32rjv0fn7cyd" path="res://game wall pictures/ready-to-use/colleges/gcs 2004-2007/sdb-mlabdesktop.jpg" id="26_atkvi"]
 [ext_resource type="Texture2D" uid="uid://cw50gthdmmhmp" path="res://game wall pictures/ready-to-use/colleges/vgdev 2010-2014/pipeman2.png" id="26_klq8b"]
 [ext_resource type="Texture2D" uid="uid://c4ddb55sy2xu2" path="res://game wall pictures/ready-to-use/colleges/vgdev 2010-2014/pipeman3.png" id="27_07s3j"]
+[ext_resource type="PackedScene" uid="uid://cjkag3xy0cbys" path="res://entities-scene_prefabs/interaction/play_game_simplebutton.tscn" id="28_ardxd"]
 [ext_resource type="Texture2D" uid="uid://o0fha6cxu8av" path="res://game wall pictures/ready-to-use/colleges/vgdev 2010-2014/pipeman-title.png" id="28_lfsno"]
 [ext_resource type="Texture2D" uid="uid://wn1xwh1mfni7" path="res://textures/signage/vgdev-logo.png" id="28_shjb5"]
 [ext_resource type="Texture2D" uid="uid://dd2evpwm56p3c" path="res://game wall pictures/ready-to-use/colleges/vgdev 2010-2014/vgdev-attack-of-the-cubes2.jpg" id="33_lfsno"]
@@ -574,6 +575,21 @@ transform = Transform3D(2.9802322e-08, 0, -0.375, 0, 1.125, 0, 1.5, 0, 7.450581e
 mesh = SubResource("QuadMesh_7tbbo")
 surface_material_override/0 = SubResource("StandardMaterial3D_shjb5")
 
+[node name="Play Game Simplebutton" parent="College Clubs Exhibit/VGDev and GCS placeholders/GCS Exhibit Wall" unique_id=2050546016 instance=ExtResource("28_ardxd")]
+transform = Transform3D(0.0035884555, 0, -0.9999938, 0, 1.0000001, 0, 0.9999938, 0, 0.0035884555, -0.24027538, -0.8743628, -11.152677)
+button_link = "https://www.gamecreation.org/"
+button_interact_text = "Visit the Website"
+
+[node name="Credits Foam Card Viewable2" parent="College Clubs Exhibit/VGDev and GCS placeholders/GCS Exhibit Wall" unique_id=1338758670 instance=ExtResource("13_x36ia")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, -0.18544106, -0.82024384, -9.940103)
+page_text = "Game Creation Society. 2004-present
+
+More information coming soon, including credits about the the games with screenshots shown to the right. There will also be some notes about the first guest speakers (Jesse Schell! Colleen McCreary! Jeremy Andersen of Budcat Creations) and information about how the proces was different from Dev Pods (ex. mock-up screenshots were part of the pitch).
+
+Not all games to the right were led by or even involved the founder of Dev Pods, they're included here as examples of what team freeware looked like when the club was new. Game engines of the modern kind were unavailable, most of the games were built with C++ and graphics/input frameworks like Allegro, DirectX, OpenGL or SDL.
+
+The current student group has no affiliation with Dev Pods, and the founder of Dev Pods hasn't been part of the community since 2007 (though he is sometimes in touch for online alumni meetups)."
+
 [node name="VGDev Exhibit Wall" type="MeshInstance3D" parent="College Clubs Exhibit/VGDev and GCS placeholders" unique_id=1155530917]
 transform = Transform3D(-0.87461895, 0, 0.48480907, 0, 0.9999998, 0, -0.48480907, 0, -0.87461895, 8.4667015, -20.126831, -2.4924443)
 mesh = SubResource("BoxMesh_y5qfa")
@@ -672,3 +688,19 @@ surface_material_override/0 = SubResource("StandardMaterial3D_fr3i2")
 transform = Transform3D(-1.2759119e-07, 0, -0.37500024, 0, 1.1249998, 0, 1.500001, 0, -3.1897798e-08, -0.13999905, -0.43855095, 3.532064)
 mesh = SubResource("QuadMesh_7tbbo")
 surface_material_override/0 = SubResource("StandardMaterial3D_k20w1")
+
+[node name="Play Game Simplebutton2" parent="College Clubs Exhibit/VGDev and GCS placeholders/VGDev Exhibit Wall" unique_id=982306153 instance=ExtResource("28_ardxd")]
+transform = Transform3D(-4.3711424e-08, 0, -1.0000008, 0, 1.0000001, 0, 1.0000008, 0, -4.3711424e-08, -0.20492643, -0.8169193, 8.957909)
+game_label = ""
+button_link = "https://www.gtvgdev.com/"
+button_interact_text = "Visit the Website"
+
+[node name="Credits Foam Card Viewable" parent="College Clubs Exhibit/VGDev and GCS placeholders/VGDev Exhibit Wall" unique_id=1300151010 instance=ExtResource("13_x36ia")]
+transform = Transform3D(1.0000008, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000008, -0.13048524, -0.67181396, 8.5575)
+page_text = "VGDev.
+
+More information coming soon, including credits about the the games with screenshots shown to the left.
+
+Not all games to the left were led by or even involved the founder of Dev Pods, they're included here as examples of what team freeware looked like when the club was new. At this time about half the teams used Flash and the other half used Unity, which in 2010 was still newish but picking up popularity after it was used for some indie games a few years prior (such as Off-Road Velociraptor Safari in 2008, no affiliation with VGDev or Dev Pods). Several of the games were programmed using mxmlc to compile as3 from terminal, generating a Flash .swf web game without using the Flash animation software.
+
+The current student group has no affiliation with Dev Pods, and the founder of the club / Dev Pods hasn't been part of the community since 2014 (though he is sometimes in touch for online alumni meetups)."
