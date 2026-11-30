@@ -21,11 +21,14 @@
 [ext_resource type="Texture2D" uid="uid://crkn47wclfut7" path="res://textures/signage/kung-twu.jpg" id="17_mkb2s"]
 [ext_resource type="Texture2D" uid="uid://drtlx5evjndsg" path="res://textures/signage/hometeam-spark.jpg" id="18_4remi"]
 [ext_resource type="Texture2D" uid="uid://bygtfol8sf174" path="res://textures/signage/hometeam-daggers-gate.jpg" id="18_6wb70"]
+[ext_resource type="Texture2D" uid="uid://c3w8eb8b53qh7" path="res://textures/signage/hometeam-half-metal.jpg" id="18_dbce3"]
 [ext_resource type="Texture2D" uid="uid://b16rhad5c4k21" path="res://textures/signage/hometeam-nethercard-kingdom.jpg" id="18_gg7dw"]
 [ext_resource type="Texture2D" uid="uid://uyci0yomt4ca" path="res://textures/signage/hometeam-strike-out.jpg" id="19_0v2dv"]
+[ext_resource type="Texture2D" uid="uid://cawcmhevuopeh" path="res://textures/signage/hometeam-optiverse-origins.jpg" id="19_g3ma1"]
 [ext_resource type="PackedScene" uid="uid://coqvyei5w8brk" path="res://game wall pictures/frame_button_credits.tscn" id="19_pmofl"]
 [ext_resource type="Texture2D" uid="uid://cl0thrcbsb4kr" path="res://game wall pictures/ready-to-use/hometeam nov 2019-april 2025/hometeam-all.png" id="20_6wb70"]
 [ext_resource type="Texture2D" uid="uid://blbvb3u3e8jc0" path="res://textures/signage/hometeam-in-a-far-ship-darkly.jpg" id="20_il71g"]
+[ext_resource type="Texture2D" uid="uid://dtein07ovi2rr" path="res://textures/signage/hometeam-flick-tactics.jpg" id="20_nwlf2"]
 [ext_resource type="Texture2D" uid="uid://wy06v6b06011" path="res://textures/signage/hometeam-towers-of-space.jpg" id="21_mkb2s"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_gg7dw"]
@@ -41,6 +44,18 @@ albedo_texture = ExtResource("16_il71g")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fk7tk"]
 shading_mode = 0
 albedo_texture = ExtResource("17_gg7dw")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nrtmc"]
+shading_mode = 0
+albedo_texture = ExtResource("18_dbce3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_14x34"]
+shading_mode = 0
+albedo_texture = ExtResource("19_g3ma1")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0t5xv"]
+shading_mode = 0
+albedo_texture = ExtResource("20_nwlf2")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nwlf2"]
 shading_mode = 0
@@ -1070,7 +1085,7 @@ game_label = ""
 button_link = "https://devpods.itch.io/flipside"
 
 [node name="Hard Glitch" type="Node3D" parent="." unique_id=279985525]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 6.5, -37.649998)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6134973, 6.5, -37.649998)
 
 [node name="WallDisplay" type="MeshInstance3D" parent="Hard Glitch" unique_id=1426484107]
 transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
@@ -1111,6 +1126,121 @@ Special thanks (practice commit - welcome!), playtesting: Antonio Malafronte"
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
 game_label = ""
 button_link = "https://klaim.itch.io/hardglitch"
+
+[node name="Half Metal" type="Node3D" parent="." unique_id=1621491782]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6134973, 6.5, -40.5204)
+
+[node name="WallDisplay" type="MeshInstance3D" parent="Half Metal" unique_id=165557561]
+transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_nrtmc")
+
+[node name="FoamCard" parent="Half Metal" unique_id=844540176 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999992)
+page_text = "[b]Half Metal[/b]
+
+Developed Nov 28-Feb 27, 2022
+
+Project lead, core gameplay, level design, player sprite, decoration tiles, enemy AI, hazards, UI, music (intro / title screen), Flyer and Leaper enemies, collision code, tutorial, cutscenes, asset integration, electric wall fix, pathfinding, level menu, speedrun mode, volume sliders, title screen art, additional sound effects (menus, shots, destruction, pickups, leaper), tuning, transition effects, bug fixes, team internal documentation: Michael Monty
+
+Hunter bot (art and code), Blocker enemy art, blocker bullet, background sound, courtyard music, ending music, turret sound, assorted bug fixing: Rodrigo Bonzerr Lopez
+
+Music (prison, processing, armory), tile destruction effects (window, prototype for wall), editor undo/redo: Cooper Willis
+
+Enemy explosions, gamepad support, additional key controls, test level generation: Christer \"McFunkypants\" Kaitila
+
+Options menu, credits screen: Raik Gunnar Bradley
+
+Music track, alternate player movement prototype: Brian J. Boucher
+
+Sounds for electronic wall and window break: Ryan Kevin Atienza
+
+Fixed Linux compatibility issue: Kevin Rangel"
+
+[node name="Play Button" parent="Half Metal" unique_id=843052741 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
+game_label = ""
+button_link = "https://michaelmonty.itch.io/half-metal"
+
+[node name="Optiverse Origins" type="Node3D" parent="." unique_id=1302005655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6134973, 6.5, -25.927692)
+
+[node name="WallDisplay" type="MeshInstance3D" parent="Optiverse Origins" unique_id=75584713]
+transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_14x34")
+
+[node name="FoamCard" parent="Optiverse Origins" unique_id=1833070218 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999992)
+page_text = "[b]Optiverse Origins[/b]
+
+Developed Mar 3 - Apr 12, 2016
+
+Project Lead, Programming (Game Mechanics): Erik Verlage
+
+Programming (Level Editor): Andreas Lathe
+
+Programming (Menus, Audio): Marcus Silva
+
+Artwork (Sprites): Dionell Macabugao
+
+Programming (Cutscenes, Animation Code): Chris DeLeon
+
+Sound Effects and Tracks: Thomas Kresge
+
+Story: JL Evans
+
+Level Design: Tim Waskett (10, Internal Reflection; 10, Mixed Mechanics), Erik Verlage (8, Tutorial), Marcus Silva (1, Curves), Dan Lazar (1, Reflection Brings Two Together)"
+
+[node name="Play Button" parent="Optiverse Origins" unique_id=267448226 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
+game_label = ""
+button_link = "https://devpods.itch.io/optiverse-origins"
+
+[node name="Flick Tactics" type="Node3D" parent="." unique_id=1697447609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6134973, 6.5, -23.03139)
+
+[node name="WallDisplay" type="MeshInstance3D" parent="Flick Tactics" unique_id=1045335226]
+transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
+mesh = SubResource("QuadMesh_gg7dw")
+surface_material_override/0 = SubResource("StandardMaterial3D_0t5xv")
+
+[node name="FoamCard" parent="Flick Tactics" unique_id=961882949 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999992)
+page_text = "[b]Flick Tactics[/b]
+
+Developed Nov 1 - Mar 21, 2021
+
+Project lead, core gameplay, building and tile art, logo, palette, battle screen, mechs art, zoom functionality, pathfinding, map art, audio integration, dialog system, map editor, power meter, enemy AI, particles, save and load, Zareem and Guru body, Taja faces, assorted improvements and fixes: Bilal A. Cheema
+
+Concept art, body and faces for Hulu, Jonah, and generic soldier, additional Guru and Zareem faces, level design (Great Divide): Kyle Knutson
+
+Level design (maps 4, 5, 6, 7, two faction): Ryan Young
+
+World music, main menu music, UI sounds, action sounds: Roc Lee
+
+Zareem concept art and mock ups, stats screen flow, building and player count: Ashleigh M.
+
+Level design (tutorial map 1, map 2, map 3), writing (level 1 tutorial, character power, win, lose): Justin Chin
+
+Music loop for player CO: Alan Zaring
+
+Rifle mech idle animation, case-sensitive fix: Gonzalo Delgado
+
+Soldier sprites with walk and fly animations: Rutger McKenna
+
+Help menu, button event support, skip to gameplay debug feature: Allan Regush
+
+Audio on/off mute toggle buttons, additional case-sensitive fix: Jonathan Peterson
+
+Question mark animation, improved handling of undefined errors: H Trayford
+
+Handle mech HP reaching zero: Philip Greene"
+
+[node name="Play Button" parent="Flick Tactics" unique_id=1183431808 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
+game_label = ""
+button_link = "https://boldaestheticcreative.itch.io/flick-tactics"
 
 [node name="Warped Radar" type="Node3D" parent="." unique_id=1868151749]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -25.9307)
