@@ -2,8 +2,8 @@
 
 [ext_resource type="Theme" uid="uid://ds3g6uu3wweuv" path="res://ui/theme_guidebook.tres" id="1_h7fks"]
 [ext_resource type="Script" uid="uid://dnd6tnxvov3lt" path="res://ui/guidebook-demo.gd" id="2_m08e3"]
-[ext_resource type="Texture2D" uid="uid://di83c1pa3ix7" path="res://Dev_Pods_Logo_Large.png" id="2_sw7vr"]
 [ext_resource type="Texture2D" uid="uid://cyfidqioe344i" path="res://models/ratrick.png" id="3_kmlox"]
+[ext_resource type="Texture2D" uid="uid://c8ltkcpwdyfxp" path="res://textures/signage/dev-pods-guide logo.png" id="3_m08e3"]
 [ext_resource type="Texture2D" uid="uid://c86j66nhq4d5i" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/talon.png" id="4_m08e3"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=1238244302]
@@ -40,13 +40,12 @@ grow_vertical = 2
 [node name="TabContainer" type="TabContainer" parent="Root/MarginContainer" unique_id=1395074237]
 layout_mode = 2
 tab_alignment = 2
-current_tab = 1
+current_tab = 0
 tabs_position = 1
 use_hidden_tabs_for_min_size = true
 script = ExtResource("2_m08e3")
 
 [node name="1" type="HBoxContainer" parent="Root/MarginContainer/TabContainer" unique_id=1943260663]
-visible = false
 layout_mode = 2
 alignment = 1
 metadata/_tab_index = 0
@@ -63,7 +62,7 @@ size_flags_horizontal = 3
 [node name="TextureRect" type="TextureRect" parent="Root/MarginContainer/TabContainer/1/PanelContainer/VBoxContainer" unique_id=1277405662]
 modulate = Color(0.23392558, 0.2339254, 0.23392543, 1)
 layout_mode = 2
-texture = ExtResource("2_sw7vr")
+texture = ExtResource("3_m08e3")
 expand_mode = 4
 stretch_mode = 5
 
@@ -106,6 +105,7 @@ We could have photos, a map or maybe even a real time minimap.
 fit_content = true
 
 [node name="2" type="HBoxContainer" parent="Root/MarginContainer/TabContainer" unique_id=1939967442]
+visible = false
 layout_mode = 2
 alignment = 1
 metadata/_tab_index = 1
