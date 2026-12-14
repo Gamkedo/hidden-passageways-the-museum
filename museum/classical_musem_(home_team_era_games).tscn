@@ -870,6 +870,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.75, 5.3856635, -27.943092)
 unique_name_in_owner = true
 game_label = ""
 button_link = "https://tinyzigzag.itch.io/operation-sheep-herder"
+button_interact_text = "Open in New Tab"
 
 [node name="Foam Card-elizabeth-osh" parent="OSH" unique_id=390590116 instance=ExtResource("11_qjn50")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.25, 0.16433668, -0.056907654)
@@ -938,6 +939,7 @@ Mute toggle, stone step sound: Stebs"
 [node name="Play Triune Legacy" parent="Triune Legacy" unique_id=336528026 instance=ExtResource("10_uhw7a")]
 unique_name_in_owner = true
 game_label = ""
+button_interact_text = "Open in New Tab"
 
 [node name="tyler-funks-triune_legacy-hippo_warrior-web_optimized" parent="Triune Legacy" unique_id=686728872 instance=ExtResource("13_6wb70")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.7643361, -1.1069107)
@@ -987,6 +989,7 @@ Bounciness system: Kornel"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0999999, 0)
 game_label = ""
 button_link = "https://tfunk.itch.io/rovey"
+button_interact_text = "Open in New Tab"
 
 [node name="rovey-web-pose2" parent="Rovey" unique_id=2142145679 instance=ExtResource("14_0v2dv")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.8499985, 1.8643365, -2.5069084)
@@ -1032,6 +1035,7 @@ unique_name_in_owner = true
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.7069092)
 game_label = ""
 button_link = "https://devpods.itch.io/chagamon"
+button_interact_text = "Open in New Tab"
 
 [node name="Flipside" type="Node3D" parent="." unique_id=1563114678]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -37.6)
@@ -1083,6 +1087,7 @@ Practice commits: Ian Cherabier, Simon J Hoffiz"
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
 game_label = ""
 button_link = "https://devpods.itch.io/flipside"
+button_interact_text = "Open in New Tab"
 
 [node name="Hard Glitch" type="Node3D" parent="." unique_id=279985525]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6134973, 6.5, -37.649998)
@@ -1126,6 +1131,7 @@ Special thanks (practice commit - welcome!), playtesting: Antonio Malafronte"
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
 game_label = ""
 button_link = "https://klaim.itch.io/hardglitch"
+button_interact_text = "Open in New Tab"
 
 [node name="Half Metal" type="Node3D" parent="." unique_id=1621491782]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6134973, 6.5, -40.5204)
@@ -1161,6 +1167,7 @@ Fixed Linux compatibility issue: Kevin Rangel"
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
 game_label = ""
 button_link = "https://michaelmonty.itch.io/half-metal"
+button_interact_text = "Open in New Tab"
 
 [node name="Xeno Jackers" type="Node3D" parent="." unique_id=1302005655]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6134973, 6.5, -25.927692)
@@ -1204,6 +1211,7 @@ Practice commit: Michael Richards"
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
 game_label = ""
 button_link = "https://devpods.itch.io/xeno-jackers"
+button_interact_text = "Open in New Tab"
 
 [node name="Flick Tactics" type="Node3D" parent="." unique_id=1697447609]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6134973, 6.5, -23.03139)
@@ -1249,6 +1257,7 @@ Handle mech HP reaching zero: Philip Greene"
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
 game_label = ""
 button_link = "https://boldaestheticcreative.itch.io/flick-tactics"
+button_interact_text = "Open in New Tab"
 
 [node name="Warped Radar" type="Node3D" parent="." unique_id=1868151749]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -25.9307)
@@ -1286,6 +1295,7 @@ Playtesting: Bryan Le, Klaim, Rodrigo Bonzerr S. Lopez, kesipyc (external)"
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.7069092)
 game_label = ""
 button_link = "https://javascripl.itch.io/the-wildfires"
+button_interact_text = "Open in New Tab"
 
 [node name="Nethercard Kingdom" type="Node3D" parent="." unique_id=1310980801]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -23.030699)
@@ -1336,6 +1346,7 @@ Special thanks to HomeTeam GameDev trainers who helped with this project: Kyle A
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
 game_label = ""
 button_link = "https://kornel.itch.io/nethercard-kingdom"
+button_interact_text = "Open in New Tab"
 
 [node name="Kung Twu" type="Node3D" parent="." unique_id=772329911]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -41.093094)

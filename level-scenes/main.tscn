@@ -26,6 +26,7 @@
 [ext_resource type="Material" uid="uid://b8paggwklaeo3" path="res://materials/ceiling-materials/ceiling-light.tres" id="12_4y16h"]
 [ext_resource type="Material" uid="uid://duojbedij8awq" path="res://materials/walls_museum/wall_material_white.tres" id="12_qi2ty"]
 [ext_resource type="Material" uid="uid://dajoyj6fev1j7" path="res://materials/floor-materials/marble_tile_floor.tres" id="13_v6iic"]
+[ext_resource type="Material" uid="uid://b8f8ciqxoyq5e" path="res://materials/floor-materials/felt.tres" id="15_pcqrn"]
 [ext_resource type="PackedScene" uid="uid://d0hl0sude541s" path="res://level-scenes/basement_lower_level_history_clubs.tscn" id="16_4y16h"]
 [ext_resource type="PackedScene" uid="uid://iwllc1880c7i" path="res://entities-scene_prefabs/reflective_window.tscn" id="16_bbunl"]
 [ext_resource type="Texture2D" uid="uid://p4t8xnmjwqpa" path="res://textures/signage/coming-soon-banner_lagamedevs-gamkedo-club.png" id="16_d8p2r"]
@@ -120,7 +121,6 @@
 [ext_resource type="AudioStream" uid="uid://g2kexalko4vr" path="res://audio/dev-pods-game-song-clips-with-credits/Christer Kaitila - Menu (Tank Rampage Command).ogg" id="64_7y3h6"]
 [ext_resource type="PackedScene" uid="uid://chqeb335cf70u" path="res://entities-scene_prefabs/handrail.tscn" id="65_v80x0"]
 [ext_resource type="ArrayMesh" uid="uid://jg527adis7cp" path="res://models/taxi.vox.obj" id="66_fof07"]
-[ext_resource type="Material" uid="uid://ueafojuqehx8" path="res://materials/under_construction_stripes_3d.tres" id="66_v80x0"]
 [ext_resource type="AudioStream" uid="uid://dmecca328kwsu" path="res://audio/dev-pods-game-song-clips-with-credits/Bex Rodriguez - Gameplay (Supply and Siege).ogg" id="67_l8pru"]
 [ext_resource type="AudioStream" uid="uid://cml3pu6350wap" path="res://audio/dev-pods-game-song-clips-with-credits/Noah Wizard - Music (Talon Solitaire).ogg" id="70_g8gvm"]
 [ext_resource type="AudioStream" uid="uid://bv6jsyr657hdv" path="res://audio/dev-pods-game-song-clips-with-credits/Christer Kaitila - Ambience A (Terminus 2k28).ogg" id="73_onsk2"]
@@ -878,10 +878,16 @@ transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 202.33481, 34.304436, -
 transform = Transform3D(0.34999996, 0, -0.6062178, 0, 0.7, 0, 0.6062178, 0, 0.34999996, 44.8348, 0.1044343, -55.888542)
 
 [node name="Under Construction Taxi Wall" type="CSGBox3D" parent="Outdoors with Portal Taxi" unique_id=811038154]
-transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -24.79076, 4.5499997, -53.957905)
-material_override = ExtResource("66_v80x0")
+transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -24.522959, 4.5499997, -53.51899)
+material_override = ExtResource("15_pcqrn")
 use_collision = true
 size = Vector3(9, 2.5, 1)
+
+[node name="Under Construction Taxi Wall2" type="CSGBox3D" parent="Outdoors with Portal Taxi" unique_id=593801185]
+transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -24.397959, 5.5499997, -53.302483)
+material_override = ExtResource("15_pcqrn")
+use_collision = true
+size = Vector3(9, 0.5, 1.5)
 
 [node name="Taxi Temp Wall" type="CSGBox3D" parent="Outdoors with Portal Taxi" unique_id=1202236831]
 transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -24.586514, 1.0500002, -53.435837)
@@ -910,7 +916,7 @@ mesh = SubResource("QuadMesh_y5qfa")
 surface_material_override/0 = SubResource("StandardMaterial3D_hac3w")
 
 [node name="Under Construction Unity Museums" type="CSGBox3D" parent="Outdoors with Portal Taxi" unique_id=1061018112]
-transform = Transform3D(-0.82272416, 0, -0.47499996, 0, -0.95, 0, 0.47499996, 0, -0.82272416, -24.982265, 4.5499997, -53.789604)
+transform = Transform3D(-0.82272416, 0, -0.47499996, 0, -0.95, 0, 0.47499996, 0, -0.82272416, -24.714464, 4.5499997, -53.350685)
 material_override = SubResource("StandardMaterial3D_10aen")
 use_collision = true
 size = Vector3(7.5, 2.5, 1)
