@@ -32,6 +32,7 @@
 [ext_resource type="Texture2D" uid="uid://drpst8042fhrs" path="res://textures/signage/gamkedo-critical-alpha-afterburner.jpg" id="27_dbce3"]
 [ext_resource type="PackedScene" uid="uid://cwij0rumgqx6d" path="res://models/X-29.glb" id="29_nwlf2"]
 [ext_resource type="ArrayMesh" uid="uid://cm2soemey2m52" path="res://models/play-button-stand.obj" id="30_g6y80"]
+[ext_resource type="PackedScene" uid="uid://dlpjduiq5tndb" path="res://models/time_cannon.tscn" id="33_g6y80"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_gg7dw"]
 
@@ -995,7 +996,7 @@ button_interact_text = "Open in New Tab"
 
 [node name="FoamCard-CriticalAlpha" parent="Rovey" unique_id=1065749286 instance=ExtResource("11_qjn50")]
 transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 5.0197144, 0.2643366, 9.463169)
-page_text = "[b]X-29[/b] by Tim Waskett
+page_text = "[b]Critical Alpha[/b] X-29 by Tim Waskett
 
 Developed May 19 - Jul 17, 2016
 
@@ -1639,10 +1640,10 @@ game_label = ""
 button_link = "https://tylorallison.itch.io/spark"
 button_interact_text = "Open in New Tab"
 
-[node name="X-292" parent="." unique_id=1313629975 instance=ExtResource("29_nwlf2")]
+[node name="X-29" parent="." unique_id=1313629975 instance=ExtResource("29_nwlf2")]
 transform = Transform3D(0.13067874, 0.12990381, -0.23674475, 0.12622595, 0.20312317, 0.18112978, 0.23872595, -0.17851046, 0.03382217, 55.85, 7.3498783, -23.631744)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="X-292" unique_id=2117011231]
+[node name="ModelStand" type="MeshInstance3D" parent="X-29" unique_id=2117011231]
 transform = Transform3D(0.17700401, 0.07117598, -0.03249328, -0.0813593, 0.16288862, -0.018479243, 0.022847109, 0.028627748, 0.18593027, -0.7060013, -2.2050781, -4.191696)
 mesh = ExtResource("30_g6y80")
 
@@ -1688,5 +1689,67 @@ material_override = SubResource("StandardMaterial3D_qotch")
 
 [node name="Speaker" parent="HomeTeam All" index="4" unique_id=1668457512]
 visible = false
+
+[node name="time-cannon" parent="." unique_id=1945250035 instance=ExtResource("33_g6y80")]
+transform = Transform3D(0.2828427, 0.28284273, -2.9802322e-08, -0.24494895, 0.24494897, 0.19999996, 0.14142138, -0.14142132, 0.3464101, -2.3043914, 7.176956, -29.625862)
+
+[node name="ModelStand2" type="MeshInstance3D" parent="time-cannon" unique_id=939677711]
+transform = Transform3D(-0.017398369, 0.014946745, -0.14035904, 0.06707367, -0.118395254, -0.021760873, -0.12976384, -0.06320142, 0.0075709894, 3.2302933, 0.46484375, -0.2264328)
+mesh = ExtResource("30_g6y80")
+
+[node name="Play Time Cannon" parent="time-cannon" unique_id=1315554496 instance=ExtResource("10_uhw7a")]
+unique_name_in_owner = true
+transform = Transform3D(-0.8838831, -1.5309284, 1.7677647, 0.8838821, 1.5309309, 1.7677661, -2.1650605, 1.2499989, -2.0118794e-07, 6.4542236, 0.033836365, -1.0931435)
+game_label = ""
+button_link = "https://devpods.itch.io/time-cannon"
+button_interact_text = "Open in New Tab"
+
+[node name="Foam Card-time cannon" parent="time-cannon" unique_id=399882311 instance=ExtResource("11_qjn50")]
+transform = Transform3D(-1.7677648, -1.5309289, -0.8838828, -1.767766, 1.5309309, 0.8838819, 2.4609466e-07, 1.2499989, -2.16506, 6.3230133, -0.036144257, -0.346447)
+page_text = "[b]Time Cannon[/b] Player weapon by Trenton Pegeas
+
+Developed July 19 - Dec 20, 2020
+
+Project dwlead, core gameplay, railgun and chain reaction functionality, Quest VR support, time reversibility and related locomotion, assorted bug fixes, additional level design, menu score tally/reset, ship wake effect, water and ground based movement variants, additional voxel buildings: Chris DeLeon
+
+Title logo, menu animations, explosion effects, damage/score text pop outs, post-processing variants per stage, UI scaling, score display, laser effect tuning, particles fixes, skyscraper window lights experiment, optimizations, support for variable ammo limit per zone, high score save/load: Kornel 
+
+Ocean level design, improved waypoint aircraft support, initialization bug fixes, Ocean story text: Ian Cherabier
+
+Audio programming for time dilation distortion (including reversal), target alignment editor extension for level design, city ambient background noise, audio integration: Michael Fewkes
+
+Chaos Dimension and City level design, piñata model, elephant shading: Jeremiah Franczyk
+
+Modern skyscraper model, non-Quest VR support, VR cannon scope, trench landscape, blimp model, tree model (original and optimized): Tyler Funk
+
+Cartoonish UFO model, WW1 plane models (Spad and Fokker), time-adjustable propellor script, damaged countryside building: Marcel van Dijk
+
+Cinematic text intro feature, chaos dimension concept and foundation (including original temporal variations), rainbow worms, voxel model material optimization, horizon textures (city skyline, hills), trails on certain plane designs, Countryside level main layout, main menu particles cyclone, all story text authoring: Christer \"McFunkypants\" Kaitila
+
+Menu, Ocean and Countryside music: Alan Zaring
+
+Desert/City and Chaos music: Simon J Hoffiz
+
+Models (frigate, F-16, aircraft carrier), textured main cannon: I-wei Chen
+
+Menu to level fade transitions, time rate adjustment tuning, cannon exhaust smoke: Rikard Åkesson
+
+Submarine model, building models for modern city, assorted spacecraft models: Gabriel Cornish
+
+Modular spaceship and texture, standalone skyscraper model, British tank and texture: H Trayford
+
+Models (Brandenburgertor, flying cow): EyeForcz
+
+Teleport points feature, scene reset, round summary screen: Barış Köklü
+
+Time cannon weapon model: Trenton Pegeas
+
+World War 2 plane model: Ygor Dimas
+
+Cannon and explosion sounds: Jeff \"Axphin\" Hanlon
+
+Ammo cubes blink when turning off: Brian Nielsen
+
+Additional story Input: Bjorn The Fire, Carson Sanders"
 
 [editable path="HomeTeam All"]

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dlpjduiq5tndb"]
+
+[ext_resource type="PackedScene" uid="uid://be31ae4rm47ch" path="res://models/time-cannon.glb" id="1_tlk62"]
+[ext_resource type="Texture2D" uid="uid://nmvds2gntrsx" path="res://textures/timeCannonTest_Albedo.jpg" id="2_4xvwb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4xvwb"]
+albedo_texture = ExtResource("2_4xvwb")
+
+[node name="time-cannon" unique_id=1945250035 instance=ExtResource("1_tlk62")]
+
+[node name="GunMain" parent="." index="0" unique_id=2108779091]
+surface_material_override/0 = SubResource("StandardMaterial3D_4xvwb")
+
+[node name="MegaBarrel" parent="." index="1" unique_id=1309023394]
+surface_material_override/0 = SubResource("StandardMaterial3D_4xvwb")
+
+[node name="MiniBarrel" parent="." index="2" unique_id=1258160072]
+surface_material_override/0 = SubResource("StandardMaterial3D_4xvwb")
