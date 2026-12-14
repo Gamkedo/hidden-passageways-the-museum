@@ -16,7 +16,6 @@
 [ext_resource type="PackedScene" uid="uid://cbkiyqxl4ekkp" path="res://models/rovey_web_pose.tscn" id="14_0v2dv"]
 [ext_resource type="Texture2D" uid="uid://bgy6qcncki2pl" path="res://textures/signage/chagamon.jpg" id="15_3uwje"]
 [ext_resource type="Texture2D" uid="uid://cgswk0n85vh3g" path="res://textures/signage/hometeam-flipside.jpg" id="16_il71g"]
-[ext_resource type="Texture2D" uid="uid://b8any8vtdm4qq" path="res://textures/signage/hometeam-warped-radar.jpg" id="17_4remi"]
 [ext_resource type="Texture2D" uid="uid://dec8pw30738x4" path="res://textures/signage/hometeam-hard-glitch.jpg" id="17_gg7dw"]
 [ext_resource type="Texture2D" uid="uid://crkn47wclfut7" path="res://textures/signage/kung-twu.jpg" id="17_mkb2s"]
 [ext_resource type="Texture2D" uid="uid://drtlx5evjndsg" path="res://textures/signage/hometeam-spark.jpg" id="18_4remi"]
@@ -24,11 +23,12 @@
 [ext_resource type="Texture2D" uid="uid://c3w8eb8b53qh7" path="res://textures/signage/hometeam-half-metal.jpg" id="18_dbce3"]
 [ext_resource type="Texture2D" uid="uid://b16rhad5c4k21" path="res://textures/signage/hometeam-nethercard-kingdom.jpg" id="18_gg7dw"]
 [ext_resource type="Texture2D" uid="uid://uyci0yomt4ca" path="res://textures/signage/hometeam-strike-out.jpg" id="19_0v2dv"]
-[ext_resource type="Texture2D" uid="uid://cawcmhevuopeh" path="res://textures/signage/hometeam-optiverse-origins.jpg" id="19_g3ma1"]
+[ext_resource type="Texture2D" uid="uid://c7ff0oq6pj18i" path="res://textures/signage/hometeam-xeno.jpg" id="19_dbce3"]
 [ext_resource type="PackedScene" uid="uid://coqvyei5w8brk" path="res://game wall pictures/frame_button_credits.tscn" id="19_pmofl"]
 [ext_resource type="Texture2D" uid="uid://cl0thrcbsb4kr" path="res://game wall pictures/ready-to-use/hometeam nov 2019-april 2025/hometeam-all.png" id="20_6wb70"]
 [ext_resource type="Texture2D" uid="uid://blbvb3u3e8jc0" path="res://textures/signage/hometeam-in-a-far-ship-darkly.jpg" id="20_il71g"]
 [ext_resource type="Texture2D" uid="uid://dtein07ovi2rr" path="res://textures/signage/hometeam-flick-tactics.jpg" id="20_nwlf2"]
+[ext_resource type="Texture2D" uid="uid://bfugx5sk2wjjh" path="res://textures/signage/hometeam-wildfires.jpg" id="21_dbce3"]
 [ext_resource type="Texture2D" uid="uid://wy06v6b06011" path="res://textures/signage/hometeam-towers-of-space.jpg" id="21_mkb2s"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_gg7dw"]
@@ -51,7 +51,7 @@ albedo_texture = ExtResource("18_dbce3")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_14x34"]
 shading_mode = 0
-albedo_texture = ExtResource("19_g3ma1")
+albedo_texture = ExtResource("19_dbce3")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0t5xv"]
 shading_mode = 0
@@ -59,7 +59,7 @@ albedo_texture = ExtResource("20_nwlf2")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nwlf2"]
 shading_mode = 0
-albedo_texture = ExtResource("17_4remi")
+albedo_texture = ExtResource("21_dbce3")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g6y80"]
 shading_mode = 0
@@ -89,11 +89,11 @@ albedo_texture = ExtResource("21_mkb2s")
 shading_mode = 0
 albedo_texture = ExtResource("18_4remi")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0v2dv"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hrjwu"]
 shading_mode = 0
 albedo_texture = ExtResource("20_6wb70")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3uwje"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qotch"]
 shading_mode = 0
 albedo_texture = ExtResource("20_6wb70")
 
@@ -1162,40 +1162,48 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.05
 game_label = ""
 button_link = "https://michaelmonty.itch.io/half-metal"
 
-[node name="Optiverse Origins" type="Node3D" parent="." unique_id=1302005655]
+[node name="Xeno Jackers" type="Node3D" parent="." unique_id=1302005655]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6134973, 6.5, -25.927692)
 
-[node name="WallDisplay" type="MeshInstance3D" parent="Optiverse Origins" unique_id=75584713]
+[node name="WallDisplay" type="MeshInstance3D" parent="Xeno Jackers" unique_id=75584713]
 transform = Transform3D(-8.742278e-08, 0, 0.5, 0, 4, 0, -2, 0, -2.1855694e-08, 0.02262497, 2.26, 0.92207336)
 mesh = SubResource("QuadMesh_gg7dw")
 surface_material_override/0 = SubResource("StandardMaterial3D_14x34")
 
-[node name="FoamCard" parent="Optiverse Origins" unique_id=1833070218 instance=ExtResource("11_qjn50")]
+[node name="FoamCard" parent="Xeno Jackers" unique_id=1833070218 instance=ExtResource("11_qjn50")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999992)
-page_text = "[b]Optiverse Origins[/b]
+page_text = "[b]Xeno Jackers[/b]
 
-Developed Mar 3 - Apr 12, 2016
+Developed May 10 - July 26, 2020
 
-Project Lead, Programming (Game Mechanics): Erik Verlage
+Project lead, main player animations, level layouts (1 - 3), game and level design direction and execution, camera tweaks, enemy biker animations, alien guard idle animation, core tile set - master spritesheet (bar / highway / area 51), low-res HTGD logo, initial sound effects (incl. pause and unpause / growl and taunt, laser sound effects, explosions and glass breaking), menu border tiles, font variations, collision box authoring, ducking code, item sprites, weapons (chain whip / wheel / handlebar), additional FSM transitions, assorted bug fixes, alien incubators, UFO spritesheet, player climbing and death animations, bar exterior art, enemy placement, enemy wall boss, score hookups, boss design: Jeff \"Axphin\" Hanlon
 
-Programming (Level Editor): Andreas Lathe
+Project co-lead, base prototype, collision detection and responst system, tiled editor integration, menu system, UI code, font implementation, enemy (8 enemies) code, canvas scaling, camera movement and deadzone code, player movement, many bug fixes, parallax foreground and background layers, animation system, debug mode, credits display, audio implementation, volume change, stairs movement, multiple player states, level skip and powerup debug feature, optimizations, flying fist art and animation, enemy spit and bullet code, cutscene design and integration, win screen, jukebox functionality: H Trayford
 
-Programming (Menus, Audio): Marcus Silva
+Animations (player falling / thumbs up / idle, walking / and transitions), player FSM implementation, light wood tiles, assorted movement bug fixes, biker enemies animations (attack / walk / swig and spit), credits screen exit functionality: Gonzalo Delgado
 
-Artwork (Sprites): Dionell Macabugao
+Tiles (motorcycle / trash can / moon / stars), enemy mech boss design and animation, background music code fix, title screen sprites (incl. ufo), trash can placement, WASD support, gamepad and mobile touch support, alien mech sprite animations, alien mech code and placement, highway scroll smoothing: Christer \"McFunkypants\" Kaitila
 
-Programming (Cutscenes, Animation Code): Chris DeLeon
+3 Music tracks (main menu / Level 2 / Level 3), music bug fix: Michael Fewkes
 
-Sound Effects and Tracks: Thomas Kresge
+Level 1 music: Alan Zaring
 
-Story: JL Evans
+3 Enemy animations (flyer/crawler/chunky) and related code: Trenton Pegeas
 
-Level Design: Tim Waskett (10, Internal Reflection; 10, Mixed Mechanics), Erik Verlage (8, Tutorial), Marcus Silva (1, Curves), Dan Lazar (1, Reflection Brings Two Together)"
+Animation speed tweaks, sounds (player hurt and enemy damage), extra life pickup: Vaan Hope Khani
 
-[node name="Play Button" parent="Optiverse Origins" unique_id=267448226 instance=ExtResource("10_uhw7a")]
+Mute audio with M key, player jump sound effect: Martina Natale
+
+Level 1 tiles and props (pool table and several shelves): I-wei Chen
+
+Cheat code system: EyeForcz
+
+Practice commit: Michael Richards"
+
+[node name="Play Button" parent="Xeno Jackers" unique_id=267448226 instance=ExtResource("10_uhw7a")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.706913)
 game_label = ""
-button_link = "https://devpods.itch.io/optiverse-origins"
+button_link = "https://devpods.itch.io/xeno-jackers"
 
 [node name="Flick Tactics" type="Node3D" parent="." unique_id=1697447609]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6134973, 6.5, -23.03139)
@@ -1252,64 +1260,32 @@ surface_material_override/0 = SubResource("StandardMaterial3D_nwlf2")
 
 [node name="FoamCard" parent="Warped Radar" unique_id=377780166 instance=ExtResource("11_qjn50")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3000002, 2.2999954)
-page_text = "[b]Warped Radar[/b]
+page_text = "[b]The Wildfires[/b]
 
-Developed Nov 18, 2018 to Feb 17, 2019
+Developed Sep 15 - Jan 12, 2025
 
-Main concept and project co-lead, base functionality for prototype, John character, dialog system code and original format, inventory code, pixel doubling, panning camera, room loading, dialog mouth animations, animation code, level editor, store front art, multiple choice dialog feature, cutscene code, John and Rose dialog portraits, fade effect, Julie's store song: Kise
+Project lead, core gameplay, level design, main artist (including most environment and UI art), fire behavior, point of interest system, water/chemical drop, music (failure, success, menu and map), tile animations, menus (including main, help, summary, credits), balancing, reactive UI, animations, destroyable structures, particle system improvements, UI sounds, game feel tweaks and assorted bug fixes, final logo: Victor Debone (javascripl)
 
-Project co-lead, city tile and building art, decorative detail tiles art, overworld and interiors level design, depth layer layout, doorway arch effect, story revision, bloom implementation, Tiled integration, drawing optimization code, assorted bugfixes, integrated end game art: Ryan Malm
+S64 helicopter model/spritesheet, physics frame independence, smoke and water particles, wind system, alternate control key support, vehicle picker refactor, map data optimization, graphics fix: Adrian \"zoldar\" Gruntkowski
 
-Dialog editor (development authoring tool), tile and object culling render optimizations, character-to-character collisions, depth sorting implementation, enter/exit room functionality, Tiled integration, character integration (Rose, Julie, Uncle Dave, Agent Jen, Fusion, Cat Man, Cop, Detective Dan), event manager, bug fixes, conversation tweaks, obtainable and interactive item implementation, character motion fixes, NPC movement implementation, obtainable items improvements, accusation code, integration of Fusion alley dealer and Jen story gameplay events, additional NPC placement, dialog bug fix, Alex integration, mouth setup for Fusion/Alex/Jen, game end text: H Trayford
+GUI dial animations, plane shadows and outlines, sound loops (propeller, helicopter blades, rushing water, extinguish, raging fire, water tank fill, splash, fire damage), dynamic sound pitch shift, sound handling improvements, minor bug fixing: Christer \"McFunkypants\" Kaitila
 
-City background song, inventory items including motherboard and memory chip (early design), web audio implementation, code reorganization, car horns and other ambient city noise, volume mixing, song integration, additional bug fixes, inventory sounds, item pickup sound: Stebs
+Controls to lower throttle, additional movement tuning, pause feature, debug output cleanup: Patrick McKeown
 
-Character designer template, John directional animations, Rose directional animations, speed tuning, welcome sign, Dave sprite, cat portrait sprite, fusion character portrait, opening story, Alex portrait and sprite animations, cop portrait badge, touch ups to match sprites and portraits of Dan and Cop: Jeff \"Axphin\" Hanlon
+Plane scaling based on altitude, forest fire ambient loop: Jason Timms
 
-Debug mode, pause, vehicle art, menu code, custom font selection, furniture art, mute functionality: Vaan Hope Khani
+Sounds (big airplane fight, fire ignition, water handling), early logo iteration: Vaan Hope Khani
 
-WASD and gamepad input, weather effects, agent portrait, animation bugfix, dust particles, diagonal wall sliding, collision optimizations, car movement, intro and endgame text scroller, talking text fade, tile gap fix: Christer \"McFunkypants\" Kaitila
+Initial facing indicator, vehicle map highlight, hide HUD feature: Randy Tan Shaoxian
 
-Responsive CSS, level editor improvements, input code improvements, additional refactoring and cutscene code organization, cutscene timing tuning: Randy Tan Shaoxian
+Sand tiles: Allan Regush
 
-Wall collision code, cat character sprite, additional voxel drafts: Jaime Rivas
-
-Agent sprite animations, Cop sprite animations, Cop portrait: Marc Silva
-
-Dialog starts when near character, pause when clicked away, in-game labels implementation, help screen, debug text: Michelly Oliveira
-
-End Scene/Credits roll song, Main Menu song, song played on winning the game, mechanical grinding sounds: Chris Markle
-
-Julie portrait with emotion frames, Julie sprite animations: Charlene A.
-
-Screen transition effects, main menu and game start music integration, cursor fixes: Trolzie
-
-Inventory text wrap, inventory audio fix, browser sound compatibility improvements: Praneil Kamat
-
-John's room/intro song, and Dave's House song: Klaim (A. Joël Lamotte)
-
-City song played after the crime scene is visited: Cecilia Borges
-
-Synthwave song, busy street sounds: Shaun Lindsley
-
-Walking speed adjustments, text editing, help with internal QA testing: Kirvee
-
-Collision debugging visualization, police portrait import: Terrence McDonnell
-
-Item pickup notification: Jeremy Jackson
-
-Street lamp, fixed dialog/collision related bug: Brian J. Boucher
-
-Additional word wrap fixes: Rémy Lapointe
-
-Title and ending voxel renders: Chris DeLeon
-
-"
+Playtesting: Bryan Le, Klaim, Rodrigo Bonzerr S. Lopez, kesipyc (external)"
 
 [node name="Play Button" parent="Warped Radar" unique_id=996490545 instance=ExtResource("10_uhw7a")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.050001144, 0.5856633, 2.7069092)
 game_label = ""
-button_link = "https://devpods.itch.io/warped-radar"
+button_link = "https://javascripl.itch.io/the-wildfires"
 
 [node name="Nethercard Kingdom" type="Node3D" parent="." unique_id=1310980801]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 6.5, -23.030699)
@@ -1646,7 +1622,7 @@ url = "https://itch.io/c/8560000/hometeam-sep-2019-may-2025-era-of-devpodsgg-gam
 
 [node name="Button image" parent="HomeTeam All/Button Game" parent_id_path=PackedInt32Array(799548543, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 5.6853065, 0.46112013, 0.7685318)
-material_override = SubResource("StandardMaterial3D_0v2dv")
+material_override = SubResource("StandardMaterial3D_hrjwu")
 
 [node name="GameLabel" parent="HomeTeam All/Button Game" parent_id_path=PackedInt32Array(799548543, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 5.6782417, 0.66499996, 0.7606964)
@@ -1666,7 +1642,7 @@ transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49
 transform = Transform3D(-4.152582e-08, 0, -0.95, 0, 0.95, 0, 0.95, 0, -4.152582e-08, 0, 4.55, 0.20000458)
 
 [node name="Painting Image" parent="HomeTeam All/BasicCurvyFrame Test" index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_3uwje")
+material_override = SubResource("StandardMaterial3D_qotch")
 
 [node name="Speaker" parent="HomeTeam All" index="4" unique_id=1668457512]
 visible = false
