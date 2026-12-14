@@ -29,7 +29,9 @@
 [ext_resource type="Texture2D" uid="uid://blbvb3u3e8jc0" path="res://textures/signage/hometeam-in-a-far-ship-darkly.jpg" id="20_il71g"]
 [ext_resource type="Texture2D" uid="uid://dtein07ovi2rr" path="res://textures/signage/hometeam-flick-tactics.jpg" id="20_nwlf2"]
 [ext_resource type="Texture2D" uid="uid://bfugx5sk2wjjh" path="res://textures/signage/hometeam-wildfires.jpg" id="21_dbce3"]
-[ext_resource type="Texture2D" uid="uid://wy06v6b06011" path="res://textures/signage/hometeam-towers-of-space.jpg" id="21_mkb2s"]
+[ext_resource type="Texture2D" uid="uid://drpst8042fhrs" path="res://textures/signage/gamkedo-critical-alpha-afterburner.jpg" id="27_dbce3"]
+[ext_resource type="PackedScene" uid="uid://cwij0rumgqx6d" path="res://models/X-29.glb" id="29_nwlf2"]
+[ext_resource type="ArrayMesh" uid="uid://cm2soemey2m52" path="res://models/play-button-stand.obj" id="30_g6y80"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_gg7dw"]
 
@@ -83,7 +85,7 @@ albedo_texture = ExtResource("20_il71g")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gg7dw"]
 shading_mode = 0
-albedo_texture = ExtResource("21_mkb2s")
+albedo_texture = ExtResource("27_dbce3")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g3ma1"]
 shading_mode = 0
@@ -991,6 +993,28 @@ game_label = ""
 button_link = "https://tfunk.itch.io/rovey"
 button_interact_text = "Open in New Tab"
 
+[node name="FoamCard-CriticalAlpha" parent="Rovey" unique_id=1065749286 instance=ExtResource("11_qjn50")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 5.0197144, 0.2643366, 9.463169)
+page_text = "[b]X-29[/b] by Tim Waskett
+
+Developed May 19 - Jul 17, 2016
+
+Lead Design, Gameplay Programming: Tim Waskett
+
+HUD Design and Programming: Patrick Nugent
+
+3D Modeling: Tim Waskett, Caspar Dunant, Chris DeLeon, Jeremy Kenyon
+
+Sound Design: James C. Hoffman
+
+Special Thanks: Sebastian Lague"
+
+[node name="Play CriticalAlpha" parent="Rovey" unique_id=1952025919 instance=ExtResource("10_uhw7a")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.7697144, 0.099999905, 9.406261)
+game_label = ""
+button_link = "https://stone-baked-games.itch.io/critical-alpha"
+button_interact_text = "Open in New Tab"
+
 [node name="rovey-web-pose2" parent="Rovey" unique_id=2142145679 instance=ExtResource("14_0v2dv")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.8499985, 1.8643365, -2.5069084)
 
@@ -1417,6 +1441,7 @@ unique_name_in_owner = true
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
 game_label = ""
 button_link = "https://devpods.itch.io/kung-twu"
+button_interact_text = "Open in New Tab"
 
 [node name="DaggersGate" type="Node3D" parent="." unique_id=1115547230]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -26.443094)
@@ -1458,6 +1483,7 @@ Practice commit: Robin Scott"
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
 game_label = ""
 button_link = "https://devpods.itch.io/daggers-gate"
+button_interact_text = "Open in New Tab"
 
 [node name="Strike Out" type="Node3D" parent="." unique_id=1221158744]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -23.593094)
@@ -1491,6 +1517,7 @@ Special Thanks for code review and structure: Jonas Bötel"
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
 game_label = ""
 button_link = "https://chaoticplay.itch.io/strike-out"
+button_interact_text = "Open in New Tab"
 
 [node name="In a Far Ship Darkly" type="Node3D" parent="." unique_id=405228273]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 61.100002, 7.0856633, -26.443094)
@@ -1530,51 +1557,47 @@ Demo test scene: Ben Stone"
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
 game_label = ""
 button_link = "https://devpods.itch.io/in-a-far-ship-darkly"
+button_interact_text = "Open in New Tab"
 
-[node name="Towers of Space" type="Node3D" parent="." unique_id=2068820582]
+[node name="Critical Alpha Afterburner" type="Node3D" parent="." unique_id=2068820582]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 61.100002, 7.0856633, -23.593094)
 
-[node name="WallDisplay Towers of Space" type="MeshInstance3D" parent="Towers of Space" unique_id=1723999519]
+[node name="WallDisplay Afterburner" type="MeshInstance3D" parent="Critical Alpha Afterburner" unique_id=1723999519]
 transform = Transform3D(-8.742278e-08, 0, -0.5, 0, 4, 0, 2, 0, -2.1855694e-08, 0.07262421, 1.6599998, 1.9151688)
 mesh = SubResource("QuadMesh_gg7dw")
 surface_material_override/0 = SubResource("StandardMaterial3D_gg7dw")
 
-[node name="FoamCard-Towers of Space" parent="Towers of Space" unique_id=1140750330 instance=ExtResource("11_qjn50")]
+[node name="FoamCard-Afterburner" parent="Critical Alpha Afterburner" unique_id=1140750330 instance=ExtResource("11_qjn50")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049999237, -0.28566313, 0.4930954)
-page_text = "[b]Towers of Space[/b]
+page_text = "[b]Critical Alpha: Afterburner[/b]
 
-Developed Mar 7 - Jul 9, 2017
+Developed Oct 30 2016 - Jan 15, 2017
 
-Team lead, programming, AP Tower model, Simple/Faster enemy models, Cube model: Caspar Dunant
+Reboot (Afterburner) team lead, ground obstacles and vehicle AI: Nicholas Polchies
 
-Double barrel tower, programming: Rémy Lapointe
+Original (Critical Alpha) team lead, gameplay, menus, 1992 3D models, 1910 trees/blimp, and mars base: Tim Waskett
 
-Projectiles, explosion effects, music: Christer \"McFunkypants\" Kaitila
+AI collision avoidance: Reid Alford
 
-Tower selection, UI setup: Renaud Marshall
+WW1 plane models (SpadXIII and Fokker Dr.I): Caspar Dunant
 
-UI art, story: Kirvee
+HUD design and programming, camera shake: Patrick Nugent
 
-Tower build effect: Nicholas Polchies
+Spaceship models, X-29 cockpit, tank models, missiles: Chris DeLeon
 
-Tower build drone model: Andy King
+Crystal aliens and alien projectile effects: Jeremy Kenyon
 
-Shooting enemy models, cube models: Cameron Button
+Sound design and music: James C. Hoffman
 
-Waves timer, UI: Marcus Silva
+Space ambience: Micky Turner
 
-Level design, programming, gameplay programming: Kornel
+Special Thanks for procgen terrain tutorial: Sebastian Lague (not a club member)"
 
-Sounds, music: Michael Fewkes
-
-Sounds: Dedrick Sarzaba
-
-Black hole: Sergio Solorzano"
-
-[node name="Play Towers of Space" parent="Towers of Space" unique_id=1214536306 instance=ExtResource("10_uhw7a")]
+[node name="Play Afterburner" parent="Critical Alpha Afterburner" unique_id=1214536306 instance=ExtResource("10_uhw7a")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.099998474)
 game_label = ""
-button_link = "https://spadxiii.itch.io/towers-of-space"
+button_link = "https://devpods.itch.io/critical-alpha-afterburner"
+button_interact_text = "Open in New Tab"
 
 [node name="Spark" type="Node3D" parent="." unique_id=201148637]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.95, 7.0856633, -38.1931)
@@ -1614,6 +1637,14 @@ Tinkerer shop sprites: Gonzalo Delgado"
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0.1000061)
 game_label = ""
 button_link = "https://tylorallison.itch.io/spark"
+button_interact_text = "Open in New Tab"
+
+[node name="X-292" parent="." unique_id=1313629975 instance=ExtResource("29_nwlf2")]
+transform = Transform3D(0.13067874, 0.12990381, -0.23674475, 0.12622595, 0.20312317, 0.18112978, 0.23872595, -0.17851046, 0.03382217, 55.85, 7.3498783, -23.631744)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="X-292" unique_id=2117011231]
+transform = Transform3D(0.17700401, 0.07117598, -0.03249328, -0.0813593, 0.16288862, -0.018479243, 0.022847109, 0.028627748, 0.18593027, -0.7060013, -2.2050781, -4.191696)
+mesh = ExtResource("30_g6y80")
 
 [node name="HomeTeam All" parent="." unique_id=799548543 instance=ExtResource("19_pmofl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 6.7647943, -41.843094)
