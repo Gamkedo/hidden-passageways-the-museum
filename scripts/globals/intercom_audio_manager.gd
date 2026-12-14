@@ -41,6 +41,7 @@ func start_playing_song(source):
 
 func global_pause_music(): # added for clicking button to open new game tab
 	# game_stream_player.stop() # tripped restore_previous_ost starting main song
+	global_stream_player.volume_db = -100.0
 	game_stream_player.volume_db = -100.0 # so instead silencing volume
 
 func play_temporary_ost(source):

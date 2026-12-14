@@ -158,7 +158,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Behind you is info about the other buildings (WIP) for another 200+ free games we made 2015-2025. Those buildings will focus on a subset of highlighted games, instead of every game as the Dev Pods building does."
+text = "Behind you is one of the other buildings and a taxi to two other buildings, with highlights from 200+ more free games we made 2015-2025. Those buildings are currently in various stages of work-in-progress."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
