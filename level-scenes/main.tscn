@@ -4127,6 +4127,7 @@ transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49
 material_override = SubResource("StandardMaterial3D_kdtnm")
 
 [node name="Speaker" parent="LAGameDevs" index="4" unique_id=1668457512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
 visible = false
 
 [node name="Gamkedo Club" parent="." unique_id=1810017256 instance=ExtResource("44_1tes7")]
@@ -4172,6 +4173,7 @@ transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49
 material_override = SubResource("StandardMaterial3D_peegb")
 
 [node name="Speaker" parent="Gamkedo Club" index="4" unique_id=1668457512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
 visible = false
 
 [node name="FakeDoor" type="CSGBox3D" parent="." unique_id=1721951156]
