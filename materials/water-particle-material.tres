@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://caxhutn76ul07"]
+
+[ext_resource type="Texture2D" uid="uid://cloank6xb6acn" path="res://textures/water-particle-texture.png" id="1_qk7h4"]
+
+[resource]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+disable_ambient_light = true
+disable_fog = true
+disable_specular_occlusion = true
+vertex_color_use_as_albedo = true
+albedo_color = Color(1, 1, 1, 0.4392157)
+albedo_texture = ExtResource("1_qk7h4")
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
