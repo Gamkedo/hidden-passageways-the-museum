@@ -47,10 +47,13 @@
 [ext_resource type="PackedScene" uid="uid://o8idbyowpqvw" path="res://entities-scene_prefabs/railing.tscn" id="26_c6q64"]
 [ext_resource type="Texture2D" uid="uid://dehiji3hyxbuf" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/gladiator-of-the-golden-house.png" id="26_v80x0"]
 [ext_resource type="Texture2D" uid="uid://c7fd2ik3j7hr5" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/legend-of-shadowtail.jpg" id="28_3tvjp"]
+[ext_resource type="PackedScene" uid="uid://cu8jbmkffaui6" path="res://models/rocks/rock_1.tscn" id="28_8ctpi"]
 [ext_resource type="AudioStream" uid="uid://udd16tjp78tl" path="res://audio/dev-pods-game-song-clips-with-credits/Aaron Sherman - Gladiator Battle March (Gladiator of the Golden House).ogg" id="28_g614b"]
 [ext_resource type="PackedScene" uid="uid://cv1jka2xois77" path="res://environment-csg/ground_light.tscn" id="28_m4x27"]
 [ext_resource type="PackedScene" uid="uid://dcc61tpq1fj78" path="res://environment-csg/baseboard_trim_upstairs.tscn" id="29_jkqo2"]
+[ext_resource type="PackedScene" uid="uid://bnwd2g8dgxl7e" path="res://models/rocks/rock_4.tscn" id="29_kdtnm"]
 [ext_resource type="Texture2D" uid="uid://cwc2oqi14kgm2" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/legend-of-shadowtail-logo.png" id="29_xh8e5"]
+[ext_resource type="PackedScene" uid="uid://bpjkco3a7yef2" path="res://models/rocks/rock_2.tscn" id="30_7uxpd"]
 [ext_resource type="Texture2D" uid="uid://cq0kjracafggb" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/king-arthur.jpg" id="30_e37vr"]
 [ext_resource type="PackedScene" uid="uid://bbixyhvt4oexm" path="res://environment-csg/baseboard_trim_downstairs.tscn" id="30_kh8wp"]
 [ext_resource type="PackedScene" uid="uid://cqq8q3sgrg35b" path="res://ui/guidebook.tscn" id="30_nw8jh"]
@@ -59,8 +62,11 @@
 [ext_resource type="Texture2D" uid="uid://2432776vq113" path="res://textures/play-button-stand.png" id="31_nw8jh"]
 [ext_resource type="PackedScene" uid="uid://cxl7h3vtvfn66" path="res://models/guidebook.gltf" id="31_oa8v2"]
 [ext_resource type="PackedScene" uid="uid://cjkag3xy0cbys" path="res://entities-scene_prefabs/interaction/play_game_simplebutton.tscn" id="31_pcqrn"]
+[ext_resource type="PackedScene" uid="uid://b6yuxq6p0v84" path="res://models/rocks/rock_3.tscn" id="31_peegb"]
 [ext_resource type="Texture2D" uid="uid://bmvx1q1vihola" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/cargo-bay.jpg" id="32_6oq67"]
+[ext_resource type="PackedScene" uid="uid://ck56bn3hiau67" path="res://models/rocks/rock_6.tscn" id="32_40hid"]
 [ext_resource type="ArrayMesh" uid="uid://cm2soemey2m52" path="res://models/play-button-stand.obj" id="32_oa8v2"]
+[ext_resource type="PackedScene" uid="uid://1jbsxengx802" path="res://models/rocks/rock_5.tscn" id="33_3dy5e"]
 [ext_resource type="Texture2D" uid="uid://cpqx7ayc50uyf" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/cargo-bay-logo.png" id="33_fplvf"]
 [ext_resource type="PackedScene" uid="uid://ccmjewtcqxp7" path="res://models/legend_of_shadowtails_ratrick_mesh.glb" id="33_hgslh"]
 [ext_resource type="Texture2D" uid="uid://bioro578cfmun" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/artillery-rampage.jpg" id="34_anu3i"]
@@ -473,36 +479,36 @@ material = ExtResource("7_3lbo0")
 size = Vector2(10.380006, 10.380006)
 orientation = 1
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_xmbax"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_kvabm"]
 viewport_path = NodePath("../SubViewport")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yc8gk"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hv2j4"]
 resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
-albedo_texture = SubResource("ViewportTexture_xmbax")
+albedo_texture = SubResource("ViewportTexture_kvabm")
 roughness = 0.8
 texture_filter = 5
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_ttukw"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_gfe1u"]
 viewport_path = NodePath("../../Guidebook3d/SubViewport")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ylv57"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6eq4l"]
 resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
-albedo_texture = SubResource("ViewportTexture_ttukw")
+albedo_texture = SubResource("ViewportTexture_gfe1u")
 roughness = 0.8
 texture_filter = 5
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_477gl"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_cpulh"]
 viewport_path = NodePath("../../Guidebook3d/SubViewport")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ctpi"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhygl"]
 resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
-albedo_texture = SubResource("ViewportTexture_477gl")
+albedo_texture = SubResource("ViewportTexture_cpulh")
 roughness = 0.8
 texture_filter = 5
 
@@ -534,19 +540,19 @@ albedo_texture = ExtResource("19_tdylj")
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_kdu0b"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kdtnm"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdrlo"]
 shading_mode = 0
 albedo_texture = ExtResource("139_iiiry")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7uxpd"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1h8n"]
 shading_mode = 0
 albedo_texture = ExtResource("138_h3gjr")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_peegb"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1uyd"]
 shading_mode = 0
 albedo_texture = ExtResource("141_0k2yn")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3dy5e"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dyd5"]
 shading_mode = 0
 albedo_texture = ExtResource("140_kpfdj")
 
@@ -963,6 +969,57 @@ transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, -8, 23.75, 18, -32.718395)
 material_override = ExtResource("19_kh8wp")
 use_collision = true
 size = Vector3(3, 3, 0.1)
+
+[node name="Rocks" type="Node3D" parent="Outdoors with Portal Taxi" unique_id=205217592]
+transform = Transform3D(-0.807381, 0, -0.5900306, 0, 1, 0, 0.5900306, 0, -0.807381, 8.90065, -0.997, 11.999187)
+
+[node name="rock1" parent="Outdoors with Portal Taxi/Rocks" unique_id=1633789803 instance=ExtResource("28_8ctpi")]
+transform = Transform3D(-1.6147615, 0, 1.1800611, 0, 2, 0, -1.1800611, 0, -1.6147615, -11.142193, -2.2816713, 90.19218)
+
+[node name="rock4" parent="Outdoors with Portal Taxi/Rocks" unique_id=1216856284 instance=ExtResource("29_kdtnm")]
+transform = Transform3D(-1.6147615, 0, 1.1800611, 0, 2, 0, -1.1800611, 0, -1.6147615, -19.944168, -2.4050589, 82.79176)
+
+[node name="rock2" parent="Outdoors with Portal Taxi/Rocks" unique_id=1488095285 instance=ExtResource("30_7uxpd")]
+transform = Transform3D(-0.8073807, 0, 0.59003043, 0, 1, 0, -0.59003043, 0, -0.8073807, 14.775544, -2.2339537, 64.53815)
+
+[node name="rock3" parent="Outdoors with Portal Taxi/Rocks" unique_id=1898148482 instance=ExtResource("30_7uxpd")]
+transform = Transform3D(0.68995035, 0, 1.8772235, 0, 2, 0, -1.8772235, 0, 0.68995035, 26.100824, -2.2339509, 63.329765)
+
+[node name="rock5" parent="Outdoors with Portal Taxi/Rocks" unique_id=1818064313 instance=ExtResource("31_peegb")]
+transform = Transform3D(-0.95534134, 0, 1.7570775, 0, 2, 0, -1.7570775, 0, -0.95534134, 23.822569, -2.2954447, 56.491276)
+
+[node name="rock6" parent="Outdoors with Portal Taxi/Rocks" unique_id=1215215858 instance=ExtResource("32_40hid")]
+transform = Transform3D(-0.8073807, 0, 0.59003043, 0, 1, 0, -0.59003043, 0, -0.8073807, 15.336978, -2.2572544, 66.52175)
+
+[node name="rock7" parent="Outdoors with Portal Taxi/Rocks" unique_id=2073102136 instance=ExtResource("32_40hid")]
+transform = Transform3D(-0.21458197, 0, -1.9884552, 0, 2, 0, 1.9884552, 0, -0.21458197, 20.205986, -2.257262, 58.510197)
+
+[node name="rock8" parent="Outdoors with Portal Taxi/Rocks" unique_id=2077047299 instance=ExtResource("29_kdtnm")]
+transform = Transform3D(-2.4221423, 0, 1.7700918, 0, 3, 0, -1.7700918, 0, -2.4221423, 19.645449, -2.405046, 64.02035)
+
+[node name="rock9" parent="Outdoors with Portal Taxi/Rocks" unique_id=1376502111 instance=ExtResource("33_3dy5e")]
+transform = Transform3D(-0.8073807, 0, 0.59003043, 0, 1, 0, -0.59003043, 0, -0.8073807, -46.240158, -0.13790703, 32.719715)
+
+[node name="rock10" parent="Outdoors with Portal Taxi/Rocks" unique_id=77946619 instance=ExtResource("33_3dy5e")]
+transform = Transform3D(0.077070326, 0, 0.99702525, 0, 1, 0, -0.99702525, 0, 0.077070326, -59.322227, -0.40515816, 31.485567)
+
+[node name="rock11" parent="Outdoors with Portal Taxi/Rocks" unique_id=2040968311 instance=ExtResource("28_8ctpi")]
+transform = Transform3D(-0.8073807, 0, 0.59003043, 0, 1, 0, -0.59003043, 0, -0.8073807, -48.928375, -0.1504482, 28.163136)
+
+[node name="rock12" parent="Outdoors with Portal Taxi/Rocks" unique_id=570157018 instance=ExtResource("28_8ctpi")]
+transform = Transform3D(-1.6147615, 0, 1.1800612, 0, 2, 0, -1.1800612, 0, -1.6147615, -53.43956, -2.281669, 52.214764)
+
+[node name="rock13" parent="Outdoors with Portal Taxi/Rocks" unique_id=1794910212 instance=ExtResource("32_40hid")]
+transform = Transform3D(-0.8073807, 0, 0.59003043, 0, 1, 0, -0.59003043, 0, -0.8073807, -48.1967, -1.6881092, 49.27632)
+
+[node name="rock14" parent="Outdoors with Portal Taxi/Rocks" unique_id=1393382272 instance=ExtResource("32_40hid")]
+transform = Transform3D(-0.10729092, 0, -0.9942273, 0, 1, 0, 0.9942273, 0, -0.10729092, -45.300148, -0.23230791, 30.704346)
+
+[node name="rock15" parent="Outdoors with Portal Taxi/Rocks" unique_id=1974935086 instance=ExtResource("30_7uxpd")]
+transform = Transform3D(-0.8073807, 0, 0.59003043, 0, 1, 0, -0.59003043, 0, -0.8073807, -54.71099, -0.8695166, 42.54397)
+
+[node name="rock16" parent="Outdoors with Portal Taxi/Rocks" unique_id=204017833 instance=ExtResource("31_peegb")]
+transform = Transform3D(0.8457295, 0, 0.53361106, 0, 1, 0, -0.53361106, 0, 0.8457295, -56.424004, -0.7181717, 37.789616)
 
 [node name="all_grass_clumps" type="Node3D" parent="Outdoors with Portal Taxi" unique_id=155277028]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.5, 0, -32)
@@ -3079,42 +3136,42 @@ size_2d_override = Vector2i(512, 512)
 
 [node name="guidebook" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d" unique_id=1630787135 instance=ExtResource("31_oa8v2")]
 
-[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="0" unique_id=2009432074]
+[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="0" unique_id=277928507]
 layers = 6
 cast_shadow = 0
 
-[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="1" unique_id=2132904720]
+[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="1" unique_id=1787011692]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_yc8gk")
+surface_material_override/0 = SubResource("StandardMaterial3D_hv2j4")
 
 [node name="Guidebook3d2" type="Node3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1034692829]
 transform = Transform3D(0.99572617, -6.976736e-08, 0.092355326, 0.07370379, 0.60259724, -0.79463464, -0.05565301, 0.7980456, 0.60002184, 0.33789635, 0.5955966, 0.11873436)
 
 [node name="guidebook" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2" unique_id=914161945 instance=ExtResource("31_oa8v2")]
 
-[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="0" unique_id=2009432074]
+[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="0" unique_id=277928507]
 layers = 6
 cast_shadow = 0
 
-[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="1" unique_id=2132904720]
+[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="1" unique_id=1787011692]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_ylv57")
+surface_material_override/0 = SubResource("StandardMaterial3D_6eq4l")
 
 [node name="Guidebook3d3" type="Node3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1679212863]
 transform = Transform3D(-0.9742656, -0.12668496, -0.18643428, 0.14209789, -0.98725104, -0.07172081, -0.1749714, -0.0963671, 0.979846, -0.58836937, 0.5955966, 0.11873436)
 
 [node name="guidebook" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3" unique_id=962682289 instance=ExtResource("31_oa8v2")]
 
-[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="0" unique_id=2009432074]
+[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="0" unique_id=277928507]
 layers = 6
 cast_shadow = 0
 
-[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="1" unique_id=2132904720]
+[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="1" unique_id=1787011692]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_8ctpi")
+surface_material_override/0 = SubResource("StandardMaterial3D_hhygl")
 
 [node name="Label3D" type="Label3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1183973093]
 transform = Transform3D(0.24000001, 0, 0, 0, 0.24000001, 0, 0, 0, 0.24000001, -0.07500076, 0.61191887, -0.31499863)
@@ -4111,7 +4168,7 @@ url = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-
 
 [node name="Button image" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
-material_override = SubResource("StandardMaterial3D_kdtnm")
+material_override = SubResource("StandardMaterial3D_tdrlo")
 
 [node name="GameLabel" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
@@ -4128,7 +4185,7 @@ transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.0999999
 transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705729, 0.70000005, -0.01684761)
 
 [node name="Painting Image" parent="LAGameDevs/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(444055794, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_7uxpd")
+material_override = SubResource("StandardMaterial3D_v1h8n")
 
 [node name="Speaker" parent="LAGameDevs" index="4" unique_id=1668457512]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
@@ -4157,7 +4214,7 @@ url = "https://itch.io/c/8564198/gamkedo-club-era-jun-2016-oct-2029-era-of-devpo
 
 [node name="Button image" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.16112, -0.23147011)
-material_override = SubResource("StandardMaterial3D_peegb")
+material_override = SubResource("StandardMaterial3D_c1uyd")
 
 [node name="GameLabel" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.3650001, -0.23929977)
@@ -4174,7 +4231,7 @@ transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.0999999
 transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705681, 0.70000005, -0.01684761)
 
 [node name="Painting Image" parent="Gamkedo Club/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(1810017256, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_3dy5e")
+material_override = SubResource("StandardMaterial3D_7dyd5")
 
 [node name="Speaker" parent="Gamkedo Club" index="4" unique_id=1668457512]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)

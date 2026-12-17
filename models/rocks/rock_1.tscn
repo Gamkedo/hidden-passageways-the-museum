@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cu8jbmkffaui6"]
+
+[ext_resource type="PackedScene" uid="uid://cce64p7y3l3br" path="res://models/rocks/rock1.gltf" id="1_h6k8y"]
+[ext_resource type="Material" uid="uid://s03i7qfhxaig" path="res://materials/rock.tres" id="2_x6u2m"]
+
+[node name="rock1" unique_id=1633789803 instance=ExtResource("1_h6k8y")]
+
+[node name="LoPoly" parent="." index="0" unique_id=352766288]
+surface_material_override/0 = ExtResource("2_x6u2m")
