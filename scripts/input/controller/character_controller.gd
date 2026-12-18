@@ -119,6 +119,9 @@ func _handle_movement(movement_vector: Vector2, delta: float) -> void:
 		var collision: KinematicCollision3D = target_node.get_last_slide_collision()
 		var collider = collision.get_collider()
 		if collider.get_meta(RESET_POSITION_META, false) == true:
+			var url := "http://devpods.gg/hpmsecret/onboarding.html"
+			OS.shell_open(url)
+			JavaScriptBridge.eval("window.open('%s', '_blank');" % url)
 			reset_position(_onready_global_origin)
 		elif collider is RigidBody3D:
 			## Pushing objects
