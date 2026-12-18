@@ -550,18 +550,18 @@ albedo_texture = ExtResource("139_iiiry")
 shading_mode = 0
 albedo_texture = ExtResource("138_h3gjr")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1h8n"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpulh"]
 shading_mode = 0
 albedo_texture = ExtResource("168_peegb")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1uyd"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhygl"]
 shading_mode = 0
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpulh"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdrlo"]
 shading_mode = 0
 albedo_texture = ExtResource("141_0k2yn")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhygl"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1h8n"]
 shading_mode = 0
 albedo_texture = ExtResource("140_kpfdj")
 
@@ -4227,16 +4227,13 @@ button_texture = ExtResource("168_peegb")
 [node name="Foam Card" parent="DevPodsOnboarding" index="0" unique_id=390590116]
 transform = Transform3D(-2.9802322e-08, 0, 1, 0, 1, 0, -1, 0, -2.9802322e-08, -7.4064064, 0.7000122, -23.205452)
 visible = false
-page_text = "Games made while our group went by the name LA GameDevs (Oct 2015-June 2016), while we were still a local group having in-person meetings in Los Angeles. Our first in-person meeting was held at a rented hotel event space, all later in-person weekly meetings were at a rented room in the Beverly Hills Public Library.
-
-This area is being built in a separate Unity project web build, which in the final version this nearby taxi will \"travel\" to by opening on itch.io in a new tab. The building exterior is based on the hotel where the first meeting took place, but the interior will be based on the public library meeting space."
 
 [node name="ButtonClickLink" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="0" unique_id=1955919968]
-url = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-games"
+url = "https://devpods.gg/hpmsecret/onboarding"
 
 [node name="Button image" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
-material_override = SubResource("StandardMaterial3D_v1h8n")
+material_override = SubResource("StandardMaterial3D_cpulh")
 
 [node name="GameLabel" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
@@ -4256,7 +4253,7 @@ transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49
 visible = false
 
 [node name="Painting Image" parent="DevPodsOnboarding/BasicCurvyFrame Test" index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_c1uyd")
+material_override = SubResource("StandardMaterial3D_hhygl")
 
 [node name="CollisionFrame" parent="DevPodsOnboarding" index="3" unique_id=1528379853]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.106407, 0.4750061, -23.280457)
@@ -4288,7 +4285,7 @@ url = "https://itch.io/c/8564198/gamkedo-club-era-jun-2016-oct-2029-era-of-devpo
 
 [node name="Button image" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.16112, -0.23147011)
-material_override = SubResource("StandardMaterial3D_cpulh")
+material_override = SubResource("StandardMaterial3D_tdrlo")
 
 [node name="GameLabel" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.3650001, -0.23929977)
@@ -4305,7 +4302,7 @@ transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.0999999
 transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705681, 0.70000005, -0.01684761)
 
 [node name="Painting Image" parent="Gamkedo Club/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(1810017256, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_hhygl")
+material_override = SubResource("StandardMaterial3D_v1h8n")
 
 [node name="Speaker" parent="Gamkedo Club" index="4" unique_id=1668457512]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
