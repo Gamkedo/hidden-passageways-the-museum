@@ -15,5 +15,6 @@ func open_link():
 		Defaulting to DevPods Itch.io collection.")
 		_url = DEVPODS_COLLECTION
 	
+	IntercomAudioManager.global_pause_music()
 	OS.shell_open(_url)
 	JavaScriptBridge.eval("window.open('%s', '_blank');" % url)
