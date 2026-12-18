@@ -170,7 +170,6 @@
 [ext_resource type="PackedScene" uid="uid://ccky47mhjyeyy" path="res://entities-scene_prefabs/water_fountain.tscn" id="145_k7ixa"]
 [ext_resource type="PackedScene" uid="uid://c8tqx7x66ewpd" path="res://entities-scene_prefabs/credits_foam_card_viewable.tscn" id="165_kdtnm"]
 [ext_resource type="Texture2D" uid="uid://qoc5u3ntwvh7" path="res://textures/signage/devpods_button_logo.jpg" id="168_peegb"]
-[ext_resource type="PackedScene" uid="uid://cyqgophlok1w5" path="res://entities-scene_prefabs/interaction/display_hint/display_hint.tscn" id="169_7uxpd"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_xteo1"]
 
@@ -551,19 +550,12 @@ albedo_texture = ExtResource("139_iiiry")
 shading_mode = 0
 albedo_texture = ExtResource("138_h3gjr")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdrlo"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1h8n"]
+shading_mode = 0
 albedo_texture = ExtResource("168_peegb")
 
-[sub_resource type="QuadMesh" id="QuadMesh_etush"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kvabm"]
-albedo_texture = ExtResource("31_nw8jh")
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_hv2j4"]
-size = Vector3(3.5, 3.5, 3)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_c8sum"]
-size = Vector3(0.38310242, 0.30490875, 0.22302246)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1uyd"]
+shading_mode = 0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpulh"]
 shading_mode = 0
@@ -4224,58 +4216,54 @@ material_override = SubResource("StandardMaterial3D_6eq4l")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
 visible = false
 
-[node name="Button Dev Pods Onboarding" type="StaticBody3D" parent="." unique_id=614256440]
-unique_name_in_owner = true
-transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, 13.975835, -377.3732, 114.03013)
+[node name="DevPodsOnboarding" parent="." unique_id=1990185586 instance=ExtResource("44_1tes7")]
+transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, 11.800227, -376.61533, 114.69333)
+game_label = "Dev Pods
+Onboarding"
+button_link = "https://devpods.gg/hpmsecret/onboarding"
+button_interact_text = "Open Video in New Tab"
+button_texture = ExtResource("168_peegb")
 
-[node name="ButtonClickLink" type="Node" parent="Button Dev Pods Onboarding" unique_id=1552181786]
-unique_name_in_owner = true
-script = ExtResource("3_1bvp3")
-url = "https://devpods.gg/hpmsecret/onboarding"
-metadata/_custom_type_script = "uid://bud6xyvo80vl3"
+[node name="Foam Card" parent="DevPodsOnboarding" index="0" unique_id=390590116]
+transform = Transform3D(-2.9802322e-08, 0, 1, 0, 1, 0, -1, 0, -2.9802322e-08, -7.4064064, 0.7000122, -23.205452)
+visible = false
+page_text = "Games made while our group went by the name LA GameDevs (Oct 2015-June 2016), while we were still a local group having in-person meetings in Los Angeles. Our first in-person meeting was held at a rented hotel event space, all later in-person weekly meetings were at a rented room in the Beverly Hills Public Library.
 
-[node name="Button image" type="MeshInstance3D" parent="Button Dev Pods Onboarding" unique_id=305980227]
-transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.16112, -0.23147011)
-material_override = SubResource("StandardMaterial3D_tdrlo")
-mesh = SubResource("QuadMesh_etush")
+This area is being built in a separate Unity project web build, which in the final version this nearby taxi will \"travel\" to by opening on itch.io in a new tab. The building exterior is based on the hotel where the first meeting took place, but the interior will be based on the public library meeting space."
 
-[node name="OnboardingLabel" type="Label3D" parent="Button Dev Pods Onboarding" unique_id=1892559933]
-unique_name_in_owner = true
-transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.3650001, -0.23929977)
-modulate = Color(0, 0, 0, 1)
+[node name="ButtonClickLink" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="0" unique_id=1955919968]
+url = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-games"
+
+[node name="Button image" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="1" unique_id=1896630648]
+transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
+material_override = SubResource("StandardMaterial3D_v1h8n")
+
+[node name="GameLabel" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="2" unique_id=1183973093]
+transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
 text = "Dev Pods
 Onboarding"
-outline_size = 0
 
-[node name="PlayButtonStand" type="MeshInstance3D" parent="Button Dev Pods Onboarding" unique_id=1663827775]
-transform = Transform3D(0.12470767, 0, 0.072000004, 0, 0.14400001, 0, -0.072000004, 0, 0.12470767, -0.16241646, -0.29999995, -0.1061306)
-material_override = SubResource("StandardMaterial3D_kvabm")
-mesh = ExtResource("32_oa8v2")
+[node name="PlayButtonStand" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="3" unique_id=432524272]
+transform = Transform3D(0.12470767, 0, 0.072000004, 0, 0.14400001, 0, -0.072000004, 0, 0.12470767, -0.16241693, -0.29999995, -0.1061306)
 
-[node name="CollisionShapeStand" type="CollisionShape3D" parent="Button Dev Pods Onboarding" unique_id=1280798430]
-transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.09999998, 0, -0.17320508, -0.16375446, 1.15, -0.1284504)
-shape = SubResource("BoxShape3D_hv2j4")
+[node name="CollisionShapeStand" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="4" unique_id=1668333291]
+transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.09999998, 0, -0.17320508, -0.16375446, 1.8499999, -0.1284504)
 
-[node name="PlayStandInteractable" type="Area3D" parent="Button Dev Pods Onboarding" unique_id=1830139833 node_paths=PackedStringArray("display_hint")]
-unique_name_in_owner = true
-transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705681, 0.70000005, -0.01684761)
-collision_layer = 8
-collision_mask = 8
-script = ExtResource("11_fof07")
-interact_prompt = "Open in New Tab"
-display_hint = NodePath("Marker3D/DisplayHint")
-interacting_pauses_music = true
-metadata/_custom_type_script = "uid://bsmp4qaqn0uxw"
+[node name="PlayStandInteractable" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="5" unique_id=1297663138]
+transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705729, 0.70000005, -0.01684761)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Button Dev Pods Onboarding/PlayStandInteractable" unique_id=2136038235]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08506775, 0.20333862, -0.06362915)
-shape = SubResource("BoxShape3D_c8sum")
+[node name="BasicCurvyFrame Test" parent="DevPodsOnboarding" index="2" unique_id=1119403653]
+visible = false
 
-[node name="Marker3D" type="Marker3D" parent="Button Dev Pods Onboarding/PlayStandInteractable" unique_id=961510329]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42225024, -0.037976623)
+[node name="Painting Image" parent="DevPodsOnboarding/BasicCurvyFrame Test" index="2" unique_id=784914795]
+material_override = SubResource("StandardMaterial3D_c1uyd")
 
-[node name="DisplayHint" parent="Button Dev Pods Onboarding/PlayStandInteractable/Marker3D" unique_id=1673367312 node_paths=PackedStringArray("display_target") instance=ExtResource("169_7uxpd")]
-display_target = NodePath("..")
+[node name="CollisionFrame" parent="DevPodsOnboarding" index="3" unique_id=1528379853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.106407, 0.4750061, -23.280457)
+
+[node name="Speaker" parent="DevPodsOnboarding" index="4" unique_id=1668457512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.559658, -1.8992004, -23.155457)
+visible = false
 
 [node name="Gamkedo Club" parent="." unique_id=1810017256 instance=ExtResource("44_1tes7")]
 transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, 9.860771, -0.23520589, -22.499296)
@@ -4333,4 +4321,5 @@ size = Vector3(1.85, 3.7, 2.55)
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Cyndrive Ships/CyndriveShipsProps/cyndrive_ships_carrier"]
 [editable path="LAGameDevs"]
+[editable path="DevPodsOnboarding"]
 [editable path="Gamkedo Club"]
