@@ -170,6 +170,8 @@
 [ext_resource type="PackedScene" uid="uid://ccky47mhjyeyy" path="res://entities-scene_prefabs/water_fountain.tscn" id="145_k7ixa"]
 [ext_resource type="PackedScene" uid="uid://c8tqx7x66ewpd" path="res://entities-scene_prefabs/credits_foam_card_viewable.tscn" id="165_kdtnm"]
 [ext_resource type="Texture2D" uid="uid://qoc5u3ntwvh7" path="res://textures/signage/devpods_button_logo.jpg" id="168_peegb"]
+[ext_resource type="PackedScene" uid="uid://b5jjoack6s346" path="res://entities-scene_prefabs/easel.tscn" id="171_40hid"]
+[ext_resource type="Texture2D" uid="uid://bqpn6247kjihi" path="res://textures/signage/OrcFranklin-amanda-stanley-orc_burp.png" id="172_3dy5e"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_xteo1"]
 
@@ -481,19 +483,8 @@ material = ExtResource("7_3lbo0")
 size = Vector2(10.380006, 10.380006)
 orientation = 1
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_7uxpd"]
-viewport_path = NodePath("../SubViewport")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_peegb"]
-resource_local_to_scene = true
-resource_name = "Pages"
-transparency = 1
-albedo_texture = SubResource("ViewportTexture_7uxpd")
-roughness = 0.8
-texture_filter = 5
-
 [sub_resource type="ViewportTexture" id="ViewportTexture_40hid"]
-viewport_path = NodePath("../../Guidebook3d/SubViewport")
+viewport_path = NodePath("../SubViewport")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3dy5e"]
 resource_local_to_scene = true
@@ -511,6 +502,17 @@ resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
 albedo_texture = SubResource("ViewportTexture_kvabm")
+roughness = 0.8
+texture_filter = 5
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_gfe1u"]
+viewport_path = NodePath("../../Guidebook3d/SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6eq4l"]
+resource_local_to_scene = true
+resource_name = "Pages"
+transparency = 1
+albedo_texture = SubResource("ViewportTexture_gfe1u")
 roughness = 0.8
 texture_filter = 5
 
@@ -542,28 +544,33 @@ albedo_texture = ExtResource("19_tdylj")
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_kdu0b"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gfe1u"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpulh"]
 shading_mode = 0
 albedo_texture = ExtResource("139_iiiry")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6eq4l"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhygl"]
 shading_mode = 0
 albedo_texture = ExtResource("138_h3gjr")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpulh"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdrlo"]
 shading_mode = 0
 albedo_texture = ExtResource("168_peegb")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhygl"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1h8n"]
 shading_mode = 0
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdrlo"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1uyd"]
 shading_mode = 0
 albedo_texture = ExtResource("141_0k2yn")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1h8n"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dyd5"]
 shading_mode = 0
 albedo_texture = ExtResource("140_kpfdj")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b4ubn"]
+albedo_texture = ExtResource("172_3dy5e")
+
+[sub_resource type="QuadMesh" id="QuadMesh_sn5l6"]
 
 [node name="Main" type="Node3D" unique_id=1018901499]
 script = ExtResource("1_qi2ty")
@@ -3152,7 +3159,7 @@ cast_shadow = 0
 [node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="1" unique_id=691886567]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_peegb")
+surface_material_override/0 = SubResource("StandardMaterial3D_3dy5e")
 
 [node name="Guidebook3d2" type="Node3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1034692829]
 transform = Transform3D(0.99572617, -6.976736e-08, 0.092355326, 0.07370379, 0.60259724, -0.79463464, -0.05565301, 0.7980456, 0.60002184, 0.33789635, 0.5955966, 0.11873436)
@@ -3166,7 +3173,7 @@ cast_shadow = 0
 [node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="1" unique_id=691886567]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_3dy5e")
+surface_material_override/0 = SubResource("StandardMaterial3D_hv2j4")
 
 [node name="Guidebook3d3" type="Node3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1679212863]
 transform = Transform3D(-0.9742656, -0.12668496, -0.18643428, 0.14209789, -0.98725104, -0.07172081, -0.1749714, -0.0963671, 0.979846, -0.58836937, 0.5955966, 0.11873436)
@@ -3180,7 +3187,7 @@ cast_shadow = 0
 [node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="1" unique_id=691886567]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_hv2j4")
+surface_material_override/0 = SubResource("StandardMaterial3D_6eq4l")
 
 [node name="Label3D" type="Label3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1183973093]
 transform = Transform3D(0.24000001, 0, 0, 0, 0.24000001, 0, 0, 0, 0.24000001, -0.07500076, 0.61191887, -0.31499863)
@@ -4193,7 +4200,7 @@ url = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-
 
 [node name="Button image" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
-material_override = SubResource("StandardMaterial3D_gfe1u")
+material_override = SubResource("StandardMaterial3D_cpulh")
 
 [node name="GameLabel" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
@@ -4210,7 +4217,7 @@ transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.0999999
 transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705729, 0.70000005, -0.01684761)
 
 [node name="Painting Image" parent="LAGameDevs/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(444055794, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_6eq4l")
+material_override = SubResource("StandardMaterial3D_hhygl")
 
 [node name="Speaker" parent="LAGameDevs" index="4" unique_id=1668457512]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
@@ -4233,7 +4240,7 @@ url = "https://devpods.gg/hpmsecret/onboarding"
 
 [node name="Button image" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
-material_override = SubResource("StandardMaterial3D_cpulh")
+material_override = SubResource("StandardMaterial3D_tdrlo")
 
 [node name="GameLabel" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
@@ -4253,7 +4260,7 @@ transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49
 visible = false
 
 [node name="Painting Image" parent="DevPodsOnboarding/BasicCurvyFrame Test" index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_hhygl")
+material_override = SubResource("StandardMaterial3D_v1h8n")
 
 [node name="CollisionFrame" parent="DevPodsOnboarding" index="3" unique_id=1528379853]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.106407, 0.4750061, -23.280457)
@@ -4285,7 +4292,7 @@ url = "https://itch.io/c/8564198/gamkedo-club-era-jun-2016-oct-2029-era-of-devpo
 
 [node name="Button image" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.16112, -0.23147011)
-material_override = SubResource("StandardMaterial3D_tdrlo")
+material_override = SubResource("StandardMaterial3D_c1uyd")
 
 [node name="GameLabel" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.3650001, -0.23929977)
@@ -4302,7 +4309,7 @@ transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.0999999
 transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705681, 0.70000005, -0.01684761)
 
 [node name="Painting Image" parent="Gamkedo Club/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(1810017256, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_v1h8n")
+material_override = SubResource("StandardMaterial3D_7dyd5")
 
 [node name="Speaker" parent="Gamkedo Club" index="4" unique_id=1668457512]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
@@ -4313,6 +4320,20 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.575005, 21.150002, 110.025
 operation = 2
 size = Vector3(1.85, 3.7, 2.55)
 
+[node name="easel" parent="." unique_id=1126394978 instance=ExtResource("171_40hid")]
+transform = Transform3D(-3.4641016, 0, -2.0000002, 0, 4, 0, 2.0000002, 0, -3.4641016, 12.5, -11, 35.5)
+
+[node name="easel2" parent="." unique_id=1729077318 instance=ExtResource("171_40hid")]
+transform = Transform3D(-3.4641018, 0, 2, 0, 4, 0, -2, 0, -3.4641018, 13, -11, 29)
+
+[node name="MeshInstance3D2" parent="easel2" index="2" unique_id=175778447]
+visible = false
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="easel2" unique_id=2063202888]
+transform = Transform3D(-1.4424758e-08, 0.12904371, -0.982038, 0, 0.3037231, 0.4172413, 0.33, 5.6406795e-09, -4.292625e-08, -0.056409135, 0.48044473, 0)
+material_override = SubResource("StandardMaterial3D_b4ubn")
+mesh = SubResource("QuadMesh_sn5l6")
+
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook"]
@@ -4320,3 +4341,4 @@ size = Vector3(1.85, 3.7, 2.55)
 [editable path="LAGameDevs"]
 [editable path="DevPodsOnboarding"]
 [editable path="Gamkedo Club"]
+[editable path="easel2"]

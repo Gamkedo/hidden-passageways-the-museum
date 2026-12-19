@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://b5jjoack6s346"]
+
+[ext_resource type="PackedScene" uid="uid://bt805nppkfkbs" path="res://models/easel.fbx" id="1_evhpo"]
+[ext_resource type="Material" uid="uid://r6515yywtwib" path="res://materials/floor-materials/wood_floor.tres" id="2_ns305"]
+[ext_resource type="Material" uid="uid://qmp0628nrwri" path="res://materials/window-frame-material.tres" id="3_eg38y"]
+[ext_resource type="ArrayMesh" uid="uid://chk2yapw55ljh" path="res://models/basic-curvy-frame.obj" id="3_ns305"]
+[ext_resource type="Texture2D" uid="uid://dsqaxb21ol0js" path="res://textures/signage/morcaLisa-amanda-stanley-orc_burp.png" id="5_m1vv3"]
+[ext_resource type="PackedScene" uid="uid://c8tqx7x66ewpd" path="res://entities-scene_prefabs/credits_foam_card_viewable.tscn" id="6_gnoqv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gnoqv"]
+albedo_texture = ExtResource("5_m1vv3")
+
+[sub_resource type="QuadMesh" id="QuadMesh_sn5l6"]
+
+[node name="easel" unique_id=1126394978 instance=ExtResource("1_evhpo")]
+
+[node name="Cube" parent="." index="0" unique_id=1449063642]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.833323, -3.2756613e-08)
+material_override = ExtResource("2_ns305")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." index="1" unique_id=1160938998]
+transform = Transform3D(-0.018410098, 2.3505424e-09, 0.00781462, 0.00781462, -4.78223e-10, 0.018410098, 1.6789587e-09, 0.028, -3.4158787e-10, -0.058191124, 0.4873397, 6.651929e-10)
+material_override = ExtResource("3_eg38y")
+mesh = ExtResource("3_ns305")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." index="2" unique_id=175778447]
+transform = Transform3D(-1.4424758e-08, 0.12904371, -0.982038, 0, 0.3037231, 0.4172413, 0.33, 5.6406795e-09, -4.292625e-08, -0.056409135, 0.48044473, 0)
+material_override = SubResource("StandardMaterial3D_gnoqv")
+mesh = SubResource("QuadMesh_sn5l6")
+
+[node name="Credits Foam Card Viewable" parent="." index="3" unique_id=390590116 instance=ExtResource("6_gnoqv")]
+transform = Transform3D(0.113750115, 0.051288936, 0.0074413866, -0.051068373, 0.11398341, -0.004979791, -0.008828841, 0.0014914498, 0.12467888, -0.124955654, 0.3442247, -0.14789772)
+page_text = "Image by Amanda Stanley, authored for Orc Burp"
