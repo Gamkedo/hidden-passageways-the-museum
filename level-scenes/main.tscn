@@ -544,6 +544,11 @@ albedo_texture = ExtResource("19_tdylj")
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_kdu0b"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b4ubn"]
+albedo_texture = ExtResource("172_3dy5e")
+
+[sub_resource type="QuadMesh" id="QuadMesh_sn5l6"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpulh"]
 shading_mode = 0
 albedo_texture = ExtResource("139_iiiry")
@@ -566,11 +571,6 @@ albedo_texture = ExtResource("141_0k2yn")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dyd5"]
 shading_mode = 0
 albedo_texture = ExtResource("140_kpfdj")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b4ubn"]
-albedo_texture = ExtResource("172_3dy5e")
-
-[sub_resource type="QuadMesh" id="QuadMesh_sn5l6"]
 
 [node name="Main" type="Node3D" unique_id=1018901499]
 script = ExtResource("1_qi2ty")
@@ -4158,6 +4158,20 @@ transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 12.7
 [node name="ground-light6" parent="Modern Musem (Dev Pods era Games)" unique_id=650553570 instance=ExtResource("28_m4x27")]
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, -12.25, 60.999996, 20.75)
 
+[node name="easel" parent="." unique_id=1126394978 instance=ExtResource("171_40hid")]
+transform = Transform3D(-3.4641016, 0, -2.0000002, 0, 4, 0, 2.0000002, 0, -3.4641016, 12.5, -11, 35.5)
+
+[node name="easel2" parent="." unique_id=1729077318 instance=ExtResource("171_40hid")]
+transform = Transform3D(-3.4641018, 0, 2, 0, 4, 0, -2, 0, -3.4641018, 13, -11, 29)
+
+[node name="MeshInstance3D2" parent="easel2" index="2" unique_id=175778447]
+visible = false
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="easel2" unique_id=2063202888]
+transform = Transform3D(-1.4424758e-08, 0.12904371, -0.982038, 0, 0.3037231, 0.4172413, 0.33, 5.6406795e-09, -4.292625e-08, -0.056409135, 0.48044473, 0)
+material_override = SubResource("StandardMaterial3D_b4ubn")
+mesh = SubResource("QuadMesh_sn5l6")
+
 [node name="Classical Musem (HomeTeam era Games)" parent="." unique_id=1964976488 instance=ExtResource("129_m4x27")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, -27)
 
@@ -4320,25 +4334,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.575005, 21.150002, 110.025
 operation = 2
 size = Vector3(1.85, 3.7, 2.55)
 
-[node name="easel" parent="." unique_id=1126394978 instance=ExtResource("171_40hid")]
-transform = Transform3D(-3.4641016, 0, -2.0000002, 0, 4, 0, 2.0000002, 0, -3.4641016, 12.5, -11, 35.5)
-
-[node name="easel2" parent="." unique_id=1729077318 instance=ExtResource("171_40hid")]
-transform = Transform3D(-3.4641018, 0, 2, 0, 4, 0, -2, 0, -3.4641018, 13, -11, 29)
-
-[node name="MeshInstance3D2" parent="easel2" index="2" unique_id=175778447]
-visible = false
-
-[node name="MeshInstance3D3" type="MeshInstance3D" parent="easel2" unique_id=2063202888]
-transform = Transform3D(-1.4424758e-08, 0.12904371, -0.982038, 0, 0.3037231, 0.4172413, 0.33, 5.6406795e-09, -4.292625e-08, -0.056409135, 0.48044473, 0)
-material_override = SubResource("StandardMaterial3D_b4ubn")
-mesh = SubResource("QuadMesh_sn5l6")
-
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Cyndrive Ships/CyndriveShipsProps/cyndrive_ships_carrier"]
+[editable path="easel2"]
 [editable path="LAGameDevs"]
 [editable path="DevPodsOnboarding"]
 [editable path="Gamkedo Club"]
-[editable path="easel2"]

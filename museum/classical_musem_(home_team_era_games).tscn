@@ -9,10 +9,14 @@
 [ext_resource type="PackedScene" uid="uid://dy4418qx7kelu" path="res://environment-csg/wall_trimwork.tscn" id="5_aqxev"]
 [ext_resource type="PackedScene" uid="uid://bplmg13i3qwjm" path="res://environment-csg/quoin_corner.tscn" id="6_gdldj"]
 [ext_resource type="PackedScene" uid="uid://i3mlcpam4twa" path="res://entities-scene_prefabs/bird_particles.tscn" id="9_gyy4n"]
+[ext_resource type="PackedScene" uid="uid://b5jjoack6s346" path="res://entities-scene_prefabs/easel.tscn" id="10_fk7tk"]
 [ext_resource type="PackedScene" uid="uid://cjkag3xy0cbys" path="res://entities-scene_prefabs/interaction/play_game_simplebutton.tscn" id="10_uhw7a"]
+[ext_resource type="Texture2D" uid="uid://bhcxtlyb4nyjc" path="res://textures/signage/hometeam-characters-enrichment.jpg" id="11_0t5xv"]
 [ext_resource type="PackedScene" uid="uid://c8tqx7x66ewpd" path="res://entities-scene_prefabs/credits_foam_card_viewable.tscn" id="11_qjn50"]
+[ext_resource type="Texture2D" uid="uid://djrur0djdopov" path="res://textures/signage/hometeam-characters-industry.jpg" id="12_hrjwu"]
 [ext_resource type="PackedScene" uid="uid://bi1vjubwagq28" path="res://models/elizabeth_mcmahill_operation_sheepherder_cat.tscn" id="12_pmofl"]
 [ext_resource type="PackedScene" uid="uid://j2gv3tbsutek" path="res://models/tyler_funks_triune_legacy_hippo_warrior_web_optimized.tscn" id="13_6wb70"]
+[ext_resource type="Texture2D" uid="uid://bj2wtbwwtih2y" path="res://textures/signage/hometeam-characters-owngames.jpg" id="13_qotch"]
 [ext_resource type="PackedScene" uid="uid://cbkiyqxl4ekkp" path="res://models/rovey_web_pose.tscn" id="14_0v2dv"]
 [ext_resource type="Texture2D" uid="uid://bgy6qcncki2pl" path="res://textures/signage/chagamon.jpg" id="15_3uwje"]
 [ext_resource type="Texture2D" uid="uid://cgswk0n85vh3g" path="res://textures/signage/hometeam-flipside.jpg" id="16_il71g"]
@@ -33,6 +37,15 @@
 [ext_resource type="PackedScene" uid="uid://cwij0rumgqx6d" path="res://models/X-29.glb" id="29_nwlf2"]
 [ext_resource type="ArrayMesh" uid="uid://cm2soemey2m52" path="res://models/play-button-stand.obj" id="30_g6y80"]
 [ext_resource type="PackedScene" uid="uid://dlpjduiq5tndb" path="res://models/time_cannon.tscn" id="33_g6y80"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mcjw4"]
+albedo_texture = ExtResource("11_0t5xv")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v7m7w"]
+albedo_texture = ExtResource("12_hrjwu")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tx720"]
+albedo_texture = ExtResource("13_qotch")
 
 [sub_resource type="QuadMesh" id="QuadMesh_gg7dw"]
 
@@ -860,14 +873,62 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29, -6.4, 0)
 [node name="DisplayCase7" parent="Museum Classical (Oct 2019-mid 2025)" unique_id=1621424572 instance=ExtResource("4_35kj8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29, -6.4, -6)
 
-[node name="DisplayCase8" parent="Museum Classical (Oct 2019-mid 2025)" unique_id=621414029 instance=ExtResource("4_35kj8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29, -6.4, 6)
-
 [node name="bird-particles" parent="Museum Classical (Oct 2019-mid 2025)" unique_id=1877548775 instance=ExtResource("9_gyy4n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -64, 16, 32)
 
+[node name="AreaLight3D" type="AreaLight3D" parent="Museum Classical (Oct 2019-mid 2025)" unique_id=1579209800]
+transform = Transform3D(0.7633281, -0.6460111, -2.823804e-08, -2.0369042e-15, -4.3711392e-08, 1, -0.6460111, -0.7633281, -3.336613e-08, -28.582, -1.9029999, 6.9680004)
+light_energy = 5.0
+light_specular = 0.0
+area_size = Vector2(6.232251, 3.2539558)
+
+[node name="easel" parent="Museum Classical (Oct 2019-mid 2025)" unique_id=1126394978 instance=ExtResource("10_fk7tk")]
+transform = Transform3D(1.6886501, 0, -3.6260808, 0, 4, 0, 3.6260812, 0, 1.6886499, -27.676115, -6.9034486, 8.489149)
+
+[node name="MeshInstance3D" parent="Museum Classical (Oct 2019-mid 2025)/easel" index="1" unique_id=1160938998]
+transform = Transform3D(-0.018410098, 2.3505424e-09, 0.006642427, 0.00781462, -4.78223e-10, 0.015648585, 1.6789587e-09, 0.028, -2.9034972e-10, -0.06815477, 0.46386683, 1.1007175e-09)
+
+[node name="MeshInstance3D2" parent="Museum Classical (Oct 2019-mid 2025)/easel" index="2" unique_id=175778447]
+transform = Transform3D(-1.1802075e-08, 0.10558123, -0.7740337, 0, 0.24850072, 0.32886598, 0.27, 4.615102e-09, -3.383409e-08, -0.063548595, 0.463641, -3.1207573e-10)
+material_override = SubResource("StandardMaterial3D_mcjw4")
+
+[node name="Credits Foam Card Viewable" parent="Museum Classical (Oct 2019-mid 2025)/easel" index="3" unique_id=390590116]
+page_text = "Image by Gabriel \"Adamastor\" Da Mota
+
+Used as part of the HomeTeam GameDev-era website material about different reasons people make their own games. This mage illustration was used to depict someone making games mainly for personal enrichment."
+
+[node name="easel3" parent="Museum Classical (Oct 2019-mid 2025)" unique_id=69859100 instance=ExtResource("10_fk7tk")]
+transform = Transform3D(3.7645032, 0, -1.3522239, 0, 4, 0, 1.3522238, 0, 3.7645035, -26.082, -6.903, 6.9680004)
+
+[node name="MeshInstance3D" parent="Museum Classical (Oct 2019-mid 2025)/easel3" index="1" unique_id=1160938998]
+transform = Transform3D(-0.018410098, 2.3505424e-09, 0.006642427, 0.00781462, -4.78223e-10, 0.015648585, 1.6789587e-09, 0.028, -2.9034972e-10, -0.071475975, 0.45604253, 1.2458923e-09)
+
+[node name="MeshInstance3D2" parent="Museum Classical (Oct 2019-mid 2025)/easel3" index="2" unique_id=175778447]
+transform = Transform3D(-1.1802075e-08, 0.10558121, -0.7740338, 0, 0.24850075, 0.3288659, 0.27, 4.615101e-09, -3.383409e-08, -0.06791815, 0.45335656, -1.878754e-11)
+material_override = SubResource("StandardMaterial3D_v7m7w")
+
+[node name="Credits Foam Card Viewable" parent="Museum Classical (Oct 2019-mid 2025)/easel3" index="3" unique_id=390590116]
+page_text = "Image by Gabriel \"Adamastor\" Da Mota
+
+Used as part of the HomeTeam GameDev-era website material about different reasons people make their own games. This rogue illustration was used to depict someone making games mainly for portfolio or career reasons."
+
+[node name="easel2" parent="Museum Classical (Oct 2019-mid 2025)" unique_id=1072766769 instance=ExtResource("10_fk7tk")]
+transform = Transform3D(-1.4202718, 0, -3.7393625, 0, 4, 0, 3.739362, 0, -1.4202719, -30.316, -6.903, 8.549999)
+
+[node name="MeshInstance3D" parent="Museum Classical (Oct 2019-mid 2025)/easel2" index="1" unique_id=1160938998]
+transform = Transform3D(-0.018410098, 2.3505424e-09, 0.006642427, 0.00781462, -4.78223e-10, 0.015648585, 1.6789587e-09, 0.028, -2.9034972e-10, -0.06815477, 0.46386683, 1.1007175e-09)
+
+[node name="MeshInstance3D2" parent="Museum Classical (Oct 2019-mid 2025)/easel2" index="2" unique_id=175778447]
+transform = Transform3D(-1.1802075e-08, 0.10558123, -0.77311325, 0, 0.24850072, 0.32847488, 0.27, 4.615102e-09, -3.3793857e-08, -0.06480074, 0.46069387, -6.089524e-10)
+material_override = SubResource("StandardMaterial3D_tx720")
+
+[node name="Credits Foam Card Viewable" parent="Museum Classical (Oct 2019-mid 2025)/easel2" index="3" unique_id=390590116]
+page_text = "Image by Gabriel \"Adamastor\" Da Mota
+
+Used as part of the HomeTeam GameDev-era website material about different reasons people make their own games. This adventurer illustration was used to depict someone making games mainly as a stepping stone towards learning skills, finding our voice, and practical networking to become more prepared an ambitious dream project."
+
 [node name="OSH" type="Node3D" parent="." unique_id=1358794361]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.75, 5.3856635, -27.943092)
+transform = Transform3D(0.941126, 0, -0.33805603, 0, 1, 0, 0.33805603, 0, 0.941126, 22.32467, 1.4510806, -20.94965)
 
 [node name="Play OSH" parent="OSH" unique_id=2050546016 instance=ExtResource("10_uhw7a")]
 unique_name_in_owner = true
@@ -875,7 +936,7 @@ game_label = ""
 button_link = "https://tinyzigzag.itch.io/operation-sheep-herder"
 button_interact_text = "Open in New Tab"
 
-[node name="Foam Card-elizabeth-osh" parent="OSH" unique_id=390590116 instance=ExtResource("11_qjn50")]
+[node name="Foam Card-elizabeth-osh" parent="OSH" unique_id=1113096253 instance=ExtResource("11_qjn50")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.25, 0.16433668, -0.056907654)
 page_text = "[b]Operation Sheep Herder[/b] Player Cat
 
@@ -1752,4 +1813,7 @@ Ammo cubes blink when turning off: Brian Nielsen
 
 Additional story Input: Bjorn The Fire, Carson Sanders"
 
+[editable path="Museum Classical (Oct 2019-mid 2025)/easel"]
+[editable path="Museum Classical (Oct 2019-mid 2025)/easel3"]
+[editable path="Museum Classical (Oct 2019-mid 2025)/easel2"]
 [editable path="HomeTeam All"]
