@@ -928,7 +928,7 @@ page_text = "Image by Gabriel \"Adamastor\" Da Mota
 Used as part of the HomeTeam GameDev-era website material about different reasons people make their own games. This adventurer illustration was used to depict someone making games mainly as a stepping stone towards learning skills, finding our voice, and practical networking to become more prepared an ambitious dream project."
 
 [node name="OSH" type="Node3D" parent="." unique_id=1358794361]
-transform = Transform3D(0.941126, 0, -0.33805603, 0, 1, 0, 0.33805603, 0, 0.941126, 22.32467, 1.4510806, -20.94965)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.619093, 5.563035, -27.960707)
 
 [node name="Play OSH" parent="OSH" unique_id=2050546016 instance=ExtResource("10_uhw7a")]
 unique_name_in_owner = true
