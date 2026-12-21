@@ -43,6 +43,6 @@ radius = 0.125
 material = ExtResource("3_fipfb")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1869876733]
-transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, 1, -1, 4.371139e-08, -4.371139e-08, 0, 3.748, 0.002)
+transform = Transform3D(-4.0122647e-08, -1, 1.7345277e-08, 0.39681363, 1.7763568e-15, 0.9178992, -0.9178992, 4.371139e-08, 0.39681363, 1.940051e-08, 3.748, 0.5287601)
 light_energy = 4.0
 spot_range = 6.0

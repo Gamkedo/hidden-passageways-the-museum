@@ -971,7 +971,7 @@ Settings panel, null crash fix: Alex Joiner
 Wolf pack behavior (basic), outside sound recording, camera position fix, debugging visualization improvements (internal use): Chris DeLeon"
 
 [node name="elizabeth_mcmahill_operation_sheepherder_cat2" parent="OSH" unique_id=45495045 instance=ExtResource("12_pmofl")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.75, 0.6143365, -1.0569077)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.75, 0.6143365, -0.8018341)
 
 [node name="Triune Legacy" type="Node3D" parent="." unique_id=1188426745]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.75, 5.3856635, -27.943092)
