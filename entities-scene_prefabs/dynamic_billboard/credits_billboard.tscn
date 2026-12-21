@@ -197,7 +197,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Chris DeLeon: Project lead, core gameplay, main building architecture, game/logo screenshots, interaction button platform, basement area, art info cards, (Unity-side, coming soon) sci-fi skyscraper zone, classic Hidden Passages 1 Gamkedo office, Hotel exterior, Godot-Unity portal taxi, curating clips from Dev Pods game soundtracks, speakers autoplay when near, college campus exhibit"
+text = "Chris DeLeon: Project lead, core gameplay, main building architecture, game/logo screenshots, interaction button platform, basement area, art info cards, sci-fi skyscraper zone, classic Hidden Passages 1 Gamkedo office, hotel exterior, meeting room interior, Godot-Unity portal taxi, curating clips from Dev Pods game soundtracks, speakers autoplay when near, college campus exhibit"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -206,7 +206,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Michael Avrie: Gladiator arena zone, dynamic tracklights system, light baking, guidebook, bricks material, antigravity elevator, Naous weapons exhibit, various improvements (environment design, texture filtering, optimizations, shader precompilation)"
+text = "Michael Avrie: Gladiator arena zone, dynamic tracklights system, light baking, guidebook, rocks, bricks material, antigravity elevator, Naous weapons exhibit, various improvements (environment design, texture filtering, optimizations, shader precompilation)"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -224,7 +224,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Adeel Bashir: Unity character controller, Unity interaction and hint system, (Unity-side, coming soon) side areas - parkour, red maze, liminal structure, switch puzzle, balloon minigames (magnet/coins), key puzzle, landing sound"
+text = "Adeel Bashir: Unity character controller, Unity interaction and hint system, Unity side areas - parkour, red maze, liminal structure, switch puzzle, balloon minigames (magnet/coins), key puzzle, landing sound"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -251,7 +251,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Christer Kaitila: Reflecive windows, textures (concrete, ceiling, bark, grass), classical museum building & textures, outdoor hills model, exterior lights, tree models, museum rope barrier, stair railing, ticket logo, ionic column, ducts, display cases, birds, skybox, gamepad UI, voxel models, assorted fixes, road and sidewalk, quoins, texture/lighting optimizations, baseboards, (Unity-side, coming soon) castle area"
+text = "Christer Kaitila: Reflecive windows, textures (concrete, ceiling, bark, grass), classical museum building & textures, outdoor hills model, exterior lights, fountain, tree models, museum rope barrier, stair railing, ticket logo, ionic column, ducts, display cases, birds, skybox, gamepad UI, voxel models, assorted fixes, road and sidewalk, quoins, texture/lighting optimizations, baseboards, old Dev Pods logo castle area"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -287,7 +287,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Vaan Hope Khani: Story writing (not yet surfaced in current test version)"
+text = "Vaan Hope Khani: Ancient gate, story writing (not yet surfaced in current test version)"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
