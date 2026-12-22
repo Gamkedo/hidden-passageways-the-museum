@@ -124,7 +124,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "We're working on some lore beyond the museum's community games history. It's not yet in this version."
+text = "We're working on story beyond the literal museum of free games we made, but it's not yet in this version."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -141,7 +141,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "The game will have 4 buildings, corresponding to 4 names our group used. We've gone by DevPods.gg since Summer 2025. Our most recent games are in the modern museum ahead. It's ready to explore."
+text = "The project includes 4 buildings, corresponding to 4 names our group used. We've been DevPods.gg since Summer 2025. Our recent games are in the modern art museum ahead. Other areas are work-in-progress."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -158,7 +158,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Behind you is one of the other buildings and a taxi to two other buildings, with highlights from 200+ more free games we made 2015-2025. Those buildings are currently in various stages of work-in-progress."
+text = "The taxi can be used to reach two more buildings, which show games from the earlier years of our community, 2015-2019."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -175,7 +175,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "We're also developing strange side areas to discover."
+text = "We're also developing strange side areas to explore."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -184,7 +184,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Those are yet not included in this early access version."
+text = "This early access version has a few of those, also WIP."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
