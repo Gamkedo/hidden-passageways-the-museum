@@ -224,7 +224,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Adeel Bashir: Unity character controller, Unity interaction and hint system, Unity side areas - parkour, red maze, liminal structure, switch puzzle, balloon minigames (magnet/coins), key puzzle, landing sound"
+text = "Adeel Bashir: Unity character controller, Unity interaction and hint system, Unity side areas - parkour, red maze, bowling, liminal structure, switch puzzle, balloon minigames (magnet/coins), key puzzle, landing sound"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -287,7 +287,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Vaan Hope Khani: Ancient gate, story writing (not yet surfaced in current test version)"
+text = "Vaan Hope Khani: Ancient gate, ancient structure, story writing (not yet surfaced in current test version)"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
