@@ -124,7 +124,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "We're working on story beyond the literal museum of free games we made, but it's not yet in this version."
+text = "We're working on story beyond the literal museum of free games we made. That lore isn't integrated yet."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -141,7 +141,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "The project includes 4 buildings, corresponding to 4 names our group used. We've been DevPods.gg since Summer 2025. Our recent games are in the modern art museum ahead. Other areas are work-in-progress."
+text = "This project includes 4 buildings, corresponding to 4 names our group went by. We've been DevPods.gg since Summer 2025. Our recent games from this current era are in the modern art museum ahead."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -158,7 +158,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "The taxi can be used to reach two more buildings, which show games from the earlier years of our community, 2015-2019."
+text = "Take the taxi to find two other buildings, which have games from early years of our community, 2015-2019."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -184,7 +184,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "This early access version has a few of those, also WIP."
+text = "This early test version has a few, but they're also WIP."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 

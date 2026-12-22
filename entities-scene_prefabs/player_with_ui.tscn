@@ -151,15 +151,14 @@ autowrap_mode = 2
 autowrap_trim_flags = 128
 
 [node name="ControlsList" type="RichTextLabel" parent="UILayer" unique_id=1320377003]
-offset_right = 368.0
-offset_bottom = 40.0
+offset_left = 15.0
+offset_top = 15.0
+offset_right = 383.0
+offset_bottom = 61.0
 bbcode_enabled = true
-text = "Move:  WASD / Joystick
-Jump:  Spacebar / Bottom Face Button
-Interact:  F / Left Face Button
-Sprint:  LShift / LT
-Interaction Hints: Hold V
-Settings / Free Mouse: Escape"
+text = "Mouse/WASD/Space/Shift or Joystick to Move
+F/Click to use. Hold V for nearby interactions
+Game finishes Jan 31, may still have dead ends"
 fit_content = true
 scroll_active = false
 
@@ -210,11 +209,13 @@ grow_horizontal = 0
 mouse_filter = 2
 
 [node name="FPSLabel" type="Label" parent="UILayer/VBoxContainer" unique_id=474987211]
+visible = false
 layout_mode = 2
 horizontal_alignment = 1
 script = ExtResource("1_ydgiv")
 
 [node name="DebugDetails" type="RichTextLabel" parent="UILayer/VBoxContainer" unique_id=1143786817]
+visible = false
 custom_minimum_size = Vector2(320, 0)
 custom_maximum_size = Vector2(320, -1)
 layout_mode = 2
