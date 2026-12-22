@@ -1093,7 +1093,13 @@ shape = SubResource("BoxShape3D_y5qfa")
 transform = Transform3D(1.4430015, 0, 0, 0, 1.4430015, 0, 0, 0, 1.4430015, 1.0450187, 1.8490752, 1.8684864)
 game_label = "Visit Gamkedo Club Studio and our in person meeting locations"
 button_link = "https://devpods.itch.io/hidden-passageways-the-museum-area-2?password=fromtaxi"
-button_interact_text = "Open in New Tab"
+button_interact_text = "Taxi to Other Buildings"
+
+[node name="ButtonClickLink" parent="Outdoors with Portal Taxi/Taxi_vox/StaticBody3D/Play Game Simplebutton" index="0" unique_id=1589301258]
+url = "https://devpods.itch.io/hidden-passageways-the-museum-area-2"
+
+[node name="PlayStandInteractable" parent="Outdoors with Portal Taxi/Taxi_vox/StaticBody3D/Play Game Simplebutton" index="2" unique_id=1159731038]
+interact_prompt = "Taxi to Other Buildings	"
 
 [node name="road" type="Node3D" parent="Outdoors with Portal Taxi" unique_id=537745292]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.5, 0, -32)
@@ -4334,6 +4340,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.575005, 21.150002, 110.025
 operation = 2
 size = Vector3(1.85, 3.7, 2.55)
 
+[editable path="Outdoors with Portal Taxi/Taxi_vox/StaticBody3D/Play Game Simplebutton"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook"]

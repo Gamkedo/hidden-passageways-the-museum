@@ -5,6 +5,8 @@ const DEVPODS_COLLECTION := "https://itch.io/c/188585/"
 
 @export var url: String
 
+@export var forceSameFrame: bool = false
+
 func open_link():
 	var _url: String
 	if not url.is_empty():
@@ -16,5 +18,12 @@ func open_link():
 		_url = DEVPODS_COLLECTION
 	
 	IntercomAudioManager.global_pause_music()
-	OS.shell_open(_url)
-	JavaScriptBridge.eval("window.open('%s', '_blank');" % url)
+	
+	if OS.has_feature("web"):
+		if forceSameFrame:
+			_url = "https://html.itch.zone/html/21739528/index.html?v=" + str(int(Time.get_unix_time_from_system()))
+			JavaScriptBridge.eval("window.location.href = '%s';" % _url)
+		else:
+			JavaScriptBridge.eval("window.open('%s', '_blank');" % url)
+	else:
+		OS.shell_open(_url)
