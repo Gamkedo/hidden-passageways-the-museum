@@ -1096,7 +1096,8 @@ button_link = "https://devpods.itch.io/hidden-passageways-the-museum-area-2?pass
 button_interact_text = "Taxi to Other Buildings"
 
 [node name="ButtonClickLink" parent="Outdoors with Portal Taxi/Taxi_vox/StaticBody3D/Play Game Simplebutton" index="0" unique_id=1589301258]
-url = "https://devpods.itch.io/hidden-passageways-the-museum-area-2"
+url = "https://devpods.itch.io/hidden-passageways-the-museum-area-2?password=fromtaxi"
+forceSameFrame = true
 
 [node name="PlayStandInteractable" parent="Outdoors with Portal Taxi/Taxi_vox/StaticBody3D/Play Game Simplebutton" index="2" unique_id=1159731038]
 interact_prompt = "Taxi to Other Buildings	"

@@ -21,7 +21,7 @@ func open_link():
 	
 	if OS.has_feature("web"):
 		if forceSameFrame:
-			_url = "https://html.itch.zone/html/21739528/index.html?v=" + str(int(Time.get_unix_time_from_system()))
+			_url = "unity/index.html?v=" + str(int(Time.get_unix_time_from_system()))
 			JavaScriptBridge.eval("window.location.href = '%s';" % _url)
 		else:
 			JavaScriptBridge.eval("window.open('%s', '_blank');" % url)
