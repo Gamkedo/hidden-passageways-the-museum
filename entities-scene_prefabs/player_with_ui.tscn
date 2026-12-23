@@ -63,6 +63,7 @@ unique_name_in_owner = true
 
 [node name="PlayerCursor" type="Control" parent="UILayer" unique_id=1631098585]
 unique_name_in_owner = true
+visible = false
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
