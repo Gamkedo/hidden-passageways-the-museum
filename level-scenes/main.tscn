@@ -44,6 +44,7 @@
 [ext_resource type="Texture2D" uid="uid://u24snlwaj14x" path="res://game wall pictures/preview-temp/la-gamedevs-preview-1.jpg" id="20_a5p35"]
 [ext_resource type="Material" uid="uid://cwisnv1hbjfln" path="res://materials/smoke_particle.tres" id="22_xsvti"]
 [ext_resource type="Texture2D" uid="uid://ctm1jkfugwwgt" path="res://textures/members-map-present-day.jpg" id="25_7uxpd"]
+[ext_resource type="Texture2D" uid="uid://q6rnu0p5jkif" path="res://textures/members-map-present-day-fake_lit.jpg" id="26_3dy5e"]
 [ext_resource type="PackedScene" uid="uid://o8idbyowpqvw" path="res://entities-scene_prefabs/railing.tscn" id="26_c6q64"]
 [ext_resource type="Texture2D" uid="uid://dehiji3hyxbuf" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/gladiator-of-the-golden-house.png" id="26_v80x0"]
 [ext_resource type="Texture2D" uid="uid://c7fd2ik3j7hr5" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/legend-of-shadowtail.jpg" id="28_3tvjp"]
@@ -101,6 +102,7 @@
 [ext_resource type="Texture2D" uid="uid://b5o3g7kjuemj5" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/bert-and-wheel.jpg" id="48_012j5"]
 [ext_resource type="AudioStream" uid="uid://bgo005k6svi6a" path="res://audio/dev-pods-game-song-clips-with-credits/Michael Avrie - Track 2 (Planets Mobile).ogg" id="49_25n75"]
 [ext_resource type="Texture2D" uid="uid://cb5mmm0c7k2xt" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/bert-and-wheel-logo.png" id="49_g614b"]
+[ext_resource type="Material" path="res://models/talon_solitaire/suit-black.tres" id="49_kvabm"]
 [ext_resource type="Texture2D" uid="uid://dva0hc06b7n7h" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/tank-rampage-commander.jpg" id="50_g614b"]
 [ext_resource type="Texture2D" uid="uid://b7s1xractov5f" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/tank-rampage-command-logo.png" id="51_jk60t"]
 [ext_resource type="AudioStream" uid="uid://dxh7plstwdd5b" path="res://audio/dev-pods-game-song-clips-with-credits/roy_kinson - Track Two (Orbs and Dash).ogg" id="52_4h6t8"]
@@ -247,6 +249,9 @@ albedo_texture = ExtResource("19_tdylj")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_40hid"]
 albedo_texture = ExtResource("25_7uxpd")
+emission_enabled = true
+emission_energy_multiplier = 0.5
+emission_texture = ExtResource("26_3dy5e")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdylj"]
 albedo_texture = ExtResource("19_vq06m")
@@ -260,6 +265,8 @@ point_count = 3
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_y5qfa"]
 size = Vector3(12, 4, 4.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7tbbo"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_slow0"]
 shading_mode = 0
@@ -483,19 +490,8 @@ material = ExtResource("7_3lbo0")
 size = Vector2(10.380006, 10.380006)
 orientation = 1
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_40hid"]
-viewport_path = NodePath("../SubViewport")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3dy5e"]
-resource_local_to_scene = true
-resource_name = "Pages"
-transparency = 1
-albedo_texture = SubResource("ViewportTexture_40hid")
-roughness = 0.8
-texture_filter = 5
-
 [sub_resource type="ViewportTexture" id="ViewportTexture_kvabm"]
-viewport_path = NodePath("../../Guidebook3d/SubViewport")
+viewport_path = NodePath("../SubViewport")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hv2j4"]
 resource_local_to_scene = true
@@ -513,6 +509,17 @@ resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
 albedo_texture = SubResource("ViewportTexture_gfe1u")
+roughness = 0.8
+texture_filter = 5
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_cpulh"]
+viewport_path = NodePath("../../Guidebook3d/SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhygl"]
+resource_local_to_scene = true
+resource_name = "Pages"
+transparency = 1
+albedo_texture = SubResource("ViewportTexture_cpulh")
 roughness = 0.8
 texture_filter = 5
 
@@ -549,26 +556,26 @@ albedo_texture = ExtResource("172_3dy5e")
 
 [sub_resource type="QuadMesh" id="QuadMesh_sn5l6"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpulh"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdrlo"]
 shading_mode = 0
 albedo_texture = ExtResource("139_iiiry")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhygl"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1h8n"]
 shading_mode = 0
 albedo_texture = ExtResource("138_h3gjr")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdrlo"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1uyd"]
 shading_mode = 0
 albedo_texture = ExtResource("168_peegb")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1h8n"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dyd5"]
 shading_mode = 0
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1uyd"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6uaky"]
 shading_mode = 0
 albedo_texture = ExtResource("141_0k2yn")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dyd5"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6xoup"]
 shading_mode = 0
 albedo_texture = ExtResource("140_kpfdj")
 
@@ -1289,7 +1296,7 @@ size = Vector3(1.9, 1.9, 2)
 material = ExtResource("122_ym0uh")
 
 [node name="duct-cut8" type="CSGBox3D" parent="ducts (no collision)" unique_id=1895856142]
-transform = Transform3D(1, 1.8105847e-08, 1.3893107e-08, -2.262668e-08, 0.7071066, 0.70710665, 2.978858e-09, -0.70710665, 0.7071066, 10.55, 9.404887, -4.41037)
+transform = Transform3D(1, 1.8105847e-08, 1.3893107e-08, -2.262668e-08, 0.7071066, 0.70710665, 2.978858e-09, -0.70710665, 0.7071066, 10.55, 9.404887, -4.4103622)
 operation = 2
 size = Vector3(1.8000001, 2.6000001, 5.7000003)
 material = ExtResource("122_ym0uh")
@@ -1320,6 +1327,42 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.500001, 8.325, -6.4999657)
 
 [node name="duct-light4" parent="ducts (no collision)" unique_id=1500757944 instance=ExtResource("123_jr1oq")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.5000019, 2.4249997, -6.499958)
+
+[node name="Duct Top Collider" type="CSGMesh3D" parent="." unique_id=2076187884]
+transform = Transform3D(1.6800001, 0, 0, 0, 2.4, 0, 0, 0, 4, -14.945206, 3.3219457, 48.072083)
+material_override = ExtResource("49_kvabm")
+use_collision = true
+mesh = SubResource("BoxMesh_7tbbo")
+
+[node name="Duct Top Collider2" type="CSGMesh3D" parent="." unique_id=334295366]
+transform = Transform3D(1.6800001, 0, 0, 0, 2.4, 0, 0, 0, 7.1364913, -25.114584, 15.321945, 44.450333)
+material_override = ExtResource("49_kvabm")
+use_collision = true
+mesh = SubResource("BoxMesh_7tbbo")
+
+[node name="Duct Top Collider3" type="CSGMesh3D" parent="." unique_id=576130007]
+transform = Transform3D(6.1152, 0, 0, 0, 2.4, 0, 0, 0, 2.1409476, -23.927696, 10.930555, 51.04871)
+material_override = ExtResource("49_kvabm")
+use_collision = true
+mesh = SubResource("BoxMesh_7tbbo")
+
+[node name="Duct Top Collider4" type="CSGMesh3D" parent="." unique_id=247366579]
+transform = Transform3D(1.6800001, 0, 0, 0, 1.6970563, -5.7699914, 0, 1.6970563, 5.7699914, -25.114584, 12.8158655, 50.127697)
+material_override = ExtResource("49_kvabm")
+use_collision = true
+mesh = SubResource("BoxMesh_7tbbo")
+
+[node name="Duct Top Collider5" type="CSGMesh3D" parent="." unique_id=824318656]
+transform = Transform3D(1.6800001, 0, 0, 0, 2.4, 0, 0, 0, 4, -14.945206, 3.3219457, 50.072083)
+material_override = ExtResource("49_kvabm")
+use_collision = true
+mesh = SubResource("BoxMesh_7tbbo")
+
+[node name="Duct Top Collider6" type="CSGMesh3D" parent="." unique_id=1261067924]
+transform = Transform3D(-7.343513e-08, 1.6970563, -5.8105397, 0, 1.6970563, 5.8105397, 1.6800001, 7.418068e-08, -2.5398677e-07, -18.332714, 5.9307833, 50.976536)
+material_override = ExtResource("49_kvabm")
+use_collision = true
+mesh = SubResource("BoxMesh_7tbbo")
 
 [node name="Modern Musem (Dev Pods era Games)" type="Node3D" parent="." unique_id=966479255]
 
@@ -3166,7 +3209,7 @@ cast_shadow = 0
 [node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="1" unique_id=691886567]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_3dy5e")
+surface_material_override/0 = SubResource("StandardMaterial3D_hv2j4")
 
 [node name="Guidebook3d2" type="Node3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1034692829]
 transform = Transform3D(0.99572617, -6.976736e-08, 0.092355326, 0.07370379, 0.60259724, -0.79463464, -0.05565301, 0.7980456, 0.60002184, 0.33789635, 0.5955966, 0.11873436)
@@ -3180,7 +3223,7 @@ cast_shadow = 0
 [node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="1" unique_id=691886567]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_hv2j4")
+surface_material_override/0 = SubResource("StandardMaterial3D_6eq4l")
 
 [node name="Guidebook3d3" type="Node3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1679212863]
 transform = Transform3D(-0.9742656, -0.12668496, -0.18643428, 0.14209789, -0.98725104, -0.07172081, -0.1749714, -0.0963671, 0.979846, -0.58836937, 0.5955966, 0.11873436)
@@ -3194,7 +3237,7 @@ cast_shadow = 0
 [node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="1" unique_id=691886567]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_6eq4l")
+surface_material_override/0 = SubResource("StandardMaterial3D_hhygl")
 
 [node name="Label3D" type="Label3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1183973093]
 transform = Transform3D(0.24000001, 0, 0, 0, 0.24000001, 0, 0, 0, 0.24000001, -0.07500076, 0.61191887, -0.31499863)
@@ -4221,7 +4264,7 @@ url = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-
 
 [node name="Button image" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
-material_override = SubResource("StandardMaterial3D_cpulh")
+material_override = SubResource("StandardMaterial3D_tdrlo")
 
 [node name="GameLabel" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
@@ -4238,7 +4281,7 @@ transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.0999999
 transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705729, 0.70000005, -0.01684761)
 
 [node name="Painting Image" parent="LAGameDevs/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(444055794, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_hhygl")
+material_override = SubResource("StandardMaterial3D_v1h8n")
 
 [node name="Speaker" parent="LAGameDevs" index="4" unique_id=1668457512]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
@@ -4261,7 +4304,7 @@ url = "https://devpods.gg/hpmsecret/onboarding"
 
 [node name="Button image" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
-material_override = SubResource("StandardMaterial3D_tdrlo")
+material_override = SubResource("StandardMaterial3D_c1uyd")
 
 [node name="GameLabel" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
@@ -4281,7 +4324,7 @@ transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49
 visible = false
 
 [node name="Painting Image" parent="DevPodsOnboarding/BasicCurvyFrame Test" index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_v1h8n")
+material_override = SubResource("StandardMaterial3D_7dyd5")
 
 [node name="CollisionFrame" parent="DevPodsOnboarding" index="3" unique_id=1528379853]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.106407, 0.4750061, -23.280457)
@@ -4313,7 +4356,7 @@ url = "https://itch.io/c/8564198/gamkedo-club-era-jun-2016-oct-2029-era-of-devpo
 
 [node name="Button image" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.16112, -0.23147011)
-material_override = SubResource("StandardMaterial3D_c1uyd")
+material_override = SubResource("StandardMaterial3D_6uaky")
 
 [node name="GameLabel" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.3650001, -0.23929977)
@@ -4330,7 +4373,7 @@ transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.0999999
 transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705681, 0.70000005, -0.01684761)
 
 [node name="Painting Image" parent="Gamkedo Club/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(1810017256, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_7dyd5")
+material_override = SubResource("StandardMaterial3D_6xoup")
 
 [node name="Speaker" parent="Gamkedo Club" index="4" unique_id=1668457512]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
