@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://ca7jsurea5jjg"]
+
+[ext_resource type="Material" uid="uid://cq45bho5ef1kn" path="res://materials/grass.tres" id="1_klbdl"]
+[ext_resource type="PackedScene" uid="uid://ce0uc3f7i1cxo" path="res://entities-scene_prefabs/player_with_ui.tscn" id="2_gyrvy"]
+[ext_resource type="PackedScene" uid="uid://bnf1v0ffrqa2s" path="res://models/tree-big.fbx" id="3_gyrvy"]
+
+[node name="TeleportPortalWorld" type="Node3D" unique_id=1824383899]
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=103515302]
+transform = Transform3D(-0.611197, -0.25221127, 0.7502185, 9.107544e-09, 0.9478697, 0.31865838, -0.7914786, 0.19476305, -0.57933503, 20.253914, 9.0913105, -10.278164)
+
+[node name="Secondary directional" type="DirectionalLight3D" parent="." unique_id=1551031485]
+transform = Transform3D(-0.1274784, 0.3160585, -0.9401363, 0.9580452, 0.28456476, -0.034240723, 0.2567076, -0.90505797, -0.33907416, 2.505683, 4.5816, 0)
+light_energy = 0.25
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=1954217320]
+use_collision = true
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=338508137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.07304621, 0)
+radius = 13.585449
+height = 0.57836914
+sides = 10
+material = ExtResource("1_klbdl")
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=54191097]
+transform = Transform3D(0.9553037, 0, -0.295626, 0, 1, 0, 0.295626, 0, 0.9553037, 23.76323, 1.9861174, 16.645653)
+radius = 8.572
+height = 0.57836914
+sides = 10
+material = ExtResource("1_klbdl")
+
+[node name="CSGPolygon3D2" type="CSGPolygon3D" parent="CSGCombiner3D" unique_id=1693740553]
+transform = Transform3D(-0.06147788, -0.0034411391, -0.99810255, -0.006213602, 0.999976, -0.003064863, 0.9980891, 0.006013385, -0.06149779, 44.089172, 0.0659194, 19.746471)
+polygon = PackedVector2Array(0, 0, -1.0483017, 2.0812778, 37.822296, 9.249346, 32.083145, 0.60064936)
+depth = 11.27
+material = ExtResource("1_klbdl")
+
+[node name="CSGPolygon3D" type="CSGPolygon3D" parent="CSGCombiner3D" unique_id=2038923759]
+transform = Transform3D(0.8027962, 0, -0.5962535, 0, 1, 0, 0.5962535, 0, 0.8027962, 6.298479, -0.8692484, 8.303036)
+polygon = PackedVector2Array(0.20121956, 1.0921173, 12.204012, 3.805087, 16.479921, 3.1169457, 20.96077, -0.7903633, 0, 0)
+depth = 11.27
+material = ExtResource("1_klbdl")
+
+[node name="CSGPolygon3D3" type="CSGPolygon3D" parent="CSGCombiner3D" unique_id=1920990707]
+transform = Transform3D(1, 0, 0, 0, 0.9748953, 0.22266364, 0, -0.22266364, 0.9748953, 22.19572, 5.909349, 56.916775)
+polygon = PackedVector2Array(6.899151, 3.1097755, 7.15242, 9.149774, 23.043758, 13.469572, 16.772224, -1.0940294, -17.425486, -5.980442, -10.993762, 12.124315, -3.4833279, 10.363379, -2.8315601, 2.4211016)
+depth = 37.19
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1277176467]
+transform = Transform3D(1, 0, 0, 0, 0.9957245, -0.09237242, 0, 0.09237242, 0.9957245, 23.55233, 10.680175, 55.042458)
+size = Vector3(21.949463, 9.892578, 2.369629)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1274302600]
+transform = Transform3D(0.96260893, -0.2708949, 0, 0.26570532, 0.94416803, 0.19480114, -0.052770637, -0.18751732, 0.98084277, 36.00761, 12.970465, 36.45207)
+size = Vector3(16.282532, 1, 38.91078)
+material = ExtResource("1_klbdl")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1886921443]
+transform = Transform3D(0.9123505, 0.40931568, 0.008786917, -0.40280145, 0.89357626, 0.1981723, 0.07326326, -0.184342, 0.98012775, 15.745786, 13.231973, 35.89144)
+size = Vector3(8.188232, 1, 39.82553)
+material = ExtResource("1_klbdl")
+
+[node name="Player with UI" parent="." unique_id=2066310668 instance=ExtResource("2_gyrvy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.85551, 8.675121, 52.00766)
+
+[node name="tree-big" parent="." unique_id=1621386892 instance=ExtResource("3_gyrvy")]
+transform = Transform3D(0.0848047, 0, -0.13567668, 0, 0.16, 0, 0.13567668, 0, 0.0848047, 16.009953, 10.813079, 32.211823)
+
+[node name="tree-big2" parent="." unique_id=2144801352 instance=ExtResource("3_gyrvy")]
+transform = Transform3D(0.09164391, 0.009374524, 0.13081864, -0.0053787273, 0.15972513, -0.0076779556, -0.13104376, 0, 0.09180161, 14.810978, 13.078694, 40.32747)
+
+[node name="tree-big3" parent="." unique_id=1435501807 instance=ExtResource("3_gyrvy")]
+transform = Transform3D(0.1593511, -0.0077474425, -0.012132573, 0.007769813, 0.15981121, 0, 0.01211826, -0.000589174, 0.15953933, 16.009953, 7.8934946, 25.973309)
+
+[node name="tree-big4" parent="." unique_id=1593903502 instance=ExtResource("3_gyrvy")]
+transform = Transform3D(0.1598082, 0.007831711, 0, -0.007831711, 0.1598082, 0, 0, 0, 0.16, 17.414473, 10.503793, 35.37763)
+
+[node name="tree-big5" parent="." unique_id=1738592023 instance=ExtResource("3_gyrvy")]
+transform = Transform3D(0.15377386, 0.02787898, 0.03429818, -0.02848127, 0.15744442, -0.00028321717, -0.0337997, -0.0058331536, 0.15628035, 16.009953, 14.308474, 44.78838)
+
+[node name="tree-big6" parent="." unique_id=2127342908 instance=ExtResource("3_gyrvy")]
+transform = Transform3D(0.15971333, -0.009573416, 0, 0.009550258, 0.15932699, -0.01112213, 0.00066547986, 0.011102202, 0.15961295, 16.009953, 15.842688, 50.886723)
+
+[node name="tree-big7" parent="." unique_id=1287925430 instance=ExtResource("3_gyrvy")]
+transform = Transform3D(0.14674994, -0.007866308, 0.0632659, 0.0072236126, 0.1598065, 0.0031141976, -0.0633425, 0, 0.14692762, 32.208275, 10.038956, 26.647562)
