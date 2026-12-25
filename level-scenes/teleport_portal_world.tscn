@@ -24,42 +24,53 @@ sides = 10
 material = ExtResource("1_klbdl")
 
 [node name="CSGCylinder3D2" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=54191097]
-transform = Transform3D(0.9553037, 0, -0.295626, 0, 1, 0, 0.295626, 0, 0.9553037, 23.76323, 1.9861174, 16.645653)
-radius = 8.572
+transform = Transform3D(0.9553037, 0, -0.295626, 0, 1, 0, 0.295626, 0, 0.9553037, 23.76323, 1.9861174, 20.032036)
+radius = 11.736816
 height = 0.57836914
 sides = 10
-material = ExtResource("1_klbdl")
-
-[node name="CSGPolygon3D2" type="CSGPolygon3D" parent="CSGCombiner3D" unique_id=1693740553]
-transform = Transform3D(-0.06147788, -0.0034411391, -0.99810255, -0.006213602, 0.999976, -0.003064863, 0.9980891, 0.006013385, -0.06149779, 44.089172, 0.0659194, 19.746471)
-polygon = PackedVector2Array(0, 0, -1.0483017, 2.0812778, 37.822296, 9.249346, 32.083145, 0.60064936)
-depth = 11.27
 material = ExtResource("1_klbdl")
 
 [node name="CSGPolygon3D" type="CSGPolygon3D" parent="CSGCombiner3D" unique_id=2038923759]
 transform = Transform3D(0.8027962, 0, -0.5962535, 0, 1, 0, 0.5962535, 0, 0.8027962, 6.298479, -0.8692484, 8.303036)
 polygon = PackedVector2Array(0.20121956, 1.0921173, 12.204012, 3.805087, 16.479921, 3.1169457, 20.96077, -0.7903633, 0, 0)
-depth = 11.27
+depth = 11.66
 material = ExtResource("1_klbdl")
 
 [node name="CSGPolygon3D3" type="CSGPolygon3D" parent="CSGCombiner3D" unique_id=1920990707]
 transform = Transform3D(1, 0, 0, 0, 0.9748953, 0.22266364, 0, -0.22266364, 0.9748953, 22.19572, 5.909349, 56.916775)
-polygon = PackedVector2Array(6.899151, 3.1097755, 7.15242, 9.149774, 23.043758, 13.469572, 16.772224, -1.0940294, -17.425486, -5.980442, -10.993762, 12.124315, -3.4833279, 10.363379, -2.8315601, 2.4211016)
+polygon = PackedVector2Array(6.899151, 3.1097755, 7.15242, 9.149774, 23.043758, 13.469572, 16.772224, -1.0940294, -17.425486, -5.980442, -11.412722, 11.556215, -3.4833279, 10.363379, -2.8315601, 2.4211016)
 depth = 37.19
 
 [node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1277176467]
-transform = Transform3D(1, 0, 0, 0, 0.9957245, -0.09237242, 0, 0.09237242, 0.9957245, 23.55233, 10.680175, 55.042458)
-size = Vector3(21.949463, 9.892578, 2.369629)
+transform = Transform3D(1, 0, 0, 0, 0.9957245, -0.09237242, 0, 0.09237242, 0.9957245, 23.496178, 10.312065, 55.00831)
+size = Vector3(21.837158, 9.153198, 2.369629)
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1274302600]
 transform = Transform3D(0.96260893, -0.2708949, 0, 0.26570532, 0.94416803, 0.19480114, -0.052770637, -0.18751732, 0.98084277, 36.00761, 12.970465, 36.45207)
+visible = false
 size = Vector3(16.282532, 1, 38.91078)
 material = ExtResource("1_klbdl")
 
 [node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1886921443]
 transform = Transform3D(0.9123505, 0.40931568, 0.008786917, -0.40280145, 0.89357626, 0.1981723, 0.07326326, -0.184342, 0.98012775, 15.745786, 13.231973, 35.89144)
+visible = false
 size = Vector3(8.188232, 1, 39.82553)
 material = ExtResource("1_klbdl")
+
+[node name="Grassy clifftop" type="CSGPolygon3D" parent="CSGCombiner3D" unique_id=960764919]
+transform = Transform3D(-0.9939586, 0.05398806, 0.09556137, 0.10519588, 0.2202008, 0.9697657, 0.03131306, 0.97395945, -0.22454974, 1.7118416, 16.131153, 43.370453)
+polygon = PackedVector2Array(-16.134367, 13.705345, -7.598717, 15.959484, 2.5198612, 15.99765, -9.569152, -32.500946, -14.169569, -28.823208, -18.737495, -25.251034, -18.605495, -11.889027, -17.268126, 1.2823257, -17.422585, 9.499939)
+material = ExtResource("1_klbdl")
+
+[node name="Grassy clifftop2" type="CSGPolygon3D" parent="CSGCombiner3D" unique_id=1942453899]
+transform = Transform3D(0.93842274, -0.16679339, -0.3025614, 0.25665116, -0.24971473, 0.9336878, -0.23128685, -0.95384634, -0.19153032, 44.59972, 15.652683, 34.035175)
+polygon = PackedVector2Array(-13.4004345, 19.498781, -10.902416, 20.060532, 1.6589241, 17.116121, -1.7437592, -23.031712, -12.90313, -26.514244, -19.489277, -16.64899, -18.705452, -6.5954514, -17.268126, 1.2823257, -16.798836, 9.515381)
+material = ExtResource("1_klbdl")
+
+[node name="CSGPolygon3D2" type="CSGPolygon3D" parent="CSGCombiner3D" unique_id=2089551901]
+transform = Transform3D(0.99902785, 1.9269508e-09, 0.044083495, 0.04406898, -0.025659308, -0.9986989, 0.00113115, 0.99967074, -0.025634363, 22.080433, -10.95055, 10.7736435)
+polygon = PackedVector2Array(5.0463085, -2.2170286, -3.3008423, -8.294838, -8.228138, -11.669254, 0.41215134, 5.411873, 15.437668, 14.706402, 9.456133, 0.6152706)
+depth = 11.27
 
 [node name="Player with UI" parent="." unique_id=2066310668 instance=ExtResource("2_gyrvy")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.85551, 8.675121, 52.00766)

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://tvqbhtd88rgv"]
+
+[ext_resource type="PackedScene" uid="uid://ce0uc3f7i1cxo" path="res://entities-scene_prefabs/player_with_ui.tscn" id="1_y4uw8"]
+
+[node name="TeleportPadShip" type="Node3D" unique_id=1516369263]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=681920601]
+use_collision = true
+
+[node name="floor" type="CSGBox3D" parent="CSGCombiner3D" unique_id=665209136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0712299, -0.37524414, -3.314392)
+size = Vector3(14.079571, 0.24951172, 19.839722)
+
+[node name="ceiling" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1835342370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0712299, 4.5557804, -3.314392)
+visible = false
+size = Vector3(14.079571, 0.24951172, 19.839722)
+
+[node name="plus_z_wall" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1701262984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1383286, 1.9482422, 6.205442)
+size = Vector3(13.977158, 4.8964844, 1)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1499481133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.025808, 2.072754, -3.3335114)
+size = Vector3(1, 5.145508, 19.92099)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=454870818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.721663, 1.9584961, -3.2593222)
+size = Vector3(1, 4.916992, 19.89978)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1090237284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0373535, 2.0619507, -13.371124)
+size = Vector3(14.05127, 5.1239014, 0.88690186)
+
+[node name="Player with UI" parent="." unique_id=2066310668 instance=ExtResource("1_y4uw8")]
