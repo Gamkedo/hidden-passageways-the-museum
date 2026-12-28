@@ -234,7 +234,7 @@ script = ExtResource("8_itsmy")
 [node name="Scene hider" type="ColorRect" parent="UILayer/LoadingConcealer" unique_id=1717091462]
 offset_right = 40.0
 offset_bottom = 40.0
-scale = Vector2(32.2, 18)
+scale = Vector2(44.723, 25)
 color = Color(0.20152658, 0.20152658, 0.20152658, 1)
 
 [node name="Last step loading message" type="Label" parent="UILayer/LoadingConcealer" unique_id=1488916945]
