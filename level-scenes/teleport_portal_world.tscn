@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://ce0uc3f7i1cxo" path="res://entities-scene_prefabs/player_with_ui.tscn" id="2_gyrvy"]
 [ext_resource type="PackedScene" uid="uid://bnf1v0ffrqa2s" path="res://models/tree-big.fbx" id="3_gyrvy"]
 [ext_resource type="PackedScene" uid="uid://co73mcwuk3ts4" path="res://models/teleport_pad_world_experiments/landscape-try-1.glb" id="4_g3ni4"]
+[ext_resource type="Material" uid="uid://hl1dghkeyls8" path="res://materials/water-material.tres" id="5_11gtd"]
 
 [node name="TeleportPortalWorld" type="Node3D" unique_id=1824383899]
 
@@ -76,7 +77,7 @@ depth = 11.27
 [node name="CSGMesh3D" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=624354379]
 
 [node name="Player with UI" parent="." unique_id=2066310668 instance=ExtResource("2_gyrvy")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56.055588, 8.675121, -17.2561)
+transform = Transform3D(0.5653837, 0, -0.8248281, 0, 1, 0, 0.8248281, 0, 0.5653837, 76.38606, 0.3354125, 25.129808)
 
 [node name="tree-big" parent="." unique_id=1621386892 instance=ExtResource("3_gyrvy")]
 transform = Transform3D(0.0848047, 0, -0.13567668, 0, 0.16, 0, 0.13567668, 0, 0.0848047, 16.009953, 10.813079, 32.211823)
@@ -100,4 +101,9 @@ transform = Transform3D(0.15971333, -0.009573416, 0, 0.009550258, 0.15932699, -0
 transform = Transform3D(0.14674994, -0.007866308, 0.0632659, 0.0072236126, 0.1598065, 0.0031141976, -0.0633425, 0, 0.14692762, 32.208275, 10.038956, 26.647562)
 
 [node name="landscape-try-1" parent="." unique_id=1971868694 instance=ExtResource("4_g3ni4")]
-transform = Transform3D(4.835, 0, 0, 0, 4.835, 0, 0, 0, 4.835, 58.671986, 0, -20.61227)
+transform = Transform3D(4.835, 0, 0, 0, 4.835, 0, 0, 0, 4.835, 128.50488, 0, -25.24738)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1584396859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 457.44458, -3.7423344, -301.40277)
+size = Vector3(1000, 1, 1000)
+material = ExtResource("5_11gtd")
