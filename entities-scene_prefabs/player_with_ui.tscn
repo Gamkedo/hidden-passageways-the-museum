@@ -160,7 +160,7 @@ bbcode_enabled = true
 text = "Mouse/WASD/Space/Shift or Joystick to Move
 F/Click to use. Hold V for nearby interactions
 Game is in active development, finishes Jan 31
-Use T key if you're stuck in a portal world"
+Use Esc->Reset or T key if you end up stuck"
 fit_content = true
 scroll_active = false
 
@@ -256,11 +256,11 @@ target_body = NodePath("..")
 [node name="CharacterController" type="Node" parent="." unique_id=479219601 node_paths=PackedStringArray("page_text_panel", "target_node", "target_camera", "stair_step_ray_cast")]
 unique_name_in_owner = true
 script = ExtResource("1_jty3e")
+interact_mask = 5
 page_text_panel = NodePath("../UILayer/PageTextPanel")
 target_node = NodePath("..")
 target_camera = NodePath("../BodyCam")
 stair_step_ray_cast = NodePath("../StairStepRaycast")
-interact_mask = 5
 metadata/_custom_type_script = "uid://bir504dnh2v0a"
 
 [node name="InteractionComponent" parent="." unique_id=1669853540 node_paths=PackedStringArray("character_controller", "detectors") instance=ExtResource("8_8vmao")]

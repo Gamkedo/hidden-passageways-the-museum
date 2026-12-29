@@ -52,9 +52,12 @@ func go_to_main_menu() -> void:
 	SceneManager.change_scene_to_packed(MAIN_MENU)
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 
+# switched to reload scene (web build, no quit button needed)
 func quit_game() -> void:
 	# TODO: Call a function/signal to a general or global handler to quit game
-	get_tree().quit()
+	# get_tree().quit()
+	SceneManager.change_scene_to_file("res://level-scenes/main.tscn")
+	attempt_toggle_pause_screen()
 
 
 func _unhandled_input(event: InputEvent) -> void:
