@@ -159,7 +159,8 @@ offset_bottom = 61.0
 bbcode_enabled = true
 text = "Mouse/WASD/Space/Shift or Joystick to Move
 F/Click to use. Hold V for nearby interactions
-Game finishes Jan 31, may still have dead ends"
+Game is in active development, finishes Jan 31
+Use T key if you're stuck in a portal world"
 fit_content = true
 scroll_active = false
 

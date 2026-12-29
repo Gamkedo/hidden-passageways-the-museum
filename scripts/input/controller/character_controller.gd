@@ -283,6 +283,10 @@ func _can_coyote_jump(curr_state: STATE) -> bool:
 	return can_coyote_jump
 #endregion Jump
 
+func _handle_reload_scene(is_pressed: bool) -> void:
+	if is_pressed:
+		SceneManager.change_scene_to_file("res://level-scenes/main.tscn")
+
 #region Interact
 func _handle_interact(is_pressed: bool) -> void:
 	if not interact_enabled:

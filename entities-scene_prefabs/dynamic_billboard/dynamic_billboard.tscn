@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://cbogjcnacru8j" path="res://entities-scene_prefabs/dynamic_billboard/dynamic_billboard.gd" id="1_x78ms"]
 [ext_resource type="Texture2D" uid="uid://cyfidqioe344i" path="res://models/ratrick.png" id="2_2skg7"]
 [ext_resource type="Texture2D" uid="uid://doim7pdujub31" path="res://icon.png" id="3_exeic"]
-[ext_resource type="Texture2D" uid="uid://c48m8oq1yaq3w" path="res://game wall pictures/placeholder/dev pods summer 2025-end of 2026/cyndrive-ships.png" id="4_rtl7h"]
+[ext_resource type="Texture2D" uid="uid://cje4f1y0cfi1y" path="res://game wall pictures/ready-to-use/dev pods summer 2025-end of 2026/cyndrive.jpg" id="4_rtl7h"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oo5qn"]
 

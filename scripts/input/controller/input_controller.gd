@@ -15,6 +15,7 @@ func _handle_interact(_is_pressed: bool) -> void: pass
 func _handle_toggle_flight(_is_pressed: bool) -> void: pass
 func _handle_capture_mouse(_is_pressed: bool) -> void: pass
 func _handle_release_mouse(_is_pressed: bool) -> void: pass
+func _handle_reload_scene(_is_pressed: bool) -> void: pass
 
 # For adding custom behavior without overriding parent behavior
 func _physics_process_callback(_delta: float) -> void: pass
@@ -76,3 +77,6 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action("toggle_flight"):
 		var toggle_flight_is_pressed := Input.is_action_just_pressed_by_event("toggle_flight", event)
 		_handle_toggle_flight(toggle_flight_is_pressed)
+	if event.is_action("reload_scene"):
+		var reload_is_pressed := Input.is_action_just_pressed_by_event("reload_scene", event)
+		_handle_reload_scene(reload_is_pressed)

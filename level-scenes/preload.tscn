@@ -114,16 +114,16 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -379.0
-offset_top = -52.0
-offset_right = 1271.0
-offset_bottom = 15.0
+offset_left = -467.0
+offset_top = -136.0
+offset_right = 1586.0
+offset_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 0
 scale = Vector2(0.46044305, 0.46901536)
 theme_override_font_sizes/font_size = 15
 text = "May take a minute or two, especially in Firefox. Starts faster in Chrome.
-(On some computers it seems to get stuck, we're looking into a fix!)"
+(On some computers it gets stuck - if it does let us know specs on the feedback form)"
 label_settings = SubResource("LabelSettings_xteo1")
 horizontal_alignment = 1
 
