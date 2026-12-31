@@ -6,7 +6,7 @@ Jesse Rupe: Godot character controller, Godot interaction and hint system, setti
 Adeel Bashir: Unity character controller, Unity interaction and hint system, Unity side areas - parkour, red maze, bowling, liminal structure, switch puzzle, balloon minigames (magnet/coins), key puzzle, landing sound
 Jonathan P: Teleport side world and related functionality/effects
 Dávid Tóth: Jump sound, Ratrick Plushie toy, Cyndrive exhibit area, map navigation movement
-Christer Kaitila: Reflecive windows, textures (concrete, ceiling, bark, grass), classical museum building & textures, outdoor hills model, exterior lights, fountain, tree models, museum rope barrier, stair railing, ticket logo, ionic column, ducts, display cases, birds, skybox, gamepad UI, voxel models, assorted fixes, road and sidewalk, quoins, texture/lighting optimizations, baseboards, old Dev Pods logo castle area
+Christer Kaitila: Reflective windows, textures (concrete, ceiling, bark, grass), classical museum building & textures, outdoor hills model, exterior lights, fountain, tree models, museum rope barrier, stair railing, ticket logo, ionic column, ducts, display cases, birds, skybox, gamepad UI, voxel models, assorted fixes, road and sidewalk, quoins, texture/lighting optimizations, baseboards, old Dev Pods logo castle area
 Justin Montgomery: Museum wall texture, tank model from Tank Rampage Command, initial main menu
 J Patrick McKeown: Fire extinguisher model, potted tree made of card game suits, spy boat game model, sorted hat, Talon card decorations, listening horns with tech box and pillar
 Milicen: Main area music (2 songs), song clip speaker system and related art

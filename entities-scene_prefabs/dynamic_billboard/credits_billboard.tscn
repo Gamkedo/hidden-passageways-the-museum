@@ -251,7 +251,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Christer Kaitila: Reflecive windows, textures (concrete, ceiling, bark, grass), classical museum building & textures, outdoor hills model, exterior lights, fountain, tree models, museum rope barrier, stair railing, ticket logo, ionic column, ducts, display cases, birds, skybox, gamepad UI, voxel models, assorted fixes, road and sidewalk, quoins, texture/lighting optimizations, baseboards, old Dev Pods logo castle area"
+text = "Christer Kaitila: Reflective windows, textures (concrete, ceiling, bark, grass), classical museum building & textures, outdoor hills model, exterior lights, fountain, tree models, museum rope barrier, stair railing, ticket logo, ionic column, ducts, display cases, birds, skybox, gamepad UI, voxel models, assorted fixes, road and sidewalk, quoins, texture/lighting optimizations, baseboards, old Dev Pods logo castle area"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
