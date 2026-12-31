@@ -543,6 +543,9 @@ uv1_triplanar = true
 uv1_world_triplanar = true
 uv2_world_triplanar = true
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_w7dxp"]
+size = Vector3(35, 15, 5)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lahx7"]
 albedo_texture = ExtResource("7_hgslh")
 
@@ -3317,6 +3320,12 @@ transform = Transform3D(-0.1531148, 0.14279057, 0.9778378, -0.40671447, 0.892709
 
 [node name="cyndrive_ships_carrier" parent="Modern Musem (Dev Pods era Games)/Cyndrive Ships/CyndriveShipsProps" unique_id=1723915703 instance=ExtResource("3_rlpi5")]
 transform = Transform3D(-1.965, 0, 2.9670676e-07, 0, 1.965, 0, -2.9670676e-07, 0, -1.965, -34.257263, -8.899204, 7.0070744)
+
+[node name="Prevent Being Stuck Behind" type="StaticBody3D" parent="Modern Musem (Dev Pods era Games)/Cyndrive Ships" unique_id=466559441]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Modern Musem (Dev Pods era Games)/Cyndrive Ships/Prevent Being Stuck Behind" unique_id=1365729758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 10.25, -35.25)
+shape = SubResource("BoxShape3D_w7dxp")
 
 [node name="CSG Blockout" type="CSGCombiner3D" parent="Modern Musem (Dev Pods era Games)" unique_id=250536827]
 use_collision = true
