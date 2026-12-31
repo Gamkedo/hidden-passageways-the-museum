@@ -269,7 +269,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "J Patrick McKeown: Fire extinguisher model, potted tree made of card game suits, spy boat game model, Talon card decorations, listening horns with tech box and pillar"
+text = "J Patrick McKeown: Fire extinguisher model, potted tree made of card game suits, spy boat game model, sorted hat, Talon card decorations, listening horns with tech box and pillar"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -287,7 +287,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Vaan Hope Khani: Ancient gate, ancient structure, story writing (not yet surfaced in current test version)"
+text = "Vaan Hope Khani: Ancient gate, tomb gate, ancient structure, story writing (not yet surfaced in current test version)"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -341,7 +341,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "Playtesting (not Dev Pods members): Lauren Hinkle, David J. Smith, Colin Schulte"
+text = "Playtesting (not Dev Pods members): Lauren Hinkle, David J. Smith, Colin Schulte, Tyler Pederson"
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
