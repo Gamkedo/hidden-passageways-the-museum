@@ -5,6 +5,11 @@
 [ext_resource type="PackedScene" uid="uid://bnf1v0ffrqa2s" path="res://models/tree-big.fbx" id="3_gyrvy"]
 [ext_resource type="PackedScene" uid="uid://co73mcwuk3ts4" path="res://models/teleport_pad_world_experiments/landscape-try-1.glb" id="4_g3ni4"]
 [ext_resource type="Material" uid="uid://hl1dghkeyls8" path="res://materials/water-material.tres" id="5_11gtd"]
+[ext_resource type="PackedScene" uid="uid://dnvdrs4qyicix" path="res://models/teleport_pad_world_experiments/crater.glb" id="6_uqloa"]
+[ext_resource type="Texture2D" uid="uid://c4nfwlno2hs4m" path="res://models/teleport_pad_world_experiments/poor-mans-starfield.png" id="7_5voji"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5voji"]
+albedo_texture = ExtResource("7_5voji")
 
 [node name="TeleportPortalWorld" type="Node3D" unique_id=1824383899]
 
@@ -77,7 +82,7 @@ depth = 11.27
 [node name="CSGMesh3D" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=624354379]
 
 [node name="Player with UI" parent="." unique_id=2066310668 instance=ExtResource("2_gyrvy")]
-transform = Transform3D(0.5653837, 0, -0.8248281, 0, 1, 0, 0.8248281, 0, 0.5653837, 76.38606, 0.3354125, 25.129808)
+transform = Transform3D(0.5653837, 0, -0.8248281, 0, 1, 0, 0.8248281, 0, 0.5653837, -216.56633, -116.01532, 25.129808)
 
 [node name="tree-big" parent="." unique_id=1621386892 instance=ExtResource("3_gyrvy")]
 transform = Transform3D(0.0848047, 0, -0.13567668, 0, 0.16, 0, 0.13567668, 0, 0.0848047, 16.009953, 10.813079, 32.211823)
@@ -107,3 +112,11 @@ transform = Transform3D(4.835, 0, 0, 0, 4.835, 0, 0, 0, 4.835, 128.50488, 0, -25
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 457.44458, -3.7423344, -301.40277)
 size = Vector3(1000, 1, 1000)
 material = ExtResource("5_11gtd")
+
+[node name="crater" parent="." unique_id=288692670 instance=ExtResource("6_uqloa")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -204.61377, -116.85852, 39.018776)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1473315036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -421.99927, -42.96662, 66.937164)
+size = Vector3(1319.1246, 1, 622.83875)
+material = SubResource("StandardMaterial3D_5voji")
