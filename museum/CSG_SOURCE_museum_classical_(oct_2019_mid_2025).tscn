@@ -1,0 +1,798 @@
+[gd_scene format=3 uid="uid://kwt13mkurrhh"]
+
+[ext_resource type="Material" uid="uid://b32q20mv22cqc" path="res://materials/classical-museum/granite-blocks-material.tres" id="1_x31eu"]
+[ext_resource type="Material" uid="uid://d2mbvhh00vddy" path="res://materials/classical-museum/marble-material.tres" id="2_ogygc"]
+[ext_resource type="Material" uid="uid://blxopw884707r" path="res://materials/classical-museum/white-paint-material.tres" id="3_nld6h"]
+[ext_resource type="PackedScene" uid="uid://dy4418qx7kelu" path="res://environment-csg/wall_trimwork.tscn" id="4_qlvai"]
+[ext_resource type="Material" uid="uid://b5j7a6q6jdkv5" path="res://materials/concrete.tres" id="5_djksv"]
+[ext_resource type="PackedScene" uid="uid://bplmg13i3qwjm" path="res://environment-csg/quoin_corner.tscn" id="6_t7ho3"]
+[ext_resource type="PackedScene" uid="uid://ccddobx5bumf7" path="res://environment-csg/display_case.tscn" id="7_58u43"]
+[ext_resource type="PackedScene" uid="uid://b5jjoack6s346" path="res://entities-scene_prefabs/easel.tscn" id="8_hhy5r"]
+[ext_resource type="Texture2D" uid="uid://bhcxtlyb4nyjc" path="res://textures/signage/hometeam-characters-enrichment.jpg" id="9_itego"]
+[ext_resource type="Texture2D" uid="uid://djrur0djdopov" path="res://textures/signage/hometeam-characters-industry.jpg" id="10_dqqq0"]
+[ext_resource type="Texture2D" uid="uid://bj2wtbwwtih2y" path="res://textures/signage/hometeam-characters-owngames.jpg" id="11_x2eot"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mcjw4"]
+albedo_texture = ExtResource("9_itego")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v7m7w"]
+albedo_texture = ExtResource("10_dqqq0")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tx720"]
+albedo_texture = ExtResource("11_x2eot")
+
+[node name="Museum Classical (Oct 2019-mid 2025)" type="CSGCombiner3D" unique_id=635543921]
+visible = false
+use_collision = true
+
+[node name="Museum Entrance" type="CSGBox3D" parent="." unique_id=979052652]
+material_override = ExtResource("1_x31eu")
+use_collision = true
+size = Vector3(24, 18, 27)
+material = ExtResource("1_x31eu")
+
+[node name="CUT - inside walls" type="CSGBox3D" parent="." unique_id=356043538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 0.5, 0.045150757)
+operation = 2
+size = Vector3(22.5, 15, 25.090912)
+material = ExtResource("2_ogygc")
+
+[node name="ceiling-trimwork" type="CSGCombiner3D" parent="." unique_id=1148821148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+
+[node name="ceiling" type="CSGBox3D" parent="ceiling-trimwork" unique_id=595494034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, -0.25, 0.125)
+size = Vector3(22, 0.5, 25)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut" type="CSGBox3D" parent="ceiling-trimwork" unique_id=1942230522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.5, -6)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut2" type="CSGBox3D" parent="ceiling-trimwork" unique_id=1208666946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, -0.5, -6)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut3" type="CSGBox3D" parent="ceiling-trimwork" unique_id=801956567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, -0.5, -6)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut4" type="CSGBox3D" parent="ceiling-trimwork" unique_id=1639362636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, -0.5, -6)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut5" type="CSGBox3D" parent="ceiling-trimwork" unique_id=376095840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.5, -6)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut6" type="CSGBox3D" parent="ceiling-trimwork" unique_id=484540273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, -0.5, -6)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut7" type="CSGBox3D" parent="ceiling-trimwork" unique_id=1658376378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.5, 3.5)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut8" type="CSGBox3D" parent="ceiling-trimwork" unique_id=246648549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, -0.5, 3.5)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut9" type="CSGBox3D" parent="ceiling-trimwork" unique_id=1132290837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, -0.5, 3.5)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut10" type="CSGBox3D" parent="ceiling-trimwork" unique_id=1703355048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, -0.5, 3.5)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut11" type="CSGBox3D" parent="ceiling-trimwork" unique_id=936776667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.5, 3.5)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="ceiling-cut12" type="CSGBox3D" parent="ceiling-trimwork" unique_id=533516694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, -0.5, 3.5)
+operation = 2
+size = Vector3(3, 0.5, 9)
+material = ExtResource("3_nld6h")
+
+[node name="wall-trimwork" parent="." unique_id=40805460 instance=ExtResource("4_qlvai")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.5, -7, -12.5)
+
+[node name="wall-trimwork2" parent="." unique_id=755891332 instance=ExtResource("4_qlvai")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -11.5, -7, 10.125)
+
+[node name="wall-trimwork3" parent="." unique_id=475200903 instance=ExtResource("4_qlvai")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 11, -7, -12.375)
+
+[node name="Door Frame" type="CSGPolygon3D" parent="." unique_id=1322149225]
+transform = Transform3D(-1.6999999, 0, 9.059749e-08, 0, 1.1, 0, -2.5669286e-07, 0, -0.6, -3.8146973e-06, -7, 12.499996)
+polygon = PackedVector2Array(-1.5, 0, -1.5, 2.5, -1, 3.5, 0, 4, 1, 3.5, 1.5, 2.5, 1.5, 0)
+depth = 2.0
+material = ExtResource("5_djksv")
+
+[node name="Door Hole" type="CSGPolygon3D" parent="." unique_id=1700949969]
+transform = Transform3D(-1.5, 0, 8.742276e-08, 0, 1, 0, -1.3113416e-07, 0, -0.99999994, -3.8146973e-06, -7, 12.499996)
+operation = 2
+polygon = PackedVector2Array(-1.5, 0, -1.5, 2.5, -1, 3.5, 0, 4, 1, 3.5, 1.5, 2.5, 1.5, 0)
+depth = 2.0
+material = ExtResource("5_djksv")
+
+[node name="foundations" type="CSGBox3D" parent="." unique_id=1804166518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -12, -0.038711548)
+size = Vector3(78, 8, 29)
+material = ExtResource("1_x31eu")
+
+[node name="roof" type="CSGBox3D" parent="." unique_id=1896607218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10.5, 1.4612885)
+size = Vector3(78, 3, 32)
+material = ExtResource("1_x31eu")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=130508144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -14, 31)
+size = Vector3(24, 4, 35)
+material = ExtResource("1_x31eu")
+
+[node name="east wing marble" type="CSGBox3D" parent="." unique_id=897460139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0.5, -0.53871155)
+size = Vector3(26, 17, 28)
+material = ExtResource("1_x31eu")
+
+[node name="west wing marble" type="CSGBox3D" parent="." unique_id=2113965442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25, 0.5, -0.53871155)
+size = Vector3(26, 17, 28)
+material = ExtResource("1_x31eu")
+
+[node name="west wing hallway cut" type="CSGBox3D" parent="." unique_id=876334893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.000002, -1.5, -1.4000015)
+operation = 2
+size = Vector3(25.2, 11, 7)
+material = ExtResource("2_ogygc")
+
+[node name="wall-trimwork4" parent="." unique_id=1113369572 instance=ExtResource("4_qlvai")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.9, -7, -4.9750023)
+
+[node name="wall-trimwork5" parent="." unique_id=44657487 instance=ExtResource("4_qlvai")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -11.400002, -7, 2.124998)
+
+[node name="west wing room cut" type="CSGBox3D" parent="." unique_id=193441143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.600002, 0.6000004, -1.25)
+operation = 2
+size = Vector3(10, 15.2, 22.5)
+material = ExtResource("2_ogygc")
+
+[node name="wall-trimwork6" parent="." unique_id=45041279 instance=ExtResource("4_qlvai")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -34.7, -7, 10)
+
+[node name="hole-trim" type="CSGBox3D" parent="." unique_id=13072895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, -3.25, -7.200001)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut" type="CSGBox3D" parent="." unique_id=874138901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8, -3.25, -7.200001)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim2" type="CSGBox3D" parent="." unique_id=1729361780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, -3.25, -10.100002)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut2" type="CSGBox3D" parent="." unique_id=175825123]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8, -3.25, -10.100002)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim3" type="CSGBox3D" parent="." unique_id=446472702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, -3.25, 7.3999996)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut3" type="CSGBox3D" parent="." unique_id=1689935454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8, -3.25, 7.3999996)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim4" type="CSGBox3D" parent="." unique_id=1086778095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, -3.25, 4.499998)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut4" type="CSGBox3D" parent="." unique_id=1963814479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8, -3.25, 4.499998)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim5" type="CSGBox3D" parent="." unique_id=706980598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.100002, -3.25, -7.200001)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut5" type="CSGBox3D" parent="." unique_id=639996201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.9, -3.25, -7.200001)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim6" type="CSGBox3D" parent="." unique_id=870008981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.100002, -3.25, -10.100002)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut6" type="CSGBox3D" parent="." unique_id=1083244458]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.9, -3.25, -10.100002)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim7" type="CSGBox3D" parent="." unique_id=102414960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.100002, -3.25, 7.3999996)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut7" type="CSGBox3D" parent="." unique_id=579809088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.9, -3.25, 7.3999996)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim8" type="CSGBox3D" parent="." unique_id=990031499]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.100002, -3.25, 4.499998)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut8" type="CSGBox3D" parent="." unique_id=1461704978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.9, -3.25, 4.499998)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="east wing hallway cut" type="CSGBox3D" parent="." unique_id=1004854470]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 21.533329, -1.5, -0.8285694)
+operation = 2
+size = Vector3(25.2, 11, 7)
+material = ExtResource("2_ogygc")
+
+[node name="wall-trimwork7" parent="." unique_id=401305610 instance=ExtResource("4_qlvai")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 33.433327, -7, 2.646431)
+
+[node name="wall-trimwork8" parent="." unique_id=1300808260 instance=ExtResource("4_qlvai")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.933327, -7, -4.353565)
+
+[node name="east wing room cut" type="CSGBox3D" parent="." unique_id=1121124122]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 29.133327, 0.6000004, -0.37857056)
+operation = 2
+size = Vector3(10, 15.2, 22.5)
+material = ExtResource("2_ogygc")
+
+[node name="wall-trimwork9" parent="." unique_id=1779202522 instance=ExtResource("4_qlvai")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0, 1, 0, 1, 0, -4.371138e-08, 34.233326, -7, -11.628571)
+
+[node name="hole-trim9" type="CSGBox3D" parent="." unique_id=2144675686]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.533325, -3.25, 4.9214306)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut9" type="CSGBox3D" parent="." unique_id=1849328137]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.333328, -3.25, 4.97143)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim10" type="CSGBox3D" parent="." unique_id=1886185874]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.533325, -3.25, 7.821432)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut10" type="CSGBox3D" parent="." unique_id=1560335945]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.333328, -3.25, 7.821432)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim11" type="CSGBox3D" parent="." unique_id=430540168]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.533325, -3.25, -9.678566)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut11" type="CSGBox3D" parent="." unique_id=543120316]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.333328, -3.25, -9.678566)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim12" type="CSGBox3D" parent="." unique_id=206696000]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.533325, -3.25, -6.7785645)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut12" type="CSGBox3D" parent="." unique_id=1134631779]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.333328, -3.25, -6.7785645)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim13" type="CSGBox3D" parent="." unique_id=440110181]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.63333, -3.25, 4.9214306)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut13" type="CSGBox3D" parent="." unique_id=1912721503]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.43333, -3.25, 4.97143)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-trim14" type="CSGBox3D" parent="." unique_id=1558069010]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.63333, -3.25, 7.821432)
+size = Vector3(1.2, 4.2, 2.2)
+material = ExtResource("3_nld6h")
+
+[node name="hole-cut14" type="CSGBox3D" parent="." unique_id=261322635]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.43333, -3.25, 7.821432)
+operation = 2
+size = Vector3(1, 4, 2)
+material = ExtResource("3_nld6h")
+
+[node name="quoin-corner" parent="." unique_id=1685001849 instance=ExtResource("6_t7ho3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, -8, 13.5)
+
+[node name="quoin-corner2" parent="." unique_id=725522660 instance=ExtResource("6_t7ho3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 38, -8, 13.5)
+
+[node name="grand stairway" type="CSGCombiner3D" parent="." unique_id=1355897174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, -12, 24)
+
+[node name="stair" type="CSGBox3D" parent="grand stairway" unique_id=1848189853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.125, 9.5)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair2" type="CSGBox3D" parent="grand stairway" unique_id=2059107099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.375, 9)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair3" type="CSGBox3D" parent="grand stairway" unique_id=543048749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.625, 8.5)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair4" type="CSGBox3D" parent="grand stairway" unique_id=458886673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.875, 8)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair5" type="CSGBox3D" parent="grand stairway" unique_id=207654832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.125, 6)
+size = Vector3(24, 0.25, 4)
+material = ExtResource("1_x31eu")
+
+[node name="stair6" type="CSGBox3D" parent="grand stairway" unique_id=1415069034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.375, 4.5)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair7" type="CSGBox3D" parent="grand stairway" unique_id=232206461]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.625, 4)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair8" type="CSGBox3D" parent="grand stairway" unique_id=1525284181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.875, 3.5)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair9" type="CSGBox3D" parent="grand stairway" unique_id=520671681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2.125, 3)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair10" type="CSGBox3D" parent="grand stairway" unique_id=150817063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2.375, 1)
+size = Vector3(24, 0.25, 4)
+material = ExtResource("1_x31eu")
+
+[node name="stair11" type="CSGBox3D" parent="grand stairway" unique_id=1005888035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2.625, -0.5)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair12" type="CSGBox3D" parent="grand stairway" unique_id=163291443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2.875, -1)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair13" type="CSGBox3D" parent="grand stairway" unique_id=1022830979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 3.125, -1.5)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair14" type="CSGBox3D" parent="grand stairway" unique_id=1442085491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 3.375, -2)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair15" type="CSGBox3D" parent="grand stairway" unique_id=51048488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 3.625, -4)
+size = Vector3(24, 0.25, 4)
+material = ExtResource("1_x31eu")
+
+[node name="stair16" type="CSGBox3D" parent="grand stairway" unique_id=1358097220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 3.875, -5.5)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair17" type="CSGBox3D" parent="grand stairway" unique_id=1066120401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4.125, -6)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair18" type="CSGBox3D" parent="grand stairway" unique_id=1694633228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4.375, -6.5)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair19" type="CSGBox3D" parent="grand stairway" unique_id=360105154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4.625, -7)
+size = Vector3(24, 0.25, 1)
+material = ExtResource("1_x31eu")
+
+[node name="stair20" type="CSGBox3D" parent="grand stairway" unique_id=412647157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4.875, -8.75)
+size = Vector3(24, 0.25, 3.5)
+material = ExtResource("1_x31eu")
+
+[node name="side-railing" type="CSGBox3D" parent="grand stairway" unique_id=1402169011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1, 0)
+size = Vector3(1, 10, 21)
+material = ExtResource("1_x31eu")
+
+[node name="cut" type="CSGBox3D" parent="grand stairway/side-railing" unique_id=89484729]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 4.75, 12.5)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut2" type="CSGBox3D" parent="grand stairway/side-railing" unique_id=1088532129]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 7, 4.75)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut3" type="CSGBox3D" parent="grand stairway/side-railing" unique_id=598808014]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 8.5, -0.25)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut4" type="CSGBox3D" parent="grand stairway/side-railing" unique_id=231637290]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 10, -5.25)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut" type="CSGBox3D" parent="grand stairway/side-railing" unique_id=340720976]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 3.3500004, 7.75)
+operation = 2
+size = Vector3(2, 5, 5.5)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut2" type="CSGBox3D" parent="grand stairway/side-railing" unique_id=1025363409]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 4.8500004, 2.75)
+operation = 2
+size = Vector3(2, 5, 5.5)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut3" type="CSGBox3D" parent="grand stairway/side-railing" unique_id=28233299]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 6.3500004, -2.25)
+operation = 2
+size = Vector3(2, 5, 5.5)
+material = ExtResource("1_x31eu")
+
+[node name="side-railing2" type="CSGBox3D" parent="grand stairway" unique_id=781571521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.5, 1, 0)
+size = Vector3(1, 10, 21)
+material = ExtResource("1_x31eu")
+
+[node name="cut" type="CSGBox3D" parent="grand stairway/side-railing2" unique_id=1207066753]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 4.75, 12.5)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut2" type="CSGBox3D" parent="grand stairway/side-railing2" unique_id=294730668]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 7, 4.75)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut3" type="CSGBox3D" parent="grand stairway/side-railing2" unique_id=1743886900]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 8.5, -0.25)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut4" type="CSGBox3D" parent="grand stairway/side-railing2" unique_id=2056460564]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 10, -5.25)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut" type="CSGBox3D" parent="grand stairway/side-railing2" unique_id=612266024]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 3.3500004, 7.75)
+operation = 2
+size = Vector3(2, 5, 5.5)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut2" type="CSGBox3D" parent="grand stairway/side-railing2" unique_id=608419006]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 4.8500004, 2.75)
+operation = 2
+size = Vector3(2, 5, 5.5)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut3" type="CSGBox3D" parent="grand stairway/side-railing2" unique_id=974369064]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 6.3500004, -2.25)
+operation = 2
+size = Vector3(2, 5, 5.5)
+material = ExtResource("1_x31eu")
+
+[node name="inner-railing" type="CSGBox3D" parent="grand stairway" unique_id=2113350847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 1, 0)
+size = Vector3(1, 10, 21)
+material = ExtResource("1_x31eu")
+
+[node name="cut" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=1879421255]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 4.75, 12.5)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut2" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=1554287820]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 7, 4.75)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut3" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=461820013]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 8.5, -0.25)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut4" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=480229527]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 10, -5.25)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=564980246]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 2.8500004, 6.5)
+operation = 2
+size = Vector3(2, 6, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut5" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=1434199778]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 3.8500004, 8.75)
+operation = 2
+size = Vector3(2, 6, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut6" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=1768319888]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 5.8500004, 3.75)
+operation = 2
+size = Vector3(2, 8, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut7" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=63458831]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 7.3500004, -2)
+operation = 2
+size = Vector3(2, 8, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut8" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=1370867637]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 8.85, -6.75)
+operation = 2
+size = Vector3(2, 8, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut2" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=356828839]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 2.8500004, 1.5)
+operation = 2
+size = Vector3(2, 6, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut3" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=1863669975]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 2.8500004, -3.5)
+operation = 2
+size = Vector3(2, 6, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut4" type="CSGBox3D" parent="grand stairway/inner-railing" unique_id=1883081037]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 2.8500004, -8.75)
+operation = 2
+size = Vector3(2, 6, 3.5)
+material = ExtResource("1_x31eu")
+
+[node name="inner-railing2" type="CSGBox3D" parent="grand stairway" unique_id=816763466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 1, 0)
+size = Vector3(1, 10, 21)
+material = ExtResource("1_x31eu")
+
+[node name="cut" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=198587145]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 4.75, 12.5)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut2" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=867895809]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 7, 4.75)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut3" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=1735160518]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 8.5, -0.25)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="cut4" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=1376413873]
+transform = Transform3D(1, 0, 0, 0, 0.9238793, -0.3826834, 0, 0.3826834, 0.9238793, 0, 10, -5.25)
+operation = 2
+size = Vector3(2, 10.3, 5)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=1925755753]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 2.8500004, 6.5)
+operation = 2
+size = Vector3(2, 6, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut5" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=233271428]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 3.8500004, 8.75)
+operation = 2
+size = Vector3(2, 6, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut6" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=847164758]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 5.8500004, 3.75)
+operation = 2
+size = Vector3(2, 8, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut7" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=741428724]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 7.3500004, -2)
+operation = 2
+size = Vector3(2, 8, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut8" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=1671083383]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 8.85, -6.75)
+operation = 2
+size = Vector3(2, 8, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut2" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=1969368090]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 2.8500004, 1.5)
+operation = 2
+size = Vector3(2, 6, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut3" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=726487270]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 2.8500004, -3.5)
+operation = 2
+size = Vector3(2, 6, 3)
+material = ExtResource("1_x31eu")
+
+[node name="straight cut4" type="CSGBox3D" parent="grand stairway/inner-railing2" unique_id=1258576742]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 2.8500004, -8.75)
+operation = 2
+size = Vector3(2, 6, 3.5)
+material = ExtResource("1_x31eu")
+
+[node name="roof peak" type="CSGPolygon3D" parent="." unique_id=1397404119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12, 17.5)
+polygon = PackedVector2Array(-39, 0, -0.5, 4, 0.5, 4, 39, 0)
+depth = 5.0
+material = ExtResource("1_x31eu")
+
+[node name="roof peak cut detail" type="CSGPolygon3D" parent="." unique_id=2009436200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11, 22)
+operation = 2
+polygon = PackedVector2Array(-39, 0, -0.5, 4, 0.5, 4, 39, 0)
+depth = 5.0
+material = ExtResource("1_x31eu")
+
+[node name="DisplayCase1" parent="." unique_id=873137872 instance=ExtResource("7_58u43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, -6.4, 0.5)
+
+[node name="DisplayCase2" parent="." unique_id=1257179263 instance=ExtResource("7_58u43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, -6.4, 0.5)
+
+[node name="DisplayCase4 Giant for Rovey" parent="." unique_id=2083947810 instance=ExtResource("7_58u43")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 29, -6.4, -7.5)
+
+[node name="DisplayCase5" parent="." unique_id=1008130232 instance=ExtResource("7_58u43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29, -6.4, 6)
+
+[node name="DisplayCase6" parent="." unique_id=1173977053 instance=ExtResource("7_58u43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29, -6.4, 0)
+
+[node name="DisplayCase7" parent="." unique_id=128838787 instance=ExtResource("7_58u43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29, -6.4, -6)
+
+[node name="easel" parent="." unique_id=1126394978 instance=ExtResource("8_hhy5r")]
+transform = Transform3D(1.6886501, 0, -3.6260808, 0, 4, 0, 3.6260812, 0, 1.6886499, -27.676115, -6.9034486, 8.489149)
+
+[node name="MeshInstance3D" parent="easel" index="1" unique_id=1160938998]
+transform = Transform3D(-0.018410098, 2.3505424e-09, 0.006642427, 0.00781462, -4.78223e-10, 0.015648585, 1.6789587e-09, 0.028, -2.9034972e-10, -0.06815477, 0.46386683, 1.1007175e-09)
+
+[node name="MeshInstance3D2" parent="easel" index="2" unique_id=175778447]
+transform = Transform3D(-1.1802075e-08, 0.10558123, -0.7740337, 0, 0.24850072, 0.32886598, 0.27, 4.615102e-09, -3.383409e-08, -0.063548595, 0.463641, -3.1207573e-10)
+material_override = SubResource("StandardMaterial3D_mcjw4")
+
+[node name="Credits Foam Card Viewable" parent="easel" index="3" unique_id=390590116]
+page_text = "Image by Gabriel \"Adamastor\" Da Mota
+
+Used as part of the HomeTeam GameDev-era website material about different reasons people make their own games. This mage illustration was used to depict someone making games mainly for personal enrichment."
+
+[node name="easel3" parent="." unique_id=754352704 instance=ExtResource("8_hhy5r")]
+transform = Transform3D(3.7645032, 0, -1.3522239, 0, 4, 0, 1.3522238, 0, 3.7645035, -26.082, -6.903, 6.9680004)
+
+[node name="MeshInstance3D" parent="easel3" index="1" unique_id=1160938998]
+transform = Transform3D(-0.018410098, 2.3505424e-09, 0.006642427, 0.00781462, -4.78223e-10, 0.015648585, 1.6789587e-09, 0.028, -2.9034972e-10, -0.071475975, 0.45604253, 1.2458923e-09)
+
+[node name="MeshInstance3D2" parent="easel3" index="2" unique_id=175778447]
+transform = Transform3D(-1.1802075e-08, 0.10558121, -0.7740338, 0, 0.24850075, 0.3288659, 0.27, 4.615101e-09, -3.383409e-08, -0.06791815, 0.45335656, -1.878754e-11)
+material_override = SubResource("StandardMaterial3D_v7m7w")
+
+[node name="Credits Foam Card Viewable" parent="easel3" index="3" unique_id=390590116]
+page_text = "Image by Gabriel \"Adamastor\" Da Mota
+
+Used as part of the HomeTeam GameDev-era website material about different reasons people make their own games. This rogue illustration was used to depict someone making games mainly for portfolio or career reasons."
+
+[node name="easel2" parent="." unique_id=300118118 instance=ExtResource("8_hhy5r")]
+transform = Transform3D(-1.4202718, 0, -3.7393625, 0, 4, 0, 3.739362, 0, -1.4202719, -30.316, -6.903, 8.549999)
+
+[node name="MeshInstance3D" parent="easel2" index="1" unique_id=1160938998]
+transform = Transform3D(-0.018410098, 2.3505424e-09, 0.006642427, 0.00781462, -4.78223e-10, 0.015648585, 1.6789587e-09, 0.028, -2.9034972e-10, -0.06815477, 0.46386683, 1.1007175e-09)
+
+[node name="MeshInstance3D2" parent="easel2" index="2" unique_id=175778447]
+transform = Transform3D(-1.1802075e-08, 0.10558123, -0.77311325, 0, 0.24850072, 0.32847488, 0.27, 4.615102e-09, -3.3793857e-08, -0.06480074, 0.46069387, -6.089524e-10)
+material_override = SubResource("StandardMaterial3D_tx720")
+
+[node name="Credits Foam Card Viewable" parent="easel2" index="3" unique_id=390590116]
+page_text = "Image by Gabriel \"Adamastor\" Da Mota
+
+Used as part of the HomeTeam GameDev-era website material about different reasons people make their own games. This adventurer illustration was used to depict someone making games mainly as a stepping stone towards learning skills, finding our voice, and practical networking to become more prepared an ambitious dream project."
+
+[editable path="easel"]
+[editable path="easel3"]
+[editable path="easel2"]
