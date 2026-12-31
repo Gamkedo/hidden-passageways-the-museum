@@ -4264,9 +4264,9 @@ button_texture = ExtResource("139_iiiry")
 
 [node name="Foam Card" parent="LAGameDevs" index="0" unique_id=390590116]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.3000002, 0.7, -0.050001144)
-page_text = "Games made while our group went by the name LA GameDevs (Oct 2015-June 2016), while we were still a local group having in-person meetings in Los Angeles. Our first in-person meeting was held at a rented hotel event space, all later in-person weekly meetings were at a rented room in the Beverly Hills Public Library.
+page_text = "Games made while our group went by the name LA GameDevs (Oct 2015-June 2016), when we were still a local group having in-person meetings in Los Angeles. Our first in-person meeting was held at a rented hotel event space, all later in-person weekly meetings took place at a rented small meeting room in the Beverly Hills Public Library.
 
-This area is being built in a separate Unity project web build, which in the final version this nearby taxi will \"travel\" to by opening on itch.io in a new tab. The building exterior is based on the hotel where the first meeting took place, but the interior will be based on the public library meeting space."
+Games from this era can be found in their own separate building, which you can reach by using the taxi nearby. The building exterior is based on the hotel where the first meeting took place, whereas the interior is based on the public library meeting's space we used."
 
 [node name="ButtonClickLink" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="0" unique_id=1955919968]
 url = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-games"
@@ -4356,9 +4356,9 @@ button_texture = ExtResource("141_0k2yn")
 
 [node name="Foam Card" parent="Gamkedo Club" index="0" unique_id=390590116]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.4, 0.7, -0.050001144)
-page_text = "Games made while our group went by the name Gamkedo Club (Jun 2016-Oct 2019). This is when we switched to fully online, starting with a few hybrid meetings and a small number of long-distance members involved. The first game not led in LA was started when the lead, who lives in the UK, was visiting the US and attended a meeting live to give the presentation. Early in this period is when we started doing super specific credits.
+page_text = "Games made while our group went by the name Gamkedo Club (Jun 2016-Oct 2019). This is when we switched to fully online, starting with a few hybrid meetings and a small number of long-distance members involved. The first game not led in LA was started when the lead Tim Waskett, who lives in the UK, was visiting the US and attended one meeting live to give his kickoff presentation. Early in this period is when we began writing ultra specific, per-task credits.
 
-This set of games will be in a second building in the Unity project, which is in a playable prototype state but not yet populated for visiting. It'll be set in a \"game studio\" which was used as the location for the first Hidden Passageways game, released in 2018, which can be found in the collection this button leads to. This game is the third in that series, the second had a slightly different title: \"Hidden Passages 2\" (playable in the HomeTeam games, linked from the classical art museum nearby)."
+This set of games has some highlights featured in a different building, reachable by using the taxi nearby. It's set in a \"game studio\" which was developed as the location for the original Hidden Passageways game, released in 2018 by our community, which can still be found in the collection this button leads to. This game is the third in that series, the second had a slightly different title: \"Hidden Passages 2\" (that sequel released during our HomeTeam era, so it can be found from the itch.io collection button in the classical art museum nearby)."
 
 [node name="ButtonClickLink" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="0" unique_id=1955919968]
 url = "https://itch.io/c/8564198/gamkedo-club-era-jun-2016-oct-2029-era-of-devpodsgg-games "
