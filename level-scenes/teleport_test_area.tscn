@@ -8,6 +8,7 @@
 [ext_resource type="Material" uid="uid://cq45bho5ef1kn" path="res://materials/grass.tres" id="4_0ce8g"]
 [ext_resource type="PackedScene" uid="uid://dbsxcc7jt2qmd" path="res://entities-scene_prefabs/teleport_pad.tscn" id="4_dtqeb"]
 [ext_resource type="Material" uid="uid://pbcfbq1j1kga" path="res://materials/concrete-tiles.tres" id="6_rokle"]
+[ext_resource type="Material" uid="uid://rshlfd4vvr40" path="res://materials/poor-mans-starfield-material.tres" id="9_b2hdq"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_etush"]
 transparency = 1
@@ -22,6 +23,9 @@ _data = {
 point_count = 4
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_7tbbo"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_kdu0b"]
+size = Vector3(4000, 1, 4000)
 
 [node name="Main" type="Node3D" unique_id=1018901499]
 
@@ -207,3 +211,8 @@ shape = SubResource("SphereShape3D_7tbbo")
 
 [node name="Player with UI" parent="." unique_id=1354449472 instance=ExtResource("3_7mwwm")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6961384, -0.026286125, 1.3912745)
+
+[node name="starfield" type="CSGMesh3D" parent="." unique_id=1392651720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 100, 0)
+material_override = ExtResource("9_b2hdq")
+mesh = SubResource("BoxMesh_kdu0b")
