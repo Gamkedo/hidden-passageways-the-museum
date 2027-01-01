@@ -265,6 +265,22 @@ point_count = 3
 [sub_resource type="BoxShape3D" id="BoxShape3D_y5qfa"]
 size = Vector3(12, 4, 4.5)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3dy5e"]
+shading_mode = 0
+albedo_texture = ExtResource("139_iiiry")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kvabm"]
+shading_mode = 0
+albedo_texture = ExtResource("138_h3gjr")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hv2j4"]
+shading_mode = 0
+albedo_texture = ExtResource("141_0k2yn")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gfe1u"]
+shading_mode = 0
+albedo_texture = ExtResource("140_kpfdj")
+
 [sub_resource type="BoxMesh" id="BoxMesh_7tbbo"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_slow0"]
@@ -489,36 +505,36 @@ material = ExtResource("7_3lbo0")
 size = Vector2(10.380006, 10.380006)
 orientation = 1
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_3dy5e"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_iwjo0"]
 viewport_path = NodePath("../SubViewport")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kvabm"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wieqt"]
 resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
-albedo_texture = SubResource("ViewportTexture_3dy5e")
+albedo_texture = SubResource("ViewportTexture_iwjo0")
 roughness = 0.8
 texture_filter = 5
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_hv2j4"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_c1bgi"]
 viewport_path = NodePath("../../Guidebook3d/SubViewport")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gfe1u"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qkrvm"]
 resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
-albedo_texture = SubResource("ViewportTexture_hv2j4")
+albedo_texture = SubResource("ViewportTexture_c1bgi")
 roughness = 0.8
 texture_filter = 5
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_6eq4l"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_i5cpm"]
 viewport_path = NodePath("../../Guidebook3d/SubViewport")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpulh"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4it0s"]
 resource_local_to_scene = true
 resource_name = "Pages"
 transparency = 1
-albedo_texture = SubResource("ViewportTexture_6eq4l")
+albedo_texture = SubResource("ViewportTexture_i5cpm")
 roughness = 0.8
 texture_filter = 5
 
@@ -558,28 +574,12 @@ albedo_texture = ExtResource("172_3dy5e")
 
 [sub_resource type="QuadMesh" id="QuadMesh_sn5l6"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhygl"]
-shading_mode = 0
-albedo_texture = ExtResource("139_iiiry")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdrlo"]
-shading_mode = 0
-albedo_texture = ExtResource("138_h3gjr")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v1h8n"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6eq4l"]
 shading_mode = 0
 albedo_texture = ExtResource("168_peegb")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1uyd"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cpulh"]
 shading_mode = 0
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dyd5"]
-shading_mode = 0
-albedo_texture = ExtResource("141_0k2yn")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6uaky"]
-shading_mode = 0
-albedo_texture = ExtResource("140_kpfdj")
 
 [node name="Main" type="Node3D" unique_id=1018901499]
 script = ExtResource("1_qi2ty")
@@ -1228,145 +1228,237 @@ material = ExtResource("9_4h42u")
 transform = Transform3D(-0.29999992, 0, 0.51961535, 0, 0.6, 0, -0.51961535, 0, -0.29999992, -31.201912, 12.5, 100.626595)
 script = ExtResource("36_hac3w")
 
-[node name="ducts (no collision)" type="CSGCombiner3D" parent="." unique_id=478167114]
+[node name="LAGameDevs" parent="Outdoors with Portal Taxi" unique_id=444055794 instance=ExtResource("44_1tes7")]
+transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -26.83538, -0.23520589, -51.4993)
+game_label = "Los Angeles
+Game Devs"
+button_link = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-games"
+button_interact_text = "12 games, LAGameDevs (2015-2016) collection"
+credits = "Games made while our group went by the name LA GameDevs (Oct 2015-June 2016), while we were still a local group having in-person meetings in Los Angeles. Our first in-person meeting was held at a rented hotel event space, all later in-person weekly meetings were at a rented room in the Beverly Hills Public Library.
+
+This area is being built in a separate Unity project web build, which in the final version this nearby taxi will \"travel\" to by opening on itch.io in a new tab. The building exterior is based on the hotel where the first meeting took place, but the interior will be based on the public library meeting space."
+painting_texture = ExtResource("138_h3gjr")
+button_texture = ExtResource("139_iiiry")
+
+[node name="Foam Card" parent="Outdoors with Portal Taxi/LAGameDevs" index="0" unique_id=390590116]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.3000002, 0.7, -0.050001144)
+page_text = "Games made while our group went by the name LA GameDevs (Oct 2015-June 2016), while we were still a local group having in-person meetings in Los Angeles. Our first in-person meeting was held at a rented hotel event space, all later in-person weekly meetings were at a rented room in the Beverly Hills Public Library.
+
+This area is being built in a separate Unity project web build, which in the final version this nearby taxi will \"travel\" to by opening on itch.io in a new tab. The building exterior is based on the hotel where the first meeting took place, but the interior will be based on the public library meeting space."
+
+[node name="ButtonClickLink" parent="Outdoors with Portal Taxi/LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="0" unique_id=1955919968]
+url = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-games"
+
+[node name="Button image" parent="Outdoors with Portal Taxi/LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="1" unique_id=1896630648]
+transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
+material_override = SubResource("StandardMaterial3D_3dy5e")
+
+[node name="GameLabel" parent="Outdoors with Portal Taxi/LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="2" unique_id=1183973093]
+transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
+text = "Los Angeles
+Game Devs"
+
+[node name="PlayButtonStand" parent="Outdoors with Portal Taxi/LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="3" unique_id=432524272]
+transform = Transform3D(0.12470767, 0, 0.072000004, 0, 0.14400001, 0, -0.072000004, 0, 0.12470767, -0.16241693, -0.29999995, -0.1061306)
+
+[node name="CollisionShapeStand" parent="Outdoors with Portal Taxi/LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="4" unique_id=1668333291]
+transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.09999998, 0, -0.17320508, -0.16375446, 1.8499999, -0.1284504)
+
+[node name="PlayStandInteractable" parent="Outdoors with Portal Taxi/LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="5" unique_id=1297663138]
+transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705729, 0.70000005, -0.01684761)
+
+[node name="Painting Image" parent="Outdoors with Portal Taxi/LAGameDevs/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(444055794, 1119403653) index="2" unique_id=784914795]
+material_override = SubResource("StandardMaterial3D_kvabm")
+
+[node name="Speaker" parent="Outdoors with Portal Taxi/LAGameDevs" index="4" unique_id=1668457512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
+visible = false
+
+[node name="Gamkedo Club" parent="Outdoors with Portal Taxi" unique_id=1810017256 instance=ExtResource("44_1tes7")]
+transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -21.639229, -0.23520589, -54.4993)
+game_label = "Gamkedo
+Club"
+button_link = "https://itch.io/c/8564198/gamkedo-club-era-jun-2016-oct-2029-era-of-devpodsgg-games "
+button_interact_text = "64 games, Gamkedo Club (2016-2019) collection"
+credits = "Games made while our group went by the name Gamkedo Club (Jun 2016-Oct 2019). This is when we switched to fully online, starting with a few hybrid meetings and a small number of long-distance members involved. The first game not led in LA was started when the lead, who lives in the UK, was visiting the US and attended a meeting live to give the presentation. Early in this period is when we started doing super specific credits.
+
+This set of games will be in a second building in the Unity project, which is in a playable prototype state but not yet populated for visiting. It'll be set in a \"game studio\" which was used as the location for the first Hidden Passageways game, released in 2018, which can be found in the collection this button leads to. This game is the third in that series, the second had a slightly different title: \"Hidden Passages 2\" (playable in the HomeTeam games, linked from the classical art museum nearby)."
+painting_texture = ExtResource("140_kpfdj")
+button_texture = ExtResource("141_0k2yn")
+
+[node name="Foam Card" parent="Outdoors with Portal Taxi/Gamkedo Club" index="0" unique_id=390590116]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.4, 0.7, -0.050001144)
+page_text = "Games made while our group went by the name Gamkedo Club (Jun 2016-Oct 2019). This is when we switched to fully online, starting with a few hybrid meetings and a small number of long-distance members involved. The first game not led in LA was started when the lead, who lives in the UK, was visiting the US and attended a meeting live to give the presentation. Early in this period is when we started doing super specific credits.
+
+This set of games will be in a second building in the Unity project, which is in a playable prototype state but not yet populated for visiting. It'll be set in a \"game studio\" which was used as the location for the first Hidden Passageways game, released in 2018, which can be found in the collection this button leads to. This game is the third in that series, the second had a slightly different title: \"Hidden Passages 2\" (playable in the HomeTeam games, linked from the classical art museum nearby)."
+
+[node name="ButtonClickLink" parent="Outdoors with Portal Taxi/Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="0" unique_id=1955919968]
+url = "https://itch.io/c/8564198/gamkedo-club-era-jun-2016-oct-2029-era-of-devpodsgg-games "
+
+[node name="Button image" parent="Outdoors with Portal Taxi/Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="1" unique_id=1896630648]
+transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.16112, -0.23147011)
+material_override = SubResource("StandardMaterial3D_hv2j4")
+
+[node name="GameLabel" parent="Outdoors with Portal Taxi/Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="2" unique_id=1183973093]
+transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.3650001, -0.23929977)
+text = "Gamkedo
+Club"
+
+[node name="PlayButtonStand" parent="Outdoors with Portal Taxi/Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="3" unique_id=432524272]
+transform = Transform3D(0.12470767, 0, 0.072000004, 0, 0.14400001, 0, -0.072000004, 0, 0.12470767, -0.16241646, -0.29999995, -0.1061306)
+
+[node name="CollisionShapeStand" parent="Outdoors with Portal Taxi/Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="4" unique_id=1668333291]
+transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.09999998, 0, -0.17320508, -0.16375446, 1.15, -0.1284504)
+
+[node name="PlayStandInteractable" parent="Outdoors with Portal Taxi/Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="5" unique_id=1297663138]
+transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705681, 0.70000005, -0.01684761)
+
+[node name="Painting Image" parent="Outdoors with Portal Taxi/Gamkedo Club/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(1810017256, 1119403653) index="2" unique_id=784914795]
+material_override = SubResource("StandardMaterial3D_gfe1u")
+
+[node name="Speaker" parent="Outdoors with Portal Taxi/Gamkedo Club" index="4" unique_id=1668457512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
+visible = false
+
+[node name="Modern Musem (Dev Pods era Games)" type="Node3D" parent="." unique_id=966479255]
+
+[node name="ducts (no collision)" type="CSGCombiner3D" parent="Modern Musem (Dev Pods era Games)" unique_id=478167114]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -14.497821, -0.49725342, 44.49996)
 
-[node name="duct-entrance" type="CSGBox3D" parent="ducts (no collision)" unique_id=1024956456]
+[node name="duct-entrance" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=1024956456]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.5, -0.5)
 size = Vector3(2.1, 2.1, 2)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-cut" type="CSGBox3D" parent="ducts (no collision)/duct-entrance" unique_id=1947588015]
+[node name="duct-cut" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)/duct-entrance" unique_id=1947588015]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
 operation = 2
 size = Vector3(1.9, 1.9, 8)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-exit" type="CSGBox3D" parent="ducts (no collision)" unique_id=599030612]
+[node name="duct-exit" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=599030612]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 8.950002, 11.5, 1.5000305)
 size = Vector3(2.1, 2.1, 1.1)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-cut" type="CSGBox3D" parent="ducts (no collision)/duct-exit" unique_id=61228514]
+[node name="duct-cut" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)/duct-exit" unique_id=61228514]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
 operation = 2
 size = Vector3(1.9, 1.9, 8)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-exit-fake-wall-no-collider" type="CSGBox3D" parent="ducts (no collision)" unique_id=1532206740]
+[node name="duct-exit-fake-wall-no-collider" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=1532206740]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 9.000001, 10, 1.5000153)
 size = Vector3(2.1, 1, 1)
 material = ExtResource("12_qi2ty")
 
-[node name="duct-exit-fake-wall-no-collider2" type="CSGBox3D" parent="ducts (no collision)" unique_id=613168753]
+[node name="duct-exit-fake-wall-no-collider2" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=613168753]
 transform = Transform3D(1, 0, -7.1054274e-15, 0, 1, 0, 7.1054274e-15, 0, 1, 0.48190308, -0.030192971, -1.9999771)
 size = Vector3(2.1, 1, 1)
 material = ExtResource("12_qi2ty")
 
-[node name="ductwork" type="CSGBox3D" parent="ducts (no collision)" unique_id=1524311896]
+[node name="ductwork" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=1524311896]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.500001, 7.45, -5.5)
 size = Vector3(12.1, 14, 8)
 material = ExtResource("122_ym0uh")
 
-[node name="ductwork2" type="CSGBox3D" parent="ducts (no collision)" unique_id=1533124257]
+[node name="ductwork2" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=1533124257]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.524999, 7.45, 4.9591064e-05)
 size = Vector3(2.1000001, 14, 5)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-cut" type="CSGBox3D" parent="ducts (no collision)" unique_id=1510825612]
+[node name="duct-cut" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=1510825612]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.50000286, 1.5, -4.5)
 operation = 2
 size = Vector3(1.9, 1.9, 6)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-cut2" type="CSGBox3D" parent="ducts (no collision)" unique_id=268593350]
+[node name="duct-cut2" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=268593350]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.550004, 1.5, -6.5)
 operation = 2
 size = Vector3(4, 1.9, 2)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-cut6" type="CSGBox3D" parent="ducts (no collision)" unique_id=710800072]
+[node name="duct-cut6" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=710800072]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.450006, 7.4000006, -6.499981)
 operation = 2
 size = Vector3(4, 1.9, 2)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-cut7" type="CSGBox3D" parent="ducts (no collision)" unique_id=568476241]
+[node name="duct-cut7" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=568476241]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.500005, 7.4000006, -6.4999237)
 operation = 2
 size = Vector3(1.9, 1.9, 2)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-cut8" type="CSGBox3D" parent="ducts (no collision)" unique_id=1895856142]
+[node name="duct-cut8" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=1895856142]
 transform = Transform3D(1, 1.8105847e-08, 1.3893107e-08, -2.262668e-08, 0.7071066, 0.70710665, 2.978858e-09, -0.70710665, 0.7071066, 10.55, 9.404887, -4.4103622)
 operation = 2
 size = Vector3(1.8000001, 2.6000001, 5.7000003)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-cut4" type="CSGBox3D" parent="ducts (no collision)" unique_id=23062810]
+[node name="duct-cut4" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=23062810]
 transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, 10.550004, 11.5, -1.4999466)
 operation = 2
 size = Vector3(6.5, 1.9, 1.9)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-cut5" type="CSGBox3D" parent="ducts (no collision)" unique_id=1966770423]
+[node name="duct-cut5" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=1966770423]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.150004, 11.5, 1.5000992)
 operation = 2
 size = Vector3(2.7, 1.9, 1.9)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-cut3" type="CSGBox3D" parent="ducts (no collision)" unique_id=1544742230]
+[node name="duct-cut3" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=1544742230]
 transform = Transform3D(0.70710677, -0.70710677, -2.5605537e-08, 0.70710677, 0.70710677, 6.181724e-08, -2.5605537e-08, -6.181724e-08, 1, 5.575, 4.499, -6.5)
 operation = 2
 size = Vector3(8.5, 2.7052002, 2)
 material = ExtResource("122_ym0uh")
 
-[node name="duct-light" parent="ducts (no collision)" unique_id=129826065 instance=ExtResource("123_jr1oq")]
+[node name="duct-light" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=129826065 instance=ExtResource("123_jr1oq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.5, 12.425, 1.5)
 
-[node name="duct-light3" parent="ducts (no collision)" unique_id=1841526953 instance=ExtResource("123_jr1oq")]
+[node name="duct-light3" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=1841526953 instance=ExtResource("123_jr1oq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.500001, 8.325, -6.4999657)
 
-[node name="duct-light4" parent="ducts (no collision)" unique_id=1500757944 instance=ExtResource("123_jr1oq")]
+[node name="duct-light4" parent="Modern Musem (Dev Pods era Games)/ducts (no collision)" unique_id=1500757944 instance=ExtResource("123_jr1oq")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.5000019, 2.4249997, -6.499958)
 
-[node name="Duct Top Collider" type="CSGMesh3D" parent="." unique_id=2076187884]
+[node name="Duct Top Collider" type="CSGMesh3D" parent="Modern Musem (Dev Pods era Games)" unique_id=2076187884]
 transform = Transform3D(1.6800001, 0, 0, 0, 2.4, 0, 0, 0, 4, -14.945206, 3.3219457, 48.072083)
 material_override = ExtResource("49_kvabm")
 use_collision = true
 mesh = SubResource("BoxMesh_7tbbo")
 
-[node name="Duct Top Collider2" type="CSGMesh3D" parent="." unique_id=334295366]
+[node name="Duct Top Collider2" type="CSGMesh3D" parent="Modern Musem (Dev Pods era Games)" unique_id=334295366]
 transform = Transform3D(1.6800001, 0, 0, 0, 2.4, 0, 0, 0, 7.1364913, -25.114584, 15.321945, 44.450333)
 material_override = ExtResource("49_kvabm")
 use_collision = true
 mesh = SubResource("BoxMesh_7tbbo")
 
-[node name="Duct Top Collider3" type="CSGMesh3D" parent="." unique_id=576130007]
+[node name="Duct Top Collider3" type="CSGMesh3D" parent="Modern Musem (Dev Pods era Games)" unique_id=576130007]
 transform = Transform3D(6.1152, 0, 0, 0, 2.4, 0, 0, 0, 2.1409476, -23.927696, 10.930555, 51.04871)
 material_override = ExtResource("49_kvabm")
 use_collision = true
 mesh = SubResource("BoxMesh_7tbbo")
 
-[node name="Duct Top Collider4" type="CSGMesh3D" parent="." unique_id=247366579]
+[node name="Duct Top Collider4" type="CSGMesh3D" parent="Modern Musem (Dev Pods era Games)" unique_id=247366579]
 transform = Transform3D(1.6800001, 0, 0, 0, 1.6970563, -5.7699914, 0, 1.6970563, 5.7699914, -25.114584, 12.8158655, 50.127697)
 material_override = ExtResource("49_kvabm")
 use_collision = true
 mesh = SubResource("BoxMesh_7tbbo")
 
-[node name="Duct Top Collider5" type="CSGMesh3D" parent="." unique_id=824318656]
+[node name="Duct Top Collider5" type="CSGMesh3D" parent="Modern Musem (Dev Pods era Games)" unique_id=824318656]
 transform = Transform3D(1.6800001, 0, 0, 0, 2.4, 0, 0, 0, 4, -14.945206, 3.3219457, 50.072083)
 material_override = ExtResource("49_kvabm")
 use_collision = true
 mesh = SubResource("BoxMesh_7tbbo")
 
-[node name="Duct Top Collider6" type="CSGMesh3D" parent="." unique_id=1261067924]
+[node name="Duct Top Collider6" type="CSGMesh3D" parent="Modern Musem (Dev Pods era Games)" unique_id=1261067924]
 transform = Transform3D(-7.343513e-08, 1.6970563, -5.8105397, 0, 1.6970563, 5.8105397, 1.6800001, 7.418068e-08, -2.5398677e-07, -18.332714, 5.9307833, 50.976536)
 material_override = ExtResource("49_kvabm")
 use_collision = true
 mesh = SubResource("BoxMesh_7tbbo")
-
-[node name="Modern Musem (Dev Pods era Games)" type="Node3D" parent="." unique_id=966479255]
 
 [node name="SignImage" type="MeshInstance3D" parent="Modern Musem (Dev Pods era Games)" unique_id=632755057]
 transform = Transform3D(-1.04907336e-07, -0.30599052, 0.49845865, 0, 3.8879778, 0.03922955, -2.4, 1.3375271e-08, -2.178832e-08, 18.844418, -1.0102489, 30.222075)
@@ -3195,44 +3287,44 @@ size_2d_override = Vector2i(512, 512)
 
 [node name="guidebook" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d" unique_id=1630787135 instance=ExtResource("31_oa8v2")]
 
-[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="0" unique_id=1404423609]
+[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="0" unique_id=2009432074]
 layers = 6
 cast_shadow = 0
 
-[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="1" unique_id=691886567]
+[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook" index="1" unique_id=2132904720]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_kvabm")
+surface_material_override/0 = SubResource("StandardMaterial3D_wieqt")
 
 [node name="Guidebook3d2" type="Node3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1034692829]
 transform = Transform3D(0.99572617, -6.976736e-08, 0.092355326, 0.07370379, 0.60259724, -0.79463464, -0.05565301, 0.7980456, 0.60002184, 0.33789635, 0.5955966, 0.11873436)
 
 [node name="guidebook" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2" unique_id=914161945 instance=ExtResource("31_oa8v2")]
 
-[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="0" unique_id=1404423609]
+[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="0" unique_id=2009432074]
 layers = 6
 cast_shadow = 0
 
-[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="1" unique_id=691886567]
+[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook" index="1" unique_id=2132904720]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_gfe1u")
+surface_material_override/0 = SubResource("StandardMaterial3D_qkrvm")
 
 [node name="Guidebook3d3" type="Node3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1679212863]
 transform = Transform3D(-0.9742656, -0.12668496, -0.18643428, 0.14209789, -0.98725104, -0.07172081, -0.1749714, -0.0963671, 0.979846, -0.58836937, 0.5955966, 0.11873436)
 
 [node name="guidebook" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3" unique_id=962682289 instance=ExtResource("31_oa8v2")]
 
-[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="0" unique_id=1404423609]
+[node name="Book" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="0" unique_id=2009432074]
 layers = 6
 cast_shadow = 0
 
-[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="1" unique_id=691886567]
+[node name="Pages" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook" index="1" unique_id=2132904720]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 layers = 6
-surface_material_override/0 = SubResource("StandardMaterial3D_cpulh")
+surface_material_override/0 = SubResource("StandardMaterial3D_4it0s")
 
-[node name="Label3D" type="Label3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1183973093]
+[node name="Label3D" type="Label3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1390895858]
 transform = Transform3D(0.24000001, 0, 0, 0, 0.24000001, 0, 0, 0, 0.24000001, -0.07500076, 0.61191887, -0.31499863)
 pixel_size = 0.007
 modulate = Color(0, 0, 0, 1)
@@ -3240,12 +3332,12 @@ text = "Museum
 Guidebook"
 outline_size = 0
 
-[node name="PlayButtonStand" type="MeshInstance3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=432524272]
+[node name="PlayButtonStand" type="MeshInstance3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=764595905]
 transform = Transform3D(-6.29444e-09, 0, 0.14400001, 0, 0.14400001, 0, -0.14400001, 0, -6.29444e-09, -0.08000028, -1, -0.039999425)
 material_override = SubResource("StandardMaterial3D_880y8")
 mesh = ExtResource("32_oa8v2")
 
-[node name="CollisionShapeStand" type="CollisionShape3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=1668333291]
+[node name="CollisionShapeStand" type="CollisionShape3D" parent="Modern Musem (Dev Pods era Games)/Guidebook Stand" unique_id=473115366]
 transform = Transform3D(-8.742277e-09, 0, -0.19999999, 0, 0.19999999, 0, 0.19999999, 0, -8.742277e-09, -0.099998474, 0.45, -0.050001144)
 shape = SubResource("BoxShape3D_7tbbo")
 
@@ -4207,24 +4299,21 @@ transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 12.7
 [node name="ground-light6" parent="Modern Musem (Dev Pods era Games)" unique_id=650553570 instance=ExtResource("28_m4x27")]
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, -12.25, 60.999996, 20.75)
 
-[node name="easel" parent="." unique_id=1126394978 instance=ExtResource("171_40hid")]
+[node name="easel" parent="Modern Musem (Dev Pods era Games)" unique_id=1126394978 instance=ExtResource("171_40hid")]
 transform = Transform3D(-3.4641016, 0, -2.0000002, 0, 4, 0, 2.0000002, 0, -3.4641016, 12.5, -11, 35.5)
 
-[node name="easel2" parent="." unique_id=1729077318 instance=ExtResource("171_40hid")]
+[node name="easel2" parent="Modern Musem (Dev Pods era Games)" unique_id=1729077318 instance=ExtResource("171_40hid")]
 transform = Transform3D(-3.4641018, 0, 2, 0, 4, 0, -2, 0, -3.4641018, 13, -11, 29)
 
-[node name="MeshInstance3D2" parent="easel2" index="2" unique_id=175778447]
+[node name="MeshInstance3D2" parent="Modern Musem (Dev Pods era Games)/easel2" index="2" unique_id=175778447]
 visible = false
 
-[node name="MeshInstance3D3" type="MeshInstance3D" parent="easel2" unique_id=2063202888]
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Modern Musem (Dev Pods era Games)/easel2" unique_id=2063202888]
 transform = Transform3D(-1.4424758e-08, 0.12904371, -0.982038, 0, 0.3037231, 0.4172413, 0.33, 5.6406795e-09, -4.292625e-08, -0.056409135, 0.48044473, 0)
 material_override = SubResource("StandardMaterial3D_b4ubn")
 mesh = SubResource("QuadMesh_sn5l6")
 
-[node name="Classical Musem (HomeTeam era Games)" parent="." unique_id=1964976488 instance=ExtResource("129_m4x27")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, -27)
-
-[node name="Foam Card Egg Roll" parent="." unique_id=390590116 instance=ExtResource("165_kdtnm")]
+[node name="Foam Card Egg Roll" parent="Modern Musem (Dev Pods era Games)" unique_id=550142845 instance=ExtResource("165_kdtnm")]
 transform = Transform3D(-0.3482034, -0.00044650165, -0.9374189, 0.035624273, 0.9992713, -0.013708555, 0.936742, -0.038168207, -0.34793365, 47.74186, 56.88637, 26.157953)
 page_text = "IMPORTANT NOTE FROM YOUR TOUR GUIDE:
 
@@ -4240,51 +4329,13 @@ The only reward will be that you know you did it. You challenged yourself to do 
 
 That's far more important than recognition of any feat from the outside, and a skill worth practicing."
 
-[node name="LAGameDevs" parent="." unique_id=444055794 instance=ExtResource("44_1tes7")]
-transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, 4.6646185, -0.23520589, -19.499296)
-game_label = "Los Angeles
-Game Devs"
-button_link = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-games"
-button_interact_text = "12 games, LAGameDevs (2015-2016) collection"
-credits = "Games made while our group went by the name LA GameDevs (Oct 2015-June 2016), while we were still a local group having in-person meetings in Los Angeles. Our first in-person meeting was held at a rented hotel event space, all later in-person weekly meetings were at a rented room in the Beverly Hills Public Library.
+[node name="FakeDoor" type="CSGBox3D" parent="Modern Musem (Dev Pods era Games)" unique_id=1721951156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.575005, 21.150002, 110.02501)
+operation = 2
+size = Vector3(1.85, 3.7, 2.55)
 
-This area is being built in a separate Unity project web build, which in the final version this nearby taxi will \"travel\" to by opening on itch.io in a new tab. The building exterior is based on the hotel where the first meeting took place, but the interior will be based on the public library meeting space."
-painting_texture = ExtResource("138_h3gjr")
-button_texture = ExtResource("139_iiiry")
-
-[node name="Foam Card" parent="LAGameDevs" index="0" unique_id=390590116]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.3000002, 0.7, -0.050001144)
-page_text = "Games made while our group went by the name LA GameDevs (Oct 2015-June 2016), while we were still a local group having in-person meetings in Los Angeles. Our first in-person meeting was held at a rented hotel event space, all later in-person weekly meetings were at a rented room in the Beverly Hills Public Library.
-
-This area is being built in a separate Unity project web build, which in the final version this nearby taxi will \"travel\" to by opening on itch.io in a new tab. The building exterior is based on the hotel where the first meeting took place, but the interior will be based on the public library meeting space."
-
-[node name="ButtonClickLink" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="0" unique_id=1955919968]
-url = "https://itch.io/c/8563755/lagamedevs-oct-2015-june-2016-era-of-devpodsgg-games"
-
-[node name="Button image" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="1" unique_id=1896630648]
-transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
-material_override = SubResource("StandardMaterial3D_hhygl")
-
-[node name="GameLabel" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="2" unique_id=1183973093]
-transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
-text = "Los Angeles
-Game Devs"
-
-[node name="PlayButtonStand" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="3" unique_id=432524272]
-transform = Transform3D(0.12470767, 0, 0.072000004, 0, 0.14400001, 0, -0.072000004, 0, 0.12470767, -0.16241693, -0.29999995, -0.1061306)
-
-[node name="CollisionShapeStand" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="4" unique_id=1668333291]
-transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.09999998, 0, -0.17320508, -0.16375446, 1.8499999, -0.1284504)
-
-[node name="PlayStandInteractable" parent="LAGameDevs/Button Game" parent_id_path=PackedInt32Array(444055794, 1440399840) index="5" unique_id=1297663138]
-transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705729, 0.70000005, -0.01684761)
-
-[node name="Painting Image" parent="LAGameDevs/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(444055794, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_tdrlo")
-
-[node name="Speaker" parent="LAGameDevs" index="4" unique_id=1668457512]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
-visible = false
+[node name="Classical Musem (HomeTeam era Games)" parent="." unique_id=1964976488 instance=ExtResource("129_m4x27")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, -27)
 
 [node name="DevPodsOnboarding" parent="." unique_id=1990185586 instance=ExtResource("44_1tes7")]
 transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, 11.800227, -376.61533, 114.69333)
@@ -4303,7 +4354,7 @@ url = "https://devpods.gg/hpmsecret/onboarding"
 
 [node name="Button image" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="1" unique_id=1896630648]
 transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.1611199, -0.23147011)
-material_override = SubResource("StandardMaterial3D_v1h8n")
+material_override = SubResource("StandardMaterial3D_6eq4l")
 
 [node name="GameLabel" parent="DevPodsOnboarding/Button Game" parent_id_path=PackedInt32Array(1990185586, 1440399840) index="2" unique_id=1183973093]
 transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.365, -0.23929977)
@@ -4323,7 +4374,7 @@ transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49
 visible = false
 
 [node name="Painting Image" parent="DevPodsOnboarding/BasicCurvyFrame Test" index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_c1uyd")
+material_override = SubResource("StandardMaterial3D_cpulh")
 
 [node name="CollisionFrame" parent="DevPodsOnboarding" index="3" unique_id=1528379853]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.106407, 0.4750061, -23.280457)
@@ -4332,63 +4383,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.106407, 0.4750061, -23.280
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.559658, -1.8992004, -23.155457)
 visible = false
 
-[node name="Gamkedo Club" parent="." unique_id=1810017256 instance=ExtResource("44_1tes7")]
-transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, 9.860771, -0.23520589, -22.499296)
-game_label = "Gamkedo
-Club"
-button_link = "https://itch.io/c/8564198/gamkedo-club-era-jun-2016-oct-2029-era-of-devpodsgg-games "
-button_interact_text = "64 games, Gamkedo Club (2016-2019) collection"
-credits = "Games made while our group went by the name Gamkedo Club (Jun 2016-Oct 2019). This is when we switched to fully online, starting with a few hybrid meetings and a small number of long-distance members involved. The first game not led in LA was started when the lead, who lives in the UK, was visiting the US and attended a meeting live to give the presentation. Early in this period is when we started doing super specific credits.
-
-This set of games will be in a second building in the Unity project, which is in a playable prototype state but not yet populated for visiting. It'll be set in a \"game studio\" which was used as the location for the first Hidden Passageways game, released in 2018, which can be found in the collection this button leads to. This game is the third in that series, the second had a slightly different title: \"Hidden Passages 2\" (playable in the HomeTeam games, linked from the classical art museum nearby)."
-painting_texture = ExtResource("140_kpfdj")
-button_texture = ExtResource("141_0k2yn")
-
-[node name="Foam Card" parent="Gamkedo Club" index="0" unique_id=390590116]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.4, 0.7, -0.050001144)
-page_text = "Games made while our group went by the name Gamkedo Club (Jun 2016-Oct 2019). This is when we switched to fully online, starting with a few hybrid meetings and a small number of long-distance members involved. The first game not led in LA was started when the lead, who lives in the UK, was visiting the US and attended a meeting live to give the presentation. Early in this period is when we started doing super specific credits.
-
-This set of games will be in a second building in the Unity project, which is in a playable prototype state but not yet populated for visiting. It'll be set in a \"game studio\" which was used as the location for the first Hidden Passageways game, released in 2018, which can be found in the collection this button leads to. This game is the third in that series, the second had a slightly different title: \"Hidden Passages 2\" (playable in the HomeTeam games, linked from the classical art museum nearby)."
-
-[node name="ButtonClickLink" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="0" unique_id=1955919968]
-url = "https://itch.io/c/8564198/gamkedo-club-era-jun-2016-oct-2029-era-of-devpodsgg-games "
-
-[node name="Button image" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="1" unique_id=1896630648]
-transform = Transform3D(0.222912, 0, -0.027712809, 0, 0.27519995, 0, 0.3860949, 0, 0.015999993, 0.08530235, 1.16112, -0.23147011)
-material_override = SubResource("StandardMaterial3D_7dyd5")
-
-[node name="GameLabel" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="2" unique_id=1183973093]
-transform = Transform3D(0.12, 0, -0.20784612, 0, 0.24000001, 0, 0.20784612, 0, 0.12, 0.07823944, 1.3650001, -0.23929977)
-text = "Gamkedo
-Club"
-
-[node name="PlayButtonStand" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="3" unique_id=432524272]
-transform = Transform3D(0.12470767, 0, 0.072000004, 0, 0.14400001, 0, -0.072000004, 0, 0.12470767, -0.16241646, -0.29999995, -0.1061306)
-
-[node name="CollisionShapeStand" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="4" unique_id=1668333291]
-transform = Transform3D(-0.17320508, 0, -0.09999998, 0, 0.19999999, 0, 0.09999998, 0, -0.17320508, -0.16375446, 1.15, -0.1284504)
-
-[node name="PlayStandInteractable" parent="Gamkedo Club/Button Game" parent_id_path=PackedInt32Array(1810017256, 1440399840) index="5" unique_id=1297663138]
-transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -0.15705681, 0.70000005, -0.01684761)
-
-[node name="Painting Image" parent="Gamkedo Club/BasicCurvyFrame Test" parent_id_path=PackedInt32Array(1810017256, 1119403653) index="2" unique_id=784914795]
-material_override = SubResource("StandardMaterial3D_6uaky")
-
-[node name="Speaker" parent="Gamkedo Club" index="4" unique_id=1668457512]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4532528, -1.8991859, 0)
-visible = false
-
-[node name="FakeDoor" type="CSGBox3D" parent="." unique_id=1721951156]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.575005, 21.150002, 110.02501)
-operation = 2
-size = Vector3(1.85, 3.7, 2.55)
-
 [editable path="Outdoors with Portal Taxi/Taxi_vox/StaticBody3D/Play Game Simplebutton"]
+[editable path="Outdoors with Portal Taxi/LAGameDevs"]
+[editable path="Outdoors with Portal Taxi/Gamkedo Club"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d2/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Guidebook Stand/Guidebook3d3/guidebook"]
 [editable path="Modern Musem (Dev Pods era Games)/Cyndrive Ships/CyndriveShipsProps/cyndrive_ships_carrier"]
-[editable path="easel2"]
-[editable path="LAGameDevs"]
+[editable path="Modern Musem (Dev Pods era Games)/easel2"]
 [editable path="DevPodsOnboarding"]
-[editable path="Gamkedo Club"]
