@@ -16,9 +16,13 @@
 [ext_resource type="PackedScene" uid="uid://cjje4wwgxoy1s" path="res://entities-scene_prefabs/intercom_speaker/speaker.tscn" id="14_x7muy"]
 [ext_resource type="PackedScene" uid="uid://b8h4gkdqnmeyq" path="res://models/cmu-buildings/campus-tables-offset.tscn" id="15_atkvi"]
 [ext_resource type="Material" uid="uid://b5j7a6q6jdkv5" path="res://materials/concrete.tres" id="16_qsa55"]
+[ext_resource type="PackedScene" uid="uid://de5r1qejyqa71" path="res://environment-csg/csg_box-w-slope-support.tscn" id="16_redn3"]
+[ext_resource type="PackedScene" uid="uid://coqvyei5w8brk" path="res://game wall pictures/frame_button_credits.tscn" id="17_q5otx"]
 [ext_resource type="Texture2D" uid="uid://c58epwk4p5k28" path="res://models/cmu-buildings/cmu-campus-collider_skybox.jpg" id="17_shjb5"]
+[ext_resource type="Texture2D" uid="uid://d0vmqn5ksgvvs" path="res://game wall pictures/placeholder/wip-steamrolla.jpg" id="18_2ksec"]
 [ext_resource type="Texture2D" uid="uid://bqp5443knvx6n" path="res://game wall pictures/ready-to-use/colleges/gcs 2004-2007/mellings-2.jpg" id="18_8e7dv"]
 [ext_resource type="Texture2D" uid="uid://dyrm0mrob5lyf" path="res://textures/signage/gcs-logo.png" id="18_qsa55"]
+[ext_resource type="Texture2D" uid="uid://cvryfj8lmkalp" path="res://textures/under-construction.png" id="19_04t55"]
 [ext_resource type="Texture2D" uid="uid://cr3b4wan723sh" path="res://game wall pictures/ready-to-use/colleges/gcs 2004-2007/saturnstorm-3.jpg" id="19_x36ia"]
 [ext_resource type="Texture2D" uid="uid://cvs32mre0u2qr" path="res://game wall pictures/ready-to-use/colleges/gcs 2004-2007/syntek-1.jpg" id="20_x7muy"]
 [ext_resource type="Texture2D" uid="uid://dmaglsso0ia4" path="res://game wall pictures/ready-to-use/colleges/gcs 2004-2007/syntek-2.jpg" id="21_atkvi"]
@@ -47,9 +51,13 @@
 [ext_resource type="Texture2D" uid="uid://ba13gk2j61mk3" path="res://game wall pictures/ready-to-use/colleges/vgdev 2010-2014/vgdev-mechstrike.jpg" id="44_krciq"]
 [ext_resource type="Texture2D" uid="uid://d3tn61cttjhgg" path="res://game wall pictures/ready-to-use/colleges/vgdev 2010-2014/vgdev-morrigan-bean2.jpg" id="45_d337g"]
 [ext_resource type="Texture2D" uid="uid://h5vhat76fj2b" path="res://game wall pictures/ready-to-use/colleges/vgdev 2010-2014/vgdev-morrigan-bean.jpg" id="46_yo77w"]
+[ext_resource type="PackedScene" uid="uid://b7143f1jor1qd" path="res://entities-scene_prefabs/steamrolla/road_chunk.scn" id="52_mnfsf"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lahx7"]
 albedo_texture = ExtResource("1_jdk44")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hpifi"]
+size = Vector3(8.2760315, 1.1351929, 12.026886)
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_7tbbo"]
 material = ExtResource("16_qsa55")
@@ -268,6 +276,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, 7)
 size = Vector3(5, 1, 4)
 material = ExtResource("5_7a2n4")
 
+[node name="Littlewalkway2" type="CSGBox3D" parent="Entrance Floor" unique_id=1072463607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, -6.5550065)
+size = Vector3(5, 1, 4)
+material = ExtResource("5_7a2n4")
+
 [node name="sidewalk above ground, hard top" type="CSGBox3D" parent="." unique_id=820135251]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, -2.5, 5.5)
 material_override = ExtResource("6_2sj0u")
@@ -327,13 +340,101 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.246, 1.82)
 size = Vector3(4, 0.08, 0.238)
 material = ExtResource("10_3s1ot")
 
+[node name="SteamRollaPlatform" type="Node3D" parent="." unique_id=560110950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38.75278, -10.137384, -1.3938675)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="SteamRollaPlatform" unique_id=905006128]
+transform = Transform3D(-0.2190044, 0.80694985, -0.5485154, -5.9016237e-08, 0.5621624, 0.8270269, 0.9757239, 0.18112254, -0.12311599, -3.6401787, 5.2943625, -0.44494796)
+light_energy = 16.0
+light_indirect_energy = 2.39
+light_size = 0.204
+light_specular = 0.015
+light_bake_mode = 0
+light_cull_mask = 4293918725
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+spot_range = 7.741
+spot_attenuation = -1.46
+spot_angle = 43.05
+spot_angle_attenuation = 6.7271757
+
+[node name="Platform" type="StaticBody3D" parent="SteamRollaPlatform" unique_id=1350758023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.016186714, 0)
+
+[node name="CSG" type="CSGCombiner3D" parent="SteamRollaPlatform/Platform" unique_id=1308724317]
+
+[node name="CSGPolygonTemplate" parent="SteamRollaPlatform/Platform/CSG" unique_id=1136570024 instance=ExtResource("16_redn3")]
+transform = Transform3D(-7.5, 0, -1.509958e-07, 0, 3, 0, 1.1324685e-06, 0, -1, 4.2541504, -3.0226421, -5.793113)
+polygon = PackedVector2Array(0, 0.75, 0, 1, 1.3453999, 1.0007751, 1.3429203, 0.74664116, 0.66, 0.75, 0.48, 0.69, 0.32, 0.55, 0.2, 0.4, 0.14, 0.17, 0.05, 0, 0, 0)
+depth = 12.0
+material = ExtResource("16_qsa55")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SteamRollaPlatform/Platform" unique_id=417717393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13847351, -0.538579, 0.19709778)
+shape = SubResource("BoxShape3D_hpifi")
+
+[node name="AutoStairs" type="CSGCombiner3D" parent="SteamRollaPlatform" unique_id=1182677194]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.739277, 0.41332245, 0.36259365)
+use_collision = true
+script = ExtResource("9_1vlju")
+step_material = ExtResource("10_3s1ot")
+step_count = 7
+width = 4.0
+rise_degrees = -32.44470325921144
+rise_height = -0.178
+metadata/_custom_type_script = "uid://bcbsmve6pf08c"
+
+[node name="_CSGBox3D_54827" type="CSGBox3D" parent="SteamRollaPlatform/AutoStairs" unique_id=946084998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.178, 0.14)
+size = Vector3(4, 0.08, 0.238)
+material = ExtResource("10_3s1ot")
+
+[node name="_CSGBox3D_54828" type="CSGBox3D" parent="SteamRollaPlatform/AutoStairs" unique_id=1974002729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.356, 0.42000002)
+size = Vector3(4, 0.08, 0.238)
+material = ExtResource("10_3s1ot")
+
+[node name="_CSGBox3D_54829" type="CSGBox3D" parent="SteamRollaPlatform/AutoStairs" unique_id=987183593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.53400004, 0.70000005)
+size = Vector3(4, 0.08, 0.238)
+material = ExtResource("10_3s1ot")
+
+[node name="_CSGBox3D_54830" type="CSGBox3D" parent="SteamRollaPlatform/AutoStairs" unique_id=955170869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.712, 0.98)
+size = Vector3(4, 0.08, 0.238)
+material = ExtResource("10_3s1ot")
+
+[node name="_CSGBox3D_54831" type="CSGBox3D" parent="SteamRollaPlatform/AutoStairs" unique_id=354388486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.89, 1.26)
+size = Vector3(4, 0.08, 0.238)
+material = ExtResource("10_3s1ot")
+
+[node name="_CSGBox3D_54832" type="CSGBox3D" parent="SteamRollaPlatform/AutoStairs" unique_id=654247500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0680001, 1.5400001)
+size = Vector3(4, 0.08, 0.238)
+material = ExtResource("10_3s1ot")
+
+[node name="_CSGBox3D_54833" type="CSGBox3D" parent="SteamRollaPlatform/AutoStairs" unique_id=1944436372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.246, 1.82)
+size = Vector3(4, 0.08, 0.238)
+material = ExtResource("10_3s1ot")
+
+[node name="SOON-SteamRolla" parent="SteamRollaPlatform" unique_id=799548543 instance=ExtResource("17_q5otx")]
+transform = Transform3D(-0.015736148, 0, -0.9998762, 0, 1, 0, 0.9998762, 0, -0.015736148, 4.161152, 1.647975, 0.39762974)
+game_label = "In-Development"
+button_link = "https://devpods.gg"
+button_interact_text = "Join the Team"
+credits = "COMING SOON"
+painting_texture = ExtResource("18_2ksec")
+button_texture = ExtResource("19_04t55")
+
 [node name="ZeroGravityElevator" parent="." unique_id=65243958 instance=ExtResource("11_ncyd5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, -22, -4.5)
 
 [node name="College Clubs Exhibit" type="Node3D" parent="." unique_id=1784501219]
 transform = Transform3D(0.87562895, 0, 0.48298442, 0, 1, 0, -0.48298442, 0, 0.87562895, 4.778526, 0, 11.363067)
 
-[node name="Frame, Button, Credits" type="StaticBody3D" parent="College Clubs Exhibit" unique_id=799548543]
+[node name="Frame, Button, Credits" type="StaticBody3D" parent="College Clubs Exhibit" unique_id=1436259009]
 transform = Transform3D(-0.87836736, 0, 0.47798613, 0, 1, 0, -0.47798613, 0, -0.87836736, 29.452688, -20.33706, 1.2645011)
 script = ExtResource("12_8e7dv")
 credits = "Buggy Game
@@ -704,3 +805,6 @@ More information coming soon, including credits about the the games with screens
 Not all games to the left were led by or even involved the founder of Dev Pods, they're included here as examples of what team freeware looked like when the club was new. At this time about half the teams used Flash and the other half used Unity, which in 2010 was still newish but picking up popularity after it was used for some indie games a few years prior (such as Off-Road Velociraptor Safari in 2008, no affiliation with VGDev or Dev Pods). Several of the games were programmed using mxmlc to compile as3 from terminal, generating a Flash .swf web game without using the Flash animation software.
 
 The current student group has no affiliation with Dev Pods, and the founder of the club / Dev Pods hasn't been part of the community since 2014 (though he is sometimes in touch for online alumni meetups)."
+
+[node name="RoadChunk" parent="." unique_id=716876623 instance=ExtResource("52_mnfsf")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 37.85209, -10.124554, -1.1817799)
