@@ -7,9 +7,17 @@
 [ext_resource type="Material" uid="uid://hl1dghkeyls8" path="res://materials/water-material.tres" id="5_11gtd"]
 [ext_resource type="PackedScene" uid="uid://dnvdrs4qyicix" path="res://models/teleport_pad_world_experiments/crater.glb" id="6_uqloa"]
 [ext_resource type="Texture2D" uid="uid://c4nfwlno2hs4m" path="res://models/teleport_pad_world_experiments/poor-mans-starfield.png" id="7_5voji"]
+[ext_resource type="PackedScene" uid="uid://dbsxcc7jt2qmd" path="res://entities-scene_prefabs/teleport_pad.tscn" id="8_1nj72"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5voji"]
+shading_mode = 0
 albedo_texture = ExtResource("7_5voji")
+uv1_scale = Vector3(15, 15, 15)
+uv1_offset = Vector3(1, 0, 0)
+texture_filter = 1
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_etush"]
+size = Vector3(212.0733, 47.67688, 203.94916)
 
 [node name="TeleportPortalWorld" type="Node3D" unique_id=1824383899]
 
@@ -117,6 +125,22 @@ material = ExtResource("5_11gtd")
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -204.61377, -116.85852, 39.018776)
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1473315036]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -421.99927, -42.96662, 66.937164)
-size = Vector3(1319.1246, 1, 622.83875)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -256.94928, -42.96662, 91.35654)
+size = Vector3(472, 1, 574)
 material = SubResource("StandardMaterial3D_5voji")
+
+[node name="Moon Gravity Field" type="Area3D" parent="." unique_id=2118765251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -298.71576, -127.675766, 22.663036)
+collision_mask = 6
+gravity_space_override = 3
+gravity = 5.88
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Moon Gravity Field" unique_id=138754015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 86.186554, 23.33844, 23.588776)
+shape = SubResource("BoxShape3D_etush")
+
+[node name="Moon Crater Pad" parent="." unique_id=1306437297 instance=ExtResource("8_1nj72")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -235.96944, -116.792595, -31.512718)
+
+[node name="Beachside Cave Pad" parent="." unique_id=166101376 instance=ExtResource("8_1nj72")]
+transform = Transform3D(0.9944637, -0.105081335, 0, 0.105081335, 0.9944637, 0, 0, 0, 1, 88.36374, -1.8935952, -54.16966)
