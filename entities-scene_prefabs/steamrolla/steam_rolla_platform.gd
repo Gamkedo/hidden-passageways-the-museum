@@ -7,3 +7,4 @@ func _on_play_stand_interactable_interaction_complete() -> void:
 		3., # Explosion radius
 		10 # amount to add
 	)
+	$asphalt_bomb.queue_free()
