@@ -94,6 +94,9 @@ albedo_texture = ExtResource("20_6wb70")
 shading_mode = 0
 albedo_texture = ExtResource("20_6wb70")
 
+[sub_resource type="BoxMesh" id="BoxMesh_7tbbo"]
+size = Vector3(75, 3, 26)
+
 [node name="Classical Musem (HomeTeam era Games)" type="Node3D" unique_id=1964976488]
 
 [node name="AreaLight3D" type="AreaLight3D" parent="." unique_id=1579209800]
@@ -1026,5 +1029,10 @@ material_override = SubResource("StandardMaterial3D_qotch")
 
 [node name="Speaker" parent="HomeTeam All" index="4" unique_id=1668457512]
 visible = false
+
+[node name="ShadowBlocker Simple Roof" type="MeshInstance3D" parent="." unique_id=1687882802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 13, -29.5)
+cast_shadow = 3
+mesh = SubResource("BoxMesh_7tbbo")
 
 [editable path="HomeTeam All"]
