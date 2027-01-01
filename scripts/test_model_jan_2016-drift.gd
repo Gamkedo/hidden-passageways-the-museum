@@ -8,6 +8,6 @@ var startPos: Vector3
 func _ready() -> void:
 	startPos = global_position
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	var useTime = (Time.get_ticks_msec() / 1000.0 + phaseShift) * rateMult
 	global_position = startPos + (Vector3.UP * cos(useTime * 0.5) * 0.2 + Vector3.RIGHT * cos(useTime * 0.15) * 0.02 + Vector3.FORWARD * cos(useTime * 0.07) * 0.01) * moveMult
