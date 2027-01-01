@@ -141,7 +141,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "This project includes 4 buildings, corresponding to 4 names our group went by. We've been DevPods.gg since Summer 2025. Our recent games from this current era are in the modern art museum ahead."
+text = "This project includes 4 buildings, corresponding to 4 names our group went by. We've been DevPods.gg since Summer 2025. Our recent games are in the modern and classical art museums behind you."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -175,7 +175,7 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "We're also developing strange side areas to explore."
+text = "We're making small side worlds to explore, also WIP."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
@@ -184,7 +184,15 @@ custom_minimum_size = Vector2(650, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "This early test version has a few, but they're also WIP."
+label_settings = SubResource("LabelSettings_x78ms")
+autowrap_mode = 2
+
+[node name="Label11" type="Label" parent="SubViewportContainer/SubViewport/BillboardDisplay/MarginContainer/ScrollContainer/ScrollContents/GridContainer" unique_id=1048946565]
+custom_minimum_size = Vector2(650, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 1
+text = "Use WASD, space and mouse to move. Click interacts."
 label_settings = SubResource("LabelSettings_x78ms")
 autowrap_mode = 2
 
