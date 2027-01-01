@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://b6fbyq5ixmjt4" path="res://level-scenes/tarnishedmoth_basement.tscn" id="8_6tm2p"]
 [ext_resource type="Script" uid="uid://bcbsmve6pf08c" path="res://entities-scene_prefabs/auto-stairs.gd" id="9_1vlju"]
 [ext_resource type="Material" uid="uid://cb0ohmlylauik" path="res://materials/modern-museum/museum-floor-dark-carpet.tres" id="10_3s1ot"]
+[ext_resource type="Script" uid="uid://l2gv7femm847" path="res://entities-scene_prefabs/steamrolla/steam_rolla_platform.gd" id="11_2ksec"]
 [ext_resource type="PackedScene" uid="uid://dnet2j3i5v35v" path="res://environment-csg/zero_gravity_elevator.tscn" id="11_ncyd5"]
 [ext_resource type="Script" uid="uid://ehbbc0ik5w8" path="res://game wall pictures/frame_button_credits.gd" id="12_8e7dv"]
 [ext_resource type="PackedScene" uid="uid://c8tqx7x66ewpd" path="res://entities-scene_prefabs/credits_foam_card_viewable.tscn" id="13_x36ia"]
@@ -17,11 +18,14 @@
 [ext_resource type="PackedScene" uid="uid://b8h4gkdqnmeyq" path="res://models/cmu-buildings/campus-tables-offset.tscn" id="15_atkvi"]
 [ext_resource type="Material" uid="uid://b5j7a6q6jdkv5" path="res://materials/concrete.tres" id="16_qsa55"]
 [ext_resource type="PackedScene" uid="uid://de5r1qejyqa71" path="res://environment-csg/csg_box-w-slope-support.tscn" id="16_redn3"]
+[ext_resource type="PackedScene" uid="uid://ctxka6kahybhe" path="res://entities-scene_prefabs/steamrolla/asphalt_bomb/asphalt_bomb.fbx" id="16_sxuyg"]
 [ext_resource type="PackedScene" uid="uid://coqvyei5w8brk" path="res://game wall pictures/frame_button_credits.tscn" id="17_q5otx"]
 [ext_resource type="Texture2D" uid="uid://c58epwk4p5k28" path="res://models/cmu-buildings/cmu-campus-collider_skybox.jpg" id="17_shjb5"]
 [ext_resource type="Texture2D" uid="uid://d0vmqn5ksgvvs" path="res://game wall pictures/placeholder/wip-steamrolla.jpg" id="18_2ksec"]
 [ext_resource type="Texture2D" uid="uid://bqp5443knvx6n" path="res://game wall pictures/ready-to-use/colleges/gcs 2004-2007/mellings-2.jpg" id="18_8e7dv"]
+[ext_resource type="Script" uid="uid://bsmp4qaqn0uxw" path="res://entities-scene_prefabs/interaction/objects/interactable_area.gd" id="18_q5otx"]
 [ext_resource type="Texture2D" uid="uid://dyrm0mrob5lyf" path="res://textures/signage/gcs-logo.png" id="18_qsa55"]
+[ext_resource type="PackedScene" uid="uid://cyqgophlok1w5" path="res://entities-scene_prefabs/interaction/display_hint/display_hint.tscn" id="19_2ksec"]
 [ext_resource type="Texture2D" uid="uid://cvryfj8lmkalp" path="res://textures/under-construction.png" id="19_04t55"]
 [ext_resource type="Texture2D" uid="uid://cr3b4wan723sh" path="res://game wall pictures/ready-to-use/colleges/gcs 2004-2007/saturnstorm-3.jpg" id="19_x36ia"]
 [ext_resource type="Texture2D" uid="uid://cvs32mre0u2qr" path="res://game wall pictures/ready-to-use/colleges/gcs 2004-2007/syntek-1.jpg" id="20_x7muy"]
@@ -58,6 +62,9 @@ albedo_texture = ExtResource("1_jdk44")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hpifi"]
 size = Vector3(8.2760315, 1.1351929, 12.026886)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_04t55"]
+radius = 1.0979078
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_7tbbo"]
 material = ExtResource("16_qsa55")
@@ -342,6 +349,7 @@ material = ExtResource("10_3s1ot")
 
 [node name="SteamRollaPlatform" type="Node3D" parent="." unique_id=560110950]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38.75278, -10.137384, -1.3938675)
+script = ExtResource("11_2ksec")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="SteamRollaPlatform" unique_id=905006128]
 transform = Transform3D(-0.2190044, 0.80694985, -0.5485154, -5.9016237e-08, 0.5621624, 0.8270269, 0.9757239, 0.18112254, -0.12311599, -3.6401787, 5.2943625, -0.44494796)
@@ -428,6 +436,34 @@ credits = "COMING SOON"
 painting_texture = ExtResource("18_2ksec")
 button_texture = ExtResource("19_04t55")
 
+[node name="RoadChunk" parent="SteamRollaPlatform" unique_id=716876623 instance=ExtResource("52_mnfsf")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, -0.900692, 0.012830734, 0.21208763)
+level_data = null
+
+[node name="asphalt_bomb" parent="SteamRollaPlatform" unique_id=817820984 instance=ExtResource("16_sxuyg")]
+transform = Transform3D(0.425, 0, 0, 0, 0.425, 0, 0, 0, 0.425, -0.92882156, -0.021988869, -0.47432828)
+
+[node name="PlayStandInteractable" type="Area3D" parent="SteamRollaPlatform/asphalt_bomb" unique_id=2125549400 node_paths=PackedStringArray("display_hint")]
+transform = Transform3D(0.5000001, 0, -0.8660256, 0, 1.0000002, 0, 0.8660256, 0, 0.5000001, -0.15705872, 1.7744026, 0.9205766)
+collision_layer = 8
+collision_mask = 8
+script = ExtResource("18_q5otx")
+interact_prompt = "Trigger Bomb?!"
+display_hint = NodePath("Marker3D/DisplayHint")
+disable_after_interaction = true
+interacting_pauses_music = true
+metadata/_custom_type_script = "uid://bsmp4qaqn0uxw"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SteamRollaPlatform/asphalt_bomb/PlayStandInteractable" unique_id=54556581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6703911, -0.7489586, -0.6630173)
+shape = SubResource("SphereShape3D_04t55")
+
+[node name="Marker3D" type="Marker3D" parent="SteamRollaPlatform/asphalt_bomb/PlayStandInteractable" unique_id=989519939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42225024, -0.037976623)
+
+[node name="DisplayHint" parent="SteamRollaPlatform/asphalt_bomb/PlayStandInteractable/Marker3D" unique_id=1673367312 node_paths=PackedStringArray("display_target") instance=ExtResource("19_2ksec")]
+display_target = NodePath("..")
+
 [node name="ZeroGravityElevator" parent="." unique_id=65243958 instance=ExtResource("11_ncyd5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, -22, -4.5)
 
@@ -448,7 +484,7 @@ Building textures and the skybox were made from photos taken that week. The tall
 
 Mister Rogers once lived a 15-minute walk from the tall brown tower on the right. He filmed 900+ episodes of Misters Rogers Neighborhood at WQED near the other side of campus. He passed away a few years prior, but people still shared stories of him walking across campus being kind, such as checking to ensure a student resting in the grass felt ok."
 
-[node name="Foam Card" parent="College Clubs Exhibit/Frame, Button, Credits" unique_id=390590116 instance=ExtResource("13_x36ia")]
+[node name="Foam Card" parent="College Clubs Exhibit/Frame, Button, Credits" unique_id=912249714 instance=ExtResource("13_x36ia")]
 transform = Transform3D(0.35020065, 0, 0.93667483, 0, 1, 0, -0.93667483, 0, 0.35020065, 1.7474977, 0, 0.4905427)
 page_text = "Buggy Game
 Models and skybox by Chris DeLeon
@@ -806,5 +842,4 @@ Not all games to the left were led by or even involved the founder of Dev Pods, 
 
 The current student group has no affiliation with Dev Pods, and the founder of the club / Dev Pods hasn't been part of the community since 2014 (though he is sometimes in touch for online alumni meetups)."
 
-[node name="RoadChunk" parent="." unique_id=716876623 instance=ExtResource("52_mnfsf")]
-transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 37.85209, -10.124554, -1.1817799)
+[connection signal="interaction_complete" from="SteamRollaPlatform/asphalt_bomb/PlayStandInteractable" to="SteamRollaPlatform" method="_on_play_stand_interactable_interaction_complete"]

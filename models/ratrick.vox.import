@@ -1,0 +1,17 @@
+[remap]
+
+importer="VoxelVoxSceneImporter"
+type="PackedScene"
+uid="uid://cn0a1nif48mhi"
+path="res://.godot/imported/ratrick.vox-80e1719705502f60a6653cf409b1fea4.tscn"
+
+[deps]
+
+source_file="res://models/ratrick.vox"
+dest_files=["res://.godot/imported/ratrick.vox-80e1719705502f60a6653cf409b1fea4.tscn"]
+
+[params]
+
+store_colors_in_texture=false
+scale=1.0
+enable_baked_lighting=true
