@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dnvdrs4qyicix" path="res://models/teleport_pad_world_experiments/crater.glb" id="6_uqloa"]
 [ext_resource type="Texture2D" uid="uid://c4nfwlno2hs4m" path="res://models/teleport_pad_world_experiments/poor-mans-starfield.png" id="7_5voji"]
 [ext_resource type="PackedScene" uid="uid://dbsxcc7jt2qmd" path="res://entities-scene_prefabs/teleport_pad.tscn" id="8_1nj72"]
+[ext_resource type="Shader" uid="uid://cxlncunxc6hi3" path="res://materials/shaders/object_position_texture_offset.gdshader" id="8_wn6vg"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5voji"]
 shading_mode = 0
@@ -15,6 +16,23 @@ albedo_texture = ExtResource("7_5voji")
 uv1_scale = Vector3(15, 15, 15)
 uv1_offset = Vector3(1, 0, 0)
 texture_filter = 1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gp58h"]
+render_priority = 0
+shader = ExtResource("8_wn6vg")
+shader_parameter/albedo = Color(0, 0, 0, 1)
+shader_parameter/texture_albedo = ExtResource("7_5voji")
+shader_parameter/albedo_texture_size = Vector2i(512, 512)
+shader_parameter/point_size = 0.0
+shader_parameter/roughness = 1.0
+shader_parameter/metallic_texture_channel = Vector4(0, 0, 0, 0)
+shader_parameter/specular = 0.0
+shader_parameter/metallic = 0.0
+shader_parameter/cell_scale = 0.0
+shader_parameter/uv1_scale = Vector3(15, 15, 15)
+shader_parameter/uv1_offset = Vector3(0, 0, 0)
+shader_parameter/uv2_scale = Vector3(0, 0, 0)
+shader_parameter/uv2_offset = Vector3(0, 0, 0)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_etush"]
 size = Vector3(212.0733, 47.67688, 203.94916)
@@ -124,10 +142,15 @@ material = ExtResource("5_11gtd")
 [node name="crater" parent="." unique_id=288692670 instance=ExtResource("6_uqloa")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -204.61377, -116.85852, 39.018776)
 
-[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1473315036]
+[node name="crater sky" type="CSGBox3D" parent="." unique_id=1473315036]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -256.94928, -42.96662, 91.35654)
 size = Vector3(472, 1, 574)
 material = SubResource("StandardMaterial3D_5voji")
+
+[node name="crater sky2" type="CSGBox3D" parent="." unique_id=1112575398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -256.94928, -51.34163, 91.35654)
+size = Vector3(472, 1, 574)
+material = SubResource("ShaderMaterial_gp58h")
 
 [node name="Moon Gravity Field" type="Area3D" parent="." unique_id=2118765251]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -298.71576, -127.675766, 22.663036)
