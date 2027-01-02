@@ -17,19 +17,29 @@ uv1_scale = Vector3(15, 15, 15)
 uv1_offset = Vector3(1, 0, 0)
 texture_filter = 1
 
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_7ebst"]
+noise_type = 3
+frequency = 0.2155
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_1xikd"]
+width = 128
+height = 128
+noise = SubResource("FastNoiseLite_7ebst")
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_gp58h"]
 render_priority = 0
 shader = ExtResource("8_wn6vg")
-shader_parameter/albedo = Color(0, 0, 0, 1)
+shader_parameter/albedo = Color(1, 1, 1, 1)
 shader_parameter/texture_albedo = ExtResource("7_5voji")
 shader_parameter/albedo_texture_size = Vector2i(512, 512)
-shader_parameter/point_size = 0.0
+shader_parameter/point_size = 1.0000000149012
+shader_parameter/random_tex = SubResource("NoiseTexture2D_1xikd")
 shader_parameter/roughness = 1.0
 shader_parameter/metallic_texture_channel = Vector4(0, 0, 0, 0)
 shader_parameter/specular = 0.0
 shader_parameter/metallic = 0.0
-shader_parameter/cell_scale = 0.0
-shader_parameter/uv1_scale = Vector3(15, 15, 15)
+shader_parameter/cell_scale = 10.605
+shader_parameter/uv1_scale = Vector3(1, 1, 1)
 shader_parameter/uv1_offset = Vector3(0, 0, 0)
 shader_parameter/uv2_scale = Vector3(0, 0, 0)
 shader_parameter/uv2_offset = Vector3(0, 0, 0)
