@@ -404,12 +404,13 @@ func initialize(data_path: String) -> void:
 
 ## Saves user data into the specified folder
 func save_user_data(base_dir: String = used_base_dir) -> void:
-	assert(0 < base_dir.length())
-	asphalt_state.get_image().save_png(LevelStructure.user_asphalt_state_tex_path(base_dir))
-	var current_asphalt_state: Image = asphalt_state.get_image()
-	current_asphalt_state.resize(64,64, Image.INTERPOLATE_LANCZOS)
-	current_asphalt_state.save_png(LevelStructure.user_asphalt_state_mini_tex_path(base_dir))
-	user_data_saved.emit()
+	pass
+	#assert(0 < base_dir.length())
+	#asphalt_state.get_image().save_png(LevelStructure.user_asphalt_state_tex_path(base_dir))
+	#var current_asphalt_state: Image = asphalt_state.get_image()
+	#current_asphalt_state.resize(64,64, Image.INTERPOLATE_LANCZOS)
+	#current_asphalt_state.save_png(LevelStructure.user_asphalt_state_mini_tex_path(base_dir))
+	#user_data_saved.emit()
 
 func reset_user_data(base_dir: String = used_base_dir) -> void:
 	var user_data_path: String = LevelStructure.user_asphalt_state_tex_path(base_dir)
